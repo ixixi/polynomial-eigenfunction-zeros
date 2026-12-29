@@ -1,0 +1,2418 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=27mm]{geometry}
+\usepackage{xcolor}
+\usepackage{tikz}
+\definecolor{ink}{HTML}{16476B}
+\usepackage[colorlinks,allcolors=ink]{hyperref}
+
+\newcommand{\PaperTitle}{Zero Distributions and a Quartic Oscillator at the Spectral Edge of a Third-Order Differential Operator}
+\newcommand{\VersionDate}{29 December 2026}
+\hypersetup{pdftitle={\PaperTitle},pdfauthor={YURI ODAGIRI},pdfsubject={Preprint}}
+\title{\bfseries \PaperTitle}
+\author{\href{https://orcid.org/0009-0001-2250-1784}{YURI ODAGIRI}}
+\date{Preprint \enspace$\cdot$\enspace \VersionDate}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\allowdisplaybreaks[1]
+
+\begin{document}
+\maketitle
+\vspace{-1em}
+
+\begin{abstract}
+We study a third-order differential operator on polynomials of degree
+at most \(D\). Within a five-parameter family, a sharp inequality
+gives \(D+1\) positive simple eigenvalues with a prescribed zero pattern. In increasing order, starting at \(j=0\),
+the \(j\)-th eigenpolynomial has \(j\) simple zeros in \((0,4)\) and
+\(D-j\) in \((4,\infty)\). We prove this count by locating the zeros
+on two scales and excluding collisions as the deformation decreases.
+
+For \(m>-1\) and \(e\in\{0,1\}\) we allow either sign of \(t\) provided
+\(t+e(12D+4m+10)+2(3D+m+1)>0\).
+Suppose \(m/D\to\rho\) and \(t=o(D^2)\).
+The eigenvalues
+divided by \(D^3\) have a limiting distribution with lower edge
+\(\rho^2(9-\rho)/27\) for \(0\le\rho\le6\) and \(4\) thereafter.
+The upper edge is \(\rho^2+4\rho+8\). For \(j/D\to\theta\in[0,1]\)
+the scaled eigenvalue tends to the corresponding quantile, with the
+two edges at \(\theta=0,1\). For the same sequence \(j=j(D)\), the
+normalized zero-counting measure of the \(j\)-th eigenpolynomial in
+the coordinate \(y=X-4\) has an absolutely continuous weak limit.
+We derive its density and support from a cubic equation whose parameter
+is the spectral quantile.
+
+At \(\rho=6\) the limiting spectral mass within distance \(\delta\)
+of the lower edge is asymptotic to a constant times \(\delta^{3/4}\).
+Now take \(t=0\), fix \(j,e\), and let
+\(m=6D+\kappa_D D^{1/3}\), \(\kappa_D\to\kappa\).
+After centering at \(4D^3-(6+12e)D^2\) and scaling by \(D^{5/3}\),
+the eigenvalue tends to a level of a quartic oscillator.
+The rescaled eigenpolynomial converges locally uniformly after
+normalization, and we recover the individual zeros nearest \(4\).
+The two values of \(e\) select the even and odd solutions.
+\end{abstract}
+
+\section{The spectral problem}\label{sec:intro}
+
+A tridiagonal matrix with positive adjacent products can be made
+symmetric. This explains why its eigenvalues are real. How can we
+also locate the zeros of its eigenvectors when these are written as
+polynomials? Our example arose from applying sums of transpositions
+with a common index to two arguments of a permutation-invariant
+trilinear form. The integer parameters
+in that problem are a level \(2D+e\) with parity \(e\), and an ambient
+size \(3(2D+e)+m\). We take the resulting polynomial operator as our
+starting point and allow \(m\) to be real.
+
+Fix an integer \(D\geq 1\), real parameters \(m,t\geq0\) and
+\(e\in\{0,1\}\). Write \(y=X-4\). With primes denoting differentiation
+in \(X\), set
+\begin{equation}\label{eq:op}
+  \mathcal P_t f=A f'''+B f''+C_t f'+D^3Xf ,
+\end{equation}
+where
+\begin{align*}
+ A&=-X^2(X-4)^2,\\
+ B&=X(X-4)\bigl(3(D-1)X+4m+10\bigr),\\
+ C_t&=(-3D^2+3D-1)X^2-4(m+1)(m+2)\\
+ &\quad+\bigl(12D^2-6D+m^2+5m+8+e(12D+4m+10)+t\bigr)X .
+\end{align*}
+
+Here \(t\) adds the Euler operator \(tX\partial_X\). We let \(t\)
+grow to separate the zeros and then follow them back to the desired
+value. The parity parameter can be absorbed into the deformation,
+\[
+ \mathcal P_{m,t,e}=\mathcal P_{m,\delta,0},
+ \qquad \delta=t+e(12D+4m+10).
+\]
+We retain \(e\) to distinguish the two original families at \(t=0\).
+The double zeros of \(A\) lead to two tridiagonal matrices with
+raising coefficient \((D-k)^3\). In powers of \(X-4\) the two
+off-diagonal entries across each link have the same sign. In powers of
+\(X\) they have opposite signs. Positive row weights make the
+off-diagonal part skew-symmetric. The first basis orders the eigenvalues.
+The second expresses each as a weighted average of the entries \(d_k\)
+defined by
+\begin{align*}
+ \beta_k&=12D^2-12Dk+6D+m^2+4mk+m+8k^2-2k+2\\
+        &\quad+e(12D+4m+10),\qquad d_k=k(\beta_k+t).
+\end{align*}
+
+\begin{theorem}\label{thm:finite}
+The space \(\mathbb R[X]_{\le D}\) is invariant under \(\mathcal P_t\).
+Its \(D+1\) eigenvalues satisfy
+\[
+  0<\lambda_0<\lambda_1<\cdots<\lambda_D<d_D .
+\]
+Each eigenvalue has a unique monic eigenpolynomial. It has degree \(D\)
+and is nonzero at \(X=0\) and \(X=4\).
+\end{theorem}
+
+\begin{theorem}\label{thm:roots}
+For every \(t\geq0\), the monic eigenpolynomial of \(\lambda_j\)
+has \(j\) zeros in \(0<X<4\) and \(D-j\) in \(X>4\), all simple.
+Equivalently, in the variable \(y=X-4\) the two intervals are
+\((-4,0)\) and \((0,\infty)\).
+\end{theorem}
+
+Theorems~\ref{thm:finite} and~\ref{thm:roots} hold together in a larger
+range. For every \(m>-1\) and arbitrary real \(e,t\), their exact joint
+condition is
+\begin{equation}\label{eq:sharp}
+  T:=t+e(12D+4m+10)+2(3D+m+1)>0 .
+\end{equation}
+We prove this in Theorem~\ref{thm:sharp} as a special case of a
+five-parameter family. The two sides of the threshold can already be
+seen for \(D=1\). Here \(d_1=T+4+4ab\), with \(a=(m+1)/2\),
+\(b=1+m/2\). The characteristic polynomial
+\(q(\lambda)=\lambda^2-d_1\lambda+16ab\)
+satisfies \(q(4)=-4T\). The polynomial \(X-r\) has eigenvalue
+\(\mu\) if and only if \(q(\lambda)=(\lambda-\mu)(\lambda-r)\).
+The two factors are counted with multiplicity.
+
+\paragraph{How the count persists.}
+For large \(t\), Theorem~\ref{thm:profiles} locates \(j\) zeros on
+the scale \(1/t\) and \(D-j\) on the scale \(t\).
+As \(t\) decreases the monic coefficients vary continuously
+(Lemma~\ref{lem:branches}). A zero cannot reach \(0\) or \(4\)
+by Theorem~\ref{thm:finite}. Two real zeros cannot merge while the
+remaining factors are real and linear
+(Theorem~\ref{thm:collision}). These facts preserve both counts in
+Section~\ref{sec:continuation}.
+
+\paragraph{Two limiting distributions.}
+Each eigenvalue contributes weight \(1/(D+1)\) to the empirical
+spectrum. At each degree choose one rank \(j=j(D)\). Each zero of
+its eigenpolynomial contributes weight \(1/D\) to a second probability
+measure. When \(t=o(D^2)\), \(m/D\to\rho\) and \(j/D\to\theta\),
+the \(\theta\)-quantile of the first limiting law
+selects the second (Theorem~\ref{thm:measure}). The masses \(\theta\)
+and \(1-\theta\) in the two intervals will select the boundary values
+that give the density in Theorem~\ref{thm:density}.
+
+\paragraph{What happens to a fixed rank?}
+At \(j/D\to0\) the limiting zero law has no mass to the left of \(4\).
+Yet for fixed \(j\) the polynomial still has \(j\) zeros there.
+Section~\ref{sec:critical} analyzes the change in the lower edge of the
+limiting spectrum. Section~\ref{sec:quartic} returns to finite degree.
+Fix \(j,e\), take \(t=0\) and set \(m=6D+\kappa_D D^{1/3}\) with
+\(\kappa_D\to\kappa\). In \(z=D^{2/3}(4-X)/12\) the \(j\) missing
+zeros converge to the positive zeros of a regular solution of a
+second-order equation. The same quadratic
+potential in \(z\) enters both descriptions of the transition.
+In Section~\ref{sec:sector} the substitution \(z=q^2\) turns this
+potential into a quartic one. The two choices of \(e\) select the even and odd solutions in \eqref{eq:oscillator}.
+
+\paragraph{Related work.}
+Mart\'inez-Finkelshtein and Saff~\cite{MFS} studied limiting Stieltjes
+and Van Vleck polynomials with prescribed proportions of zeros in
+bounded intervals. For second-order equations with three real
+singularities and positive residues, Bourget and McMillen
+\cite[Theorems~1 and~4(i), (20)--(23)]{BM} relate the spectral rank
+to the count in two intervals and describe a critical proportion
+where a gap closes. Their first rank is one. Here the order is three
+and the second interval is unbounded.
+
+Br\"and\'en~\cite[Theorem~1.3]{Branden} classifies zero patterns for
+nondegenerate hyperbolicity preservers. For the full operator
+\eqref{eq:op}, preservation fails for every \(D\ge1\).
+For the zeroth and third derivatives the coefficient polynomials
+have degrees \(r=1\) and \(r+3=4\), respectively. Their leading
+coefficients \(D^3\) and \(-1\) violate the common-sign condition in
+\cite[Proposition~2.4(2)]{Branden}. Section~\ref{sec:matrix}
+gives an explicit counterexample. For \(D\ge3\), the comparison
+interval in \cite[Theorem~1.3(3)]{Branden} would be \([0,4]\), the
+convex hull of the zeros of \(A\). Theorem~\ref{thm:roots} places
+\(D-j\) zeros of the \(j\)-th eigenpolynomial to the right of this interval.
+
+Given the entry limits in Lemma~\ref{lem:scaling}, the weak spectral
+limit and convergence of the extreme eigenvalues follow from Kuijlaars
+and Van Assche~\cite[Theorems~1.4 and~1.10]{KVA}. Borcea and
+Shapiro~\cite[proof of Theorem~1]{BS} used the same reduction for
+the Lam\'e operator. The moment formula also follows from
+Shapiro~\cite[Theorem~6]{Shapiro}. We explain both reductions in
+Remark~\ref{rem:arrays}, give a direct proof, compute the two edges in
+closed form and identify the
+limit at every rank, including the transition at \(\rho=6\).
+
+For a fixed higher Lam\'e operator, Holst and Shapiro
+\cite[Theorem~3]{Holst} derive a zero law along subsequences with
+convergent normalized Van Vleck polynomials. In our problem the
+coefficients vary with \(D\), and all three derivative orders
+survive in the limiting equation. This balance also occurs for the
+homogenized spectral pencils of Borcea, B\o gvad and Shapiro
+\cite{BBS}. Here the operator raises degrees below \(D\).
+The spectral rank determines the constant in the cubic, and we must
+also rule out loss of mass at infinity.
+
+For a real even quartic potential with positive leading coefficient,
+consider eigenfunctions that decay at both ends of the real line.
+Eremenko, Gabrielov and Shapiro~\cite[Theorem~1]{EGS} proved that
+all their nonreal zeros lie on the imaginary axis. Here this follows
+from a limit of polynomials with real zeros in \(z=q^2\).
+Shapiro and Tater~\cite[Section~3.3]{ST} describe a rescaling due
+to Eremenko and Gabrielov~\cite[p.~22, (5)]{EG} from quasi-exactly
+solvable sextic potentials to an even quartic potential.
+We start from a finite third-order equation and track the ordered
+eigenvalue, normalized solution and individual zeros together.
+
+\section{Two polynomial bases}\label{sec:matrix}
+
+\begin{lemma}\label{lem:columns}
+Put
+\begin{align*}
+ u_k&=(D-k)^3, & l_k&=-4k(m+2k)(m+2k-1),\\
+ b_k&=d_k+4(k+1)u_k-4ku_{k-1},&
+ c_k&=8k(2k-1+2e)(3D+m+2+e-k)+4tk .
+\end{align*}
+At \(k=0\) read \(ku_{k-1}\) as zero. For \(0\leq k\leq D\), omitting
+terms of degree \(-1\),
+\begin{align}
+ \mathcal P_t X^k&=u_kX^{k+1}+d_k X^k+l_k X^{k-1},\label{eq:X}\\
+ \mathcal P_t y^k&=u_ky^{k+1}+b_k y^k+c_k y^{k-1}.\label{eq:y}
+\end{align}
+We have \(u_D=l_0=c_0=0\), \(u_k>0\) for \(k<D\), and
+\(l_k<0<c_k\) for \(1\leq k\leq D\).
+\end{lemma}
+
+\begin{proof}
+In either coordinate \(z=X\) or \(z=y\), the factors of \(A\) and \(B\)
+give \(z^2\mid A\) and \(z\mid B\). The three derivatives of \(z^k\)
+therefore contribute only to powers between \(k-1\) and \(k+1\).
+The coefficient of \(z^{k+1}\) is
+\[
+ -k(k-1)(k-2)+3(D-1)k(k-1)+(-3D^2+3D-1)k+D^3=u_k .
+\]
+Collecting the next two powers in \(X\) gives \eqref{eq:X}. In the
+shifted coordinate, comparison of the coefficient of \(X^k\) in
+\(\mathcal P_t(X-4)^k\) gives \(b_k\). For the bottom coefficient
+in \eqref{eq:y}, evaluate the three factors \(A/y^2,B/y,C_t\) at \(4\).
+The result is
+\[
+ k\bigl(-16(k-1)(k-2)+(48D+16m-8)(k-1)+C_t(4)\bigr).
+\]
+This is \(c_k\) for either allowed value of \(e\). A derivative of
+order greater than \(k\) contributes zero in all these calculations.
+The identity
+\(e^2=e\) is used in writing \(c_k\) in factored form.
+The signs follow directly from the factors.
+\end{proof}
+
+
+Equivalently, put \(\vartheta=X\partial_X\), and let \(\beta(\vartheta)\)
+denote the polynomial in \(\vartheta\) obtained from \(\beta_k\).
+By \eqref{eq:X},
+\[
+ \mathcal P_t=X(D-\vartheta)^3+\vartheta(\beta(\vartheta)+t)
+   -16X^{-1}\vartheta\bigl(\vartheta+m/2\bigr)
+                         \bigl(\vartheta+(m-1)/2\bigr).
+\]
+The numerator in the last term is a multiple of \(X\) since
+\(\vartheta g=Xg'\). Thus the formula acts on every polynomial,
+including constants.
+
+\begin{proof}[Proof of Theorem~\ref{thm:finite}]
+The vanishing of \(u_D\) gives invariance. In the \(y\)-basis let
+\(M\) denote the matrix whose \(k\)-th column is \eqref{eq:y}. Set
+\(a_k=\sqrt{u_k c_{k+1}}\) for \(0\le k<D\).
+Starting from \(w_0=1\), put \(w_{k+1}=w_k u_k/a_k\). Then
+\(M W=W J\), with \(W=\operatorname{diag}(w_k)\) positive and
+\(J\) symmetric tridiagonal with diagonal \(b_k\) and adjacent
+entries \(a_k\). The spectral theorem gives a real eigenbasis for \(J\).
+Its first row determines the second component of an eigenvector from
+the first. Each successive row gives the next component since \(a_k>0\).
+Thus each eigenspace has dimension one, and the eigenvalues are distinct.
+The similarity transfers this statement to \(M\).
+
+Any nonzero eigenpolynomial of degree \(k<D\) would have a nonzero term
+of degree \(k+1\) after applying \(\mathcal P_t\). Consequently every
+eigenpolynomial has degree \(D\), and normalization to a monic polynomial
+is unique. By either column formula, if the lowest power present were
+\(k>0\), the coefficient of power \(k-1\) in the image would be
+nonzero. Thus the constant coefficient is nonzero in both bases.
+
+For the eigenvalue bounds return to \eqref{eq:X}. Write
+\(f=\sum_{k=0}^D v_k X^k\) and set
+\[
+ p_0=1,\qquad p_{k+1}=-p_k l_{k+1}/u_k>0 .
+\]
+Multiply row \(k\) of the eigenvalue equation by \(p_k v_k\) and sum.
+The two contributions of \(v_kv_{k+1}\) cancel, giving
+\begin{equation}\label{eq:energy}
+   \lambda\sum_{k=0}^D p_k v_k^2=\sum_{k=0}^D p_k d_k v_k^2 .
+\end{equation}
+Now \(\beta_k>0\) since \(12D^2-12Dk\geq0\), \(6D-2k\geq0\) and
+the remaining terms have positive sum. Moreover,
+\begin{align*}
+ d_D-d_k=(D-k)\bigl(&2+4D(D-k)+4D^2+8k^2+2(D-k)+2D\\
+    &+e(12D+4m+10)+4m(D+k)+m^2+m+t\bigr).
+\end{align*}
+In \eqref{eq:energy}, \(v_0\ne0\) and \(v_D\ne0\). The former makes
+the upper bound strict and the latter makes the lower bound strict.
+\end{proof}
+
+\begin{remark}[Failure of real-root preservation]\label{rem:preserver}
+Theorem~\ref{thm:roots} concerns eigenpolynomials. Even within
+the invariant space, real-rooted inputs can have images with no real
+zeros. For \(D=2\) and \(m=e=t=0\), \eqref{eq:X} gives
+\(\mathcal P_0[(X-12)^2]=60X^2+192\).
+
+On the full polynomial ring, preservation fails for every \(D\ge1\).
+Extend the formulas for
+\(d_k,l_k\) to all \(k\ge1\). Set \(R=|d_{D+1}|+1\) and
+\(p=X^{D-1}(X-R)(X+R)\). The calculation of \eqref{eq:X} gives the
+three highest coefficients of \(\mathcal P_t p\), in descending order,
+\[
+ A_0=-1,\qquad A_1=d_{D+1},\qquad A_2=l_{D+1}-R^2 .
+\]
+These satisfy \(A_1^2-2A_0A_2<0\) since \(l_{D+1}<0\).
+For a polynomial of degree at least two with only real roots \(u_i\)
+counted with multiplicity, expanding \(A_0\prod_i(X-u_i)\) gives
+\(A_1^2-2A_0A_2=A_0^2\sum_i u_i^2\).
+Thus \(p\) has only real zeros and its image has a nonreal zero.
+\end{remark}
+
+\section{Interior collisions}\label{sec:collision}
+
+\begin{lemma}[A local test]\label{lem:test}
+Suppose \(Af^{(3)}+Bf''+Qf'+Vf=0\) with real polynomial coefficients and
+\(f=(X-x)^2g\), where \(x\) is real and \(g(x)\ne0\).
+If \(g\in\mathbb R[X]\) has degree \(n\) and only real roots, then at \(x\)
+\[
+ -(n+2)B^2-3nA'B+3nA(B'+Q)\ge0 .
+\]
+\end{lemma}
+
+\begin{proof}
+Evaluate the equation and its derivative at \(x\), obtaining
+\begin{align}
+ 3Ag'+Bg&=0,\label{eq:jet1}\\
+ 6Ag''+3(A'+B)g'+(B'+Q)g&=0.\label{eq:jet2}
+\end{align}
+Write \(\mathcal D_n(g)=(n-1)(g')^2-ngg''\).
+Laguerre's inequality gives \(\mathcal D_n(g)\ge0\)
+\cite[(4)]{CC}. Indeed, write \(g=c\prod_i(X-u_i)\) with
+\(c\ne0\), listing zeros with multiplicity. For \(v_i=1/(x-u_i)\),
+logarithmic differentiation gives \(g'/g=\sum_i v_i\) and
+\(g''/g=(\sum_i v_i)^2-\sum_i v_i^2\), independently of \(c\). Thus
+\[
+ \frac{\mathcal D_n(g)}{g^2}
+   =n\sum_i v_i^2-\Bigl(\sum_i v_i\Bigr)^2
+   =\sum_{i<j}(v_i-v_j)^2 .
+\]
+The last sum is empty for \(n=0,1\). Eliminating derivatives via
+\eqref{eq:jet1} and~\eqref{eq:jet2} gives
+\[
+ 18A^2\mathcal D_n(g)
+ =\bigl(-(n+2)B^2-3nA'B+3nA(B'+Q)\bigr)g^2 .
+\]
+Division by \(g^2\) proves the claim.
+\end{proof}
+
+\begin{theorem}\label{thm:collision}
+For the operator \eqref{eq:op}, let \(f\) be a monic eigenpolynomial. At a real point \(x\ne0,4\)
+its multiplicity is at most two. If \(x>0\), \(x\ne4\), there is no
+factorization \(f=(X-x)^2g\) with \(g(x)\ne0\) and \(g\) a product of
+real monic linear factors, repetitions allowed.
+\end{theorem}
+
+\begin{proof}
+If the multiplicity \(k\) is at least three, the coefficient of
+\((X-x)^{k-3}\) in the equation comes solely from \(A f'''\).
+It is nonzero since \(A(x)\ne0\). This also disposes of any higher
+multiplicity when several roots coalesce.
+
+A double zero forces \(D\ge2\). If \(D=2\), then \(g=1\) and
+\eqref{eq:jet1} contradicts \(B(x)\ne0\).
+For \(D\ge3\), apply Lemma~\ref{lem:test} with \(Q=C_t\) and \(n=D-2\).
+Write its left-hand side as \(A R\), with \(A<0\) at \(x\).
+The sign of \(R\) can be read without estimating \(g\).
+With \(v=D-3\), expansion gives
+\begin{align*}
+ R={}&(15v+33)x^2+(4v+36)m^2+(92v+252)m+196v+396\\
+ &+x\bigl(36v^3+294v^2+732v+594+(24v^2+111v+135)m\\
+ &\hspace{2.1em}+3(v+1)m^2+e(36v^2+174v+138+12(v+1)m)+3(v+1)t\bigr).
+\end{align*}
+All terms are nonnegative and the constant is positive. Thus \(A<0\)
+makes the right-hand side strictly negative, a contradiction.
+\end{proof}
+
+\section{Two limits at large deformation}\label{sec:large}
+
+For large \(t\) we seek small zeros in the coordinate \(z=tX\)
+and large zeros in the reciprocal coordinate \(z=t/X\).
+In the latter coordinate the factor \(z^D\) in \eqref{eq:profiles}
+reverses the order of the coefficients. Both profiles come from powers
+of linear factors by the coefficient maps \(T_a\) below. The next lemma also follows from
+Katkova, Shapiro and Vishnyakova~\cite[Theorem~6 and Lemma~7(ii)]{KSV}.
+For degree \(n\ge2\), take the Schur--Szeg\H{o} product of \(p(-X)\)
+with \(n!L_n^{(a-1)}(-X)/(a)_n\).
+The latter has coefficients \(\binom nk/(a)_k\) and simple negative
+zeros since \(a-1>-1\) \cite[\S\S18.2, 18.3, 18.5.12]{DLMF}.
+Multiplying ordinary coefficients of like degree and dividing by
+\(\binom nk\) gives \((T_a p)(-X)\). The product has degree \(n\)
+and splits over \(\mathbb R\). Its coefficients have one strict sign,
+so its zeros are negative. The minimum ratio of consecutive moduli
+in increasing order, counting multiplicities, is at least that of
+the Laguerre factor. This bound is strictly greater than one even
+when \(p\) has repeated roots. Degrees zero and
+one are immediate. We give a direct proof using Rolle's theorem.
+
+\begin{lemma}\label{lem:multiplier}
+For \(a>0\) let \(T_a\) divide the coefficient of \(X^k\) by
+\((a)_k=\prod_{i=0}^{k-1}(a+i)\). If a nonzero real polynomial \(p\)
+splits over \(\mathbb R\) and all its zeros are positive, then \(T_a p\)
+has the same degree and all its zeros are positive and simple.
+Repeated zeros of \(p\) are allowed.
+\end{lemma}
+
+\begin{proof}
+Induct on the degree, simultaneously for all \(a>0\). A nonzero constant
+is unchanged. Write \(p=(X-b)g\) with \(b>0\), and put \(h=T_{a+1}g\).
+By the induction hypothesis \(h\) has \(\deg g\) distinct positive zeros.
+Comparison of coefficients gives
+\[
+ aT_a p=(X-ab)h-bXh'.
+\]
+On \(x>0\), the derivative of \(x^a\exp(-x/b)h(x)\) is
+\(-a x^{a-1}\exp(-x/b)(T_a p)(x)/b\). The weighted function is zero at
+\(0\), at the zeros of \(h\), and in the limit at infinity. Rolle's theorem
+gives a derivative zero in each bounded gap. In the last gap, the square
+of the function takes a positive value and tends to zero, so it attains
+a positive maximum in the interior. This supplies one more derivative
+zero, accounting for the full degree of \(T_a p\).
+\end{proof}
+
+\begin{theorem}\label{thm:profiles}
+Fix \(D,m,e\) and let \(t_n>0\) tend to infinity. For each \(n\)
+choose a nonzero eigenpolynomial \(f_n\) of \(\mathcal P_{t_n}\)
+with eigenvalue \(\lambda_n\). Assume \(\lambda_n/t_n\to j\)
+for some \(j\in\{0,\ldots,D\}\). Suppress \(n\) and write
+\(f=\sum_{k=0}^D f_k X^k\). Put
+\[
+ P=T_{1+m/2}T_{(m+1)/2}(X-16)^j,\qquad
+ Q=T_1T_1(X-1)^{D-j}.
+\]
+These polynomials have respectively \(j\) and \(D-j\) distinct positive
+zeros. The following limits hold coefficientwise in \(z\), with the second
+expression on the left interpreted as a polynomial.
+\begin{equation}\label{eq:profiles}
+ \frac{f(z/t)}{f_0}\longrightarrow \frac{P(z)}{P(0)},\qquad
+ \frac{z^D f(t/z)}{t^D f_D}\longrightarrow \frac{Q(z)}{Q(0)}.
+\end{equation}
+\end{theorem}
+
+
+Since \((-n)_k/k!=(-1)^k\binom nk\), with both sides zero
+for \(k>n\), the two normalized profiles in terminating
+hypergeometric notation are
+\[
+ {}_1F_2\bigl(-j\,;\,1+m/2,(m+1)/2\,;\,z/16\bigr),
+ \qquad {}_1F_2\bigl(j-D\,;\,1,1\,;\,z\bigr).
+\]
+
+\begin{proof}
+The zero assertions follow by two applications of
+Lemma~\ref{lem:multiplier}. For each \(t>0\), all four denominators
+in \eqref{eq:profiles} are nonzero by this lemma and Theorem~\ref{thm:finite}.
+Write \(F_k=f_k\) or \(F_k=f_{D-k}\).
+\begin{samepage}
+For \(0\le k<D\), equation~\eqref{eq:X} gives
+\[
+ U_k F_{k+1}=(\lambda-r_k\beta_{r_k}-r_kt)F_k-V_k F_{k-1}.
+\]
+Here \(V_0=0\) and the last term is omitted at \(k=0\). The two choices are as follows.
+\[
+ \begin{array}{c|ccc}
+ F_k & U_k & r_k & V_k\ (k>0)\\ \hline
+ f_k & l_{k+1} & k & u_{k-1}\\
+ f_{D-k} & (k+1)^3 & D-k & l_{D-k+1}
+ \end{array}
+\]
+\end{samepage}%
+Setting \(w_k=F_k/(F_0t^k)\) gives \(w_0=1\) and
+\[
+ U_k w_{k+1}=(\lambda/t-r_k\beta_{r_k}/t-r_k)w_k
+             -V_k w_{k-1}/t^2 .
+\]
+Since \(U_k\ne0\), induction gives limits \(v_k\) with
+\(v_0=1\) and \(U_k v_{k+1}=(j-r_k)v_k\).
+For \(T_aT_b(X-c)^n\) the coefficient \(p_k\) is
+\(\binom nk(-c)^{n-k}/((a)_k(b)_k)\) for \(0\le k\le n\), and zero thereafter.
+Thus for every \(k\ge0\),
+\[
+  c(k+1)(a+k)(b+k)p_{k+1}=(k-n)p_k .
+\]
+For \(P\) the factor on the left is
+\(16(k+1)(1+m/2+k)((m+1)/2+k)=-l_{k+1}\), and \(k-n=k-j\).
+For \(Q\) the factor is \((k+1)^3\), and \(k-n=j-(D-k)\).
+After division by \(p_0\) these are exactly the two recurrences for
+\(v_k\), including the step at \(k=n\) when \(n<D\).
+\end{proof}
+
+\section{From the two scales to an exact count}\label{sec:continuation}
+
+\begin{lemma}\label{lem:branches}
+The ordered eigenvalues \(\lambda_j(t)\) and the coefficients of the
+associated monic polynomials \(f^{(j)}_t\) are continuous on
+\([0,\infty)\). Moreover,
+\[
+  \lim_{t\to\infty}\frac{\lambda_j(t)}{t}=j .
+\]
+\end{lemma}
+
+\begin{proof}
+Write \(M(t)\) for the matrix in the \(y\)-basis. By \eqref{eq:y},
+\(M(t)=M(0)+tS\), where \(S\) is upper triangular with diagonal
+\(0,1,\ldots,D\) and entries \(4k\) in positions \((k-1,k)\).
+At each finite \(t\) the characteristic polynomial of \(M(t)\)
+has \(D+1\) distinct real zeros. The same holds for the characteristic
+polynomial of \(S\), the limit of \(M(t)/t\) as \(t\to\infty\).
+In either case, the determinants defining the characteristic polynomials
+converge pointwise as the matrix approaches its limit. Take disjoint
+closed intervals of arbitrarily small radius centered on the limiting
+zeros. At the two ends of each interval the limiting polynomial has
+opposite signs, and these signs persist for all sufficiently close
+matrices. Each interval therefore contains a zero. Counting the degree
+shows that there is exactly one per interval, in increasing order.
+
+For the eigenpolynomial, take the first recurrence in the proof of
+Theorem~\ref{thm:profiles} and divide by \(f_0\). Starting at \(1\), it
+determines each \(f_k/f_0\) continuously in \(t\). The last ratio
+\(f_D/f_0\) never vanishes. Division by it gives the monic coefficients.
+\end{proof}
+
+Lemma~\ref{lem:branches} identifies the rank in the two limits
+and gives continuity along that branch. The proof combines these
+inputs with the exclusions in Sections~\ref{sec:matrix} and~\ref{sec:collision}.
+At a first collision, all the remaining roots are still real.
+\begin{center}
+\begin{tikzpicture}[font=\footnotesize,box/.style={draw=ink!80,fill=ink!4,
+  align=center,inner sep=4pt,minimum height=10mm}]
+\node[box] (start) at (-4.8,0) {Two scales \(t^{-1},t\) at rank \(j\)\\Theorem~\ref{thm:profiles}, Lemma~\ref{lem:branches}};
+\node[box] (move) at (0,0) {Continuous coefficients\\Lemma~\ref{lem:branches}};
+\node[box] (wall) at (4.8,0) {No endpoint zeros or\\real-root collisions\\Theorems~\ref{thm:finite} and~\ref{thm:collision}};
+\node[box] (end) at (0,-1.60) {Counts \(j,D-j\) for all \(t\ge0\)\\Theorem~\ref{thm:roots}};
+\draw[->,ink] (start.south)|-(end.west);
+\draw[->,ink] (move.south)--(end.north);
+\draw[->,ink] (wall.south)|-(end.east);
+\end{tikzpicture}
+\end{center}
+
+\begin{proof}[Proof of Theorem~\ref{thm:roots}]
+Fix \(j\). By Lemma~\ref{lem:branches} we can apply
+Theorem~\ref{thm:profiles} to the \(j\)-th branch. Surround each zero of
+\(P\) by a small closed interval in \((0,\infty)\), with the intervals
+pairwise disjoint. In the first limit of \eqref{eq:profiles} the opposite
+signs at the endpoints persist. The resulting \(j\) zeros in the
+\(z\)-variable give \(j\) distinct zeros \(X=z/t\) in \((0,4)\) for large
+\(t\). Repeating the argument for \(Q\) gives \(D-j\) zeros \(X=t/z\)
+in \((4,\infty)\). An empty collection of intervals handles either
+constant profile. This accounts for all \(D\) zeros.
+
+Let \(E\subseteq[0,\infty)\) be the set of \(t\) with these distinct
+zeros in the two prescribed intervals. The same argument with sign
+changes and coefficient continuity makes \(E\) relatively open.
+For closedness let \(t_n\in E\) tend to \(t\), and write
+\(f_n=f_{t_n}^{(j)}\). For every zero \(r\) of \(f_n\),
+\[
+ 1+r\leq \prod_{f_n(u)=0}(1+u)=|f_n(-1)|.
+\]
+The right side stays bounded. After taking a subsequence, the full
+vector of zeros converges, with the first \(j\) entries in \([0,4]\)
+and the others in \([4,\infty)\). The product of the corresponding
+monic linear factors is \(f_t^{(j)}\) by continuity. Neither endpoint
+can occur by Theorem~\ref{thm:finite}. A repeated entry would give
+a multiple zero with all remaining factors real, excluded by
+Theorem~\ref{thm:collision}. Hence \(t\in E\). Connectedness now gives
+\(E=[0,\infty)\), and translation by four gives the stated count in \(y\).
+\end{proof}
+
+\section{The sharp deformation range}\label{sec:sharp}
+
+We allow independent shifts in the three factors controlling the
+upward and downward transitions. Let \(a,b,c,d>0\) and \(T\in\mathbb R\).
+Set
+\begin{align*}
+ p&=X(X-4), & F&=(3D-5+c+d)X+4(1+a+b),\\
+ U(k)&=(D-k)(D-k-1+c)(D-k-1+d),\\
+ Q&=(U(1)-U(0))p+(T+4ab)X-16ab .
+\end{align*}
+Consider the operator
+\[
+ \mathcal L_T f=-p^2 f^{(3)}+pF f''+Q f'+U(0)Xf .
+\]
+
+\begin{theorem}\label{thm:sharp}
+For \(D\ge1\) the space of polynomials of degree at most \(D\) is
+invariant under \(\mathcal L_T\). Its restriction has \(D+1\)
+distinct real eigenvalues with the ordered simple zero counts of
+Theorem~\ref{thm:roots} if and only if \(T>0\). In that case each
+eigenvalue \(\lambda\) has a unique monic eigenpolynomial of degree
+\(D\). Its zeros \(r_i\) satisfy, with \(d_D^*=[X^D]\mathcal L_T X^D\),
+\begin{equation}\label{eq:sums}
+ \lambda=16ab\sum_{i=1}^D\frac1{r_i},\qquad
+ d_D^*-\lambda=cd\sum_{i=1}^D r_i .
+\end{equation}
+In particular \(0<\lambda<d_D^*\).
+\end{theorem}
+
+\begin{proof}
+Both expansions in Lemma~\ref{lem:columns} remain tridiagonal.
+The coefficient of degree \(k+1\) is now
+\[
+ -k(k-1)(k-2)+(3D-5+c+d)k(k-1)+(U(1)-U(0))k+U(0)=U(k).
+\]
+In particular \(U(D)=0\). At the other end of each column the
+coefficients in powers of \(X\) and \(X-4\) are, respectively,
+\begin{align*}
+ l_k^*&=-16k(k-1+a)(k-1+b),\\
+ c_k^*&=4k\bigl(T+4(k-1)(3D+c+d-2+a+b-k)\bigr).
+\end{align*}
+For \(T>0\) these have opposite signs for \(1\le k\le D\),
+since the last parenthesis is at least \(2(D-1)+a+b+c+d\).
+Also \(U(k)>0\) for \(0\le k<D\). The proof in
+Section~\ref{sec:matrix} now gives real simple eigenvalues, degree \(D\),
+uniqueness, and nonvanishing at both endpoints.
+
+For the collision test take \(A=-p^2,\ B=pF\) and \(n=D-2\ge0\).
+Substitution in Lemma~\ref{lem:test} gives the expression
+\[
+ A R,\qquad R=DF^2+3n(pF'-p'F+Q).
+\]
+Put \(S=a+b\), \(V=c+d\) and
+\(W(v,w)=n(v^2-vw+w^2+5v+5w+4)+2(1+v+w)^2\).
+Expansion yields
+\begin{align*}
+ R(X)&=16W(a,b)+R_1X+W(c,d)X^2,\\
+ R_1&=36n^3+[84+24(S+V)]n^2+16(1+S)(1+V)\\
+    &\quad+n[3T+12(ab+cd)+8SV+32(S+V)+56].
+\end{align*}
+All coefficients are positive, including at \(n=0\). At \(x>0\),
+\(x\ne4\), this contradicts \(A R\ge0\). Higher multiplicities
+are excluded by the leading derivative as before.
+
+To start the continuation, fix \(T>0\) and add \(sX\partial_X\)
+with \(s\ge0\). The slope matrix in powers of \(X-4\) is unchanged.
+Lemma~\ref{lem:branches} therefore gives \(\lambda_j(T+s)/s\to j\).
+In the two recurrences of Theorem~\ref{thm:profiles} use the fixed
+diagonal of \(\mathcal L_T\) in place of \(r_k\beta_{r_k}\).
+The divisors are now \(l^*_{k+1}\) and
+\(U(D-k-1)=(k+1)(k+c)(k+d)\). The preceding coefficient still has
+a factor \(s^{-2}\) after normalization. Consequently the two profiles
+before division by their constant terms are
+\[
+ T_a T_b(X-16)^j,\qquad T_c T_d(X-1)^{D-j}.
+\]
+Lemma~\ref{lem:multiplier} supplies all the required positive simple
+zeros. Successive coefficient ratios to the constant coefficient
+depend continuously on \(s\) by the first recurrence. The argument
+of Section~\ref{sec:continuation} applies down to \(s=0\), using the
+collision test just proved.
+
+At \(X=0\), logarithmic differentiation gives the first formula
+in \eqref{eq:sums}. Comparing coefficients of \(X^D\) gives the
+second since \(U(D-1)=cd\) and \([X^{D-1}]f=-\sum_i r_i\).
+Conversely, if all the stated counts hold in increasing order, then
+evaluation at \(4\) gives
+\[
+ \lambda_j-4U(0)=4T\sum_i(4-r_i)^{-1}.
+\]
+The sum is negative for \(j=0\) and positive for \(j=D\).
+If \(T\le0\) this forces \(\lambda_0\ge\lambda_D\), a contradiction.
+\end{proof}
+
+For \(a=(m+1)/2,\ b=1+m/2,\ c=d=1\), direct substitution of
+\eqref{eq:sharp} gives \(\mathcal L_T=\mathcal P_t\) and \(d_D^*=d_D\).
+This proves the exact joint range claimed after Theorem~\ref{thm:roots}.
+One useful parametrization takes \(e=\alpha-1/2,\ t=4e(e-1)\)
+for \(\alpha>0\), giving \(T=4\alpha(3D+m+\alpha+1/2)>0\).
+
+\section{Scaling and the two band edges}\label{sec:bands}
+
+In the next sections \(D\to\infty\), \(m>-1\), \(e\in\{0,1\}\)
+and \(t\) satisfies \eqref{eq:sharp}. We allow signed deformations
+with \(t/D^2\to0\), including \(t=0\). When \(m/D\to\rho\), the limit
+\(\rho\) is nonnegative. In fact arbitrary real \(e,t\) satisfying
+\eqref{eq:sharp} with \(\delta=t+e(12D+4m+10)=o(D^2)\) give exactly the
+same conclusions by replacing \((e,t)\) with \((0,\delta)\).
+For \(e=0,1\) the formulas of Lemma~\ref{lem:columns} still apply.
+The signs of the off-diagonal entries in these two bases follow from
+the proof of Theorem~\ref{thm:sharp}. For general real \(e\) the
+coefficient \(c_k\) in that lemma requires the correction
+\(-16ke(e-1)\).
+
+For \(k/D\to s\), the two scaled
+off-diagonal entries have the same limit \(a(\rho,s)\), counting a
+missing entry as zero. The row estimate \eqref{eq:row} will therefore
+give an interval of radius \(2a(\rho,s)\) about the limiting diagonal
+entry \(b(\rho,s)\). The two functions are
+\begin{align*}
+ b(r,s)&=4+(r^2-12)s+(24+4r)s^2-8s^3,\\
+ a(r,s)&=\sqrt{16s^2(1-s)^3(3+r-s)}.
+\end{align*}
+
+For fixed \(\rho\), call the region
+\[
+ 0\le s\le1,\qquad b(\rho,s)-2a(\rho,s)\le x\le b(\rho,s)+2a(\rho,s)
+\]
+the band. Its horizontal coordinate is a matrix site.
+
+\begin{lemma}\label{lem:scaling}
+As \(D\to\infty\), let \(m/D\to\rho\geq0\) and \(k/D\to s\in[0,1]\)
+with \(0\leq k\leq D\). The parameter \(e\) may vary in \(\{0,1\}\).
+Assume \(m>-1\), \eqref{eq:sharp} and \(t=o(D^2)\).
+Then the diagonal entry \(b_k/D^3\) and the adjacent entry
+\(\sqrt{u_{k-1} c_k}/D^3\) tend respectively to \(b(\rho,s)\)
+and \(a(\rho,s)\), taking the adjacent entry to be zero at \(k=0\).
+\end{lemma}
+
+\begin{proof}
+Set \(r=m/D\), \(z=k/D\), \(h=1/D\), \(\eta=e/D\) and \(\xi=t/D^2\).
+The exact scaled entries satisfy
+\begin{align*}
+ b_k/D^3&=b(r,z)+z\big(4\eta r+12\eta+
+ h(r+10z-6)+h(10\eta-2h)+\xi\big),\\
+ u_{k-1}c_k/D^6&=\big(8z(2z-h+2\eta)(3+r+2h+\eta-z)+4z\xi\big)(1-z+h)^3 .
+\end{align*}
+Since \(h,\eta,\xi\) tend to zero, taking the nonnegative square
+root in the second formula proves the assertion.
+\end{proof}
+
+\begin{theorem}\label{thm:bands}
+For every \(r\geq0\), the upper and lower band extrema on \(0\le s\le1\)
+are
+\begin{align*}
+ \max_s \bigl(b(r,s)+2a(r,s)\bigr)&=r^2+4r+8,\\
+ \min_s \bigl(b(r,s)-2a(r,s)\bigr)&=
+       \begin{cases}r^2(9-r)/27&0\le r\le6,\\4&r\ge6.\end{cases}
+\end{align*}
+The upper value is attained at \(1\). The lower value is attained at
+\(s_*=(6-r)(r+3)/(15r+54)\) for \(r\le6\) and at \(s_*=0\) for \(r\ge6\).
+\end{theorem}
+
+\begin{proof}
+Write \(b=b(r,s)\), \(a=a(r,s)\), \(w=r^2+4r+8\) and \(v=r^2(9-r)/27\).
+Expansion yields three factorizations,
+\begin{align*}
+ (b-w)^2-4a^2&=(r+2)^2(1-s)^2\big((r+2)^2+(8r+32)s\big),\\
+ (b-4)^2-4a^2&=s^2(r+2)^3(r+8s-6),\\
+ 729\big((b-v)^2-4a^2\big)&=\big((r-6)^2+24rs\big)
+       \big(r^2-3r-18+(15r+54)s\big)^2.
+\end{align*}
+First \(w-b=(1-s)((r+2)^2+s(4r+16-8s))\ge0\), so the first identity
+gives \(b+2a\le w\), with equality at \(s=1\). For \(r\ge6\),
+\(b-4=s(r^2-12+s(24+4r-8s))\ge0\). The second identity gives
+\(b-2a\ge4\), with equality at \(s=0\).
+
+For \(r<6\) we have \(4-v=(r-6)^2(r+3)/27>0\). Thus \(b-v\)
+is positive at \(s=0\), and cannot vanish on \(0<s<1\) by the last
+identity and \(a>0\). At \(s=1\), \(b=w>4\). It follows that
+\(b-2a\ge v\). The squared linear factor vanishes at \(s_*\), which
+lies in \((0,1)\) since \(15r+54-(6-r)(r+3)=r^2+12r+36>0\).
+At \(r=6\) that site is \(0\).
+\end{proof}
+
+The upper bound in Theorem~\ref{thm:finite} has exactly this leading
+term. At the finite ratio \(r=m/D\),
+\[
+ \frac{d_D}{D^3}=r^2+4r+8+
+ \frac{4+r+e(12+4r)}D+\frac{2+10e+t}{D^2}.
+\]
+Thus even before passing to the limit we have an explicit upper
+bound on every scaled eigenvalue.
+
+Figure~\ref{fig:bands} shows how the minimizing site moves to \(s=0\)
+when \(\rho\) reaches \(6\). At a given height, compare the band
+with the fraction of scaled eigenvalues below that height.
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[x=.96cm,y=1cm,font=\small]
+\begin{scope}[shift={(0,0)}]
+\draw[black!40] (0,0) -- (5.6,0) (0,3.4) -- (5.6,3.4);
+\draw[black!55] (4.45,0) -- (4.45,3.4) (0,0) -- (0,3.4);
+\path[fill=ink!18] plot coordinates {
+(0.0000,1.7000) (0.0667,1.7133) (0.1333,1.7267) (0.2000,1.7404) (0.2667,1.7544)
+(0.3333,1.7685) (0.4000,1.7830) (0.4667,1.7976) (0.5333,1.8126) (0.6000,1.8277)
+(0.6667,1.8432) (0.7333,1.8590) (0.8000,1.8750) (0.8667,1.8913) (0.9333,1.9080)
+(1.0000,1.9249) (1.0667,1.9422) (1.1333,1.9598) (1.2000,1.9778) (1.2667,1.9961)
+(1.3333,2.0148) (1.4000,2.0339) (1.4667,2.0534) (1.5333,2.0733) (1.6000,2.0936)
+(1.6667,2.1143) (1.7333,2.1356) (1.8000,2.1572) (1.8667,2.1794) (1.9333,2.2021)
+(2.0000,2.2253) (2.0667,2.2491) (2.1333,2.2735) (2.2000,2.2984) (2.2667,2.3240)
+(2.3333,2.3502) (2.4000,2.3771) (2.4667,2.4047) (2.5333,2.4331) (2.6000,2.4623)
+(2.6667,2.4923) (2.7333,2.5231) (2.8000,2.5549) (2.8667,2.5876) (2.9333,2.6214)
+(3.0000,2.6562) (3.0667,2.6923) (3.1333,2.7295) (3.2000,2.7680) (3.2667,2.8080)
+(3.3333,2.8495) (3.4000,2.8927) (3.4667,2.9376) (3.5333,2.9845) (3.6000,3.0336)
+(3.6667,3.0852) (3.7333,3.1395) (3.8000,3.1971) (3.8667,3.2586) (3.9333,3.3252)
+(4.0000,3.4000) (4.0000,3.4000) (3.9333,3.3048) (3.8667,3.2016) (3.8000,3.0937)
+(3.7333,2.9825) (3.6667,2.8687) (3.6000,2.7532) (3.5333,2.6363) (3.4667,2.5185)
+(3.4000,2.4003) (3.3333,2.2820) (3.2667,2.1639) (3.2000,2.0464) (3.1333,1.9297)
+(3.0667,1.8141) (3.0000,1.7000) (2.9333,1.5875) (2.8667,1.4770) (2.8000,1.3687)
+(2.7333,1.2628) (2.6667,1.1596) (2.6000,1.0593) (2.5333,0.9621) (2.4667,0.8683)
+(2.4000,0.7781) (2.3333,0.6917) (2.2667,0.6093) (2.2000,0.5313) (2.1333,0.4576)
+(2.0667,0.3887) (2.0000,0.3247) (1.9333,0.2658) (1.8667,0.2122) (1.8000,0.1641)
+(1.7333,0.1218) (1.6667,0.0854) (1.6000,0.0552) (1.5333,0.0314) (1.4667,0.0141)
+(1.4000,0.0036) (1.3333,0.0000) (1.2667,0.0036) (1.2000,0.0146) (1.1333,0.0332)
+(1.0667,0.0595) (1.0000,0.0938) (0.9333,0.1363) (0.8667,0.1872) (0.8000,0.2466)
+(0.7333,0.3148) (0.6667,0.3920) (0.6000,0.4783) (0.5333,0.5740) (0.4667,0.6792)
+(0.4000,0.7942) (0.3333,0.9192) (0.2667,1.0543) (0.2000,1.1997) (0.1333,1.3557)
+(0.0667,1.5224) (0.0000,1.7000)
+} -- cycle;
+\draw[ink,thick] plot coordinates {
+(0.0000,1.7000) (0.0667,1.7133) (0.1333,1.7267) (0.2000,1.7404) (0.2667,1.7544)
+(0.3333,1.7685) (0.4000,1.7830) (0.4667,1.7976) (0.5333,1.8126) (0.6000,1.8277)
+(0.6667,1.8432) (0.7333,1.8590) (0.8000,1.8750) (0.8667,1.8913) (0.9333,1.9080)
+(1.0000,1.9249) (1.0667,1.9422) (1.1333,1.9598) (1.2000,1.9778) (1.2667,1.9961)
+(1.3333,2.0148) (1.4000,2.0339) (1.4667,2.0534) (1.5333,2.0733) (1.6000,2.0936)
+(1.6667,2.1143) (1.7333,2.1356) (1.8000,2.1572) (1.8667,2.1794) (1.9333,2.2021)
+(2.0000,2.2253) (2.0667,2.2491) (2.1333,2.2735) (2.2000,2.2984) (2.2667,2.3240)
+(2.3333,2.3502) (2.4000,2.3771) (2.4667,2.4047) (2.5333,2.4331) (2.6000,2.4623)
+(2.6667,2.4923) (2.7333,2.5231) (2.8000,2.5549) (2.8667,2.5876) (2.9333,2.6214)
+(3.0000,2.6562) (3.0667,2.6923) (3.1333,2.7295) (3.2000,2.7680) (3.2667,2.8080)
+(3.3333,2.8495) (3.4000,2.8927) (3.4667,2.9376) (3.5333,2.9845) (3.6000,3.0336)
+(3.6667,3.0852) (3.7333,3.1395) (3.8000,3.1971) (3.8667,3.2586) (3.9333,3.3252)
+(4.0000,3.4000)
+};
+\draw[ink,thick,dashed] plot coordinates {
+(0.0000,1.7000) (0.0667,1.5224) (0.1333,1.3557) (0.2000,1.1997) (0.2667,1.0543)
+(0.3333,0.9192) (0.4000,0.7942) (0.4667,0.6792) (0.5333,0.5740) (0.6000,0.4783)
+(0.6667,0.3920) (0.7333,0.3148) (0.8000,0.2466) (0.8667,0.1872) (0.9333,0.1363)
+(1.0000,0.0938) (1.0667,0.0595) (1.1333,0.0332) (1.2000,0.0146) (1.2667,0.0036)
+(1.3333,0.0000) (1.4000,0.0036) (1.4667,0.0141) (1.5333,0.0314) (1.6000,0.0552)
+(1.6667,0.0854) (1.7333,0.1218) (1.8000,0.1641) (1.8667,0.2122) (1.9333,0.2658)
+(2.0000,0.3247) (2.0667,0.3887) (2.1333,0.4576) (2.2000,0.5313) (2.2667,0.6093)
+(2.3333,0.6917) (2.4000,0.7781) (2.4667,0.8683) (2.5333,0.9621) (2.6000,1.0593)
+(2.6667,1.1596) (2.7333,1.2628) (2.8000,1.3687) (2.8667,1.4770) (2.9333,1.5875)
+(3.0000,1.7000) (3.0667,1.8141) (3.1333,1.9297) (3.2000,2.0464) (3.2667,2.1639)
+(3.3333,2.2820) (3.4000,2.4003) (3.4667,2.5185) (3.5333,2.6363) (3.6000,2.7532)
+(3.6667,2.8687) (3.7333,2.9825) (3.8000,3.0937) (3.8667,3.2016) (3.9333,3.3048)
+(4.0000,3.4000)
+};
+\draw[black,thin] plot coordinates {
+(4.4500,0.0001) (4.4677,0.0001) (4.4677,0.0798) (4.4854,0.0798) (4.4854,0.1579)
+(4.5031,0.1579) (4.5031,0.2343) (4.5208,0.2343) (4.5208,0.3091) (4.5385,0.3091)
+(4.5385,0.3823) (4.5562,0.3823) (4.5562,0.4538) (4.5738,0.4538) (4.5738,0.5237)
+(4.5915,0.5237) (4.5915,0.5919) (4.6092,0.5919) (4.6092,0.6586) (4.6269,0.6586)
+(4.6269,0.7236) (4.6446,0.7236) (4.6446,0.7870) (4.6623,0.7870) (4.6623,0.8488)
+(4.6800,0.8488) (4.6800,0.9090) (4.6977,0.9090) (4.6977,0.9676) (4.7154,0.9676)
+(4.7154,1.0246) (4.7331,1.0246) (4.7331,1.0800) (4.7508,1.0800) (4.7508,1.1338)
+(4.7685,1.1338) (4.7685,1.1859) (4.7862,1.1859) (4.7862,1.2364) (4.8038,1.2364)
+(4.8038,1.2853) (4.8215,1.2853) (4.8215,1.3325) (4.8392,1.3325) (4.8392,1.3780)
+(4.8569,1.3780) (4.8569,1.4218) (4.8746,1.4218) (4.8746,1.4638) (4.8923,1.4638)
+(4.8923,1.5040) (4.9100,1.5040) (4.9100,1.5424) (4.9277,1.5424) (4.9277,1.5787)
+(4.9454,1.5787) (4.9454,1.6129) (4.9631,1.6129) (4.9631,1.6449) (4.9808,1.6449)
+(4.9808,1.6741) (4.9985,1.6741) (4.9985,1.6998) (5.0162,1.6998) (5.0162,1.7188)
+(5.0338,1.7188) (5.0338,1.7366) (5.0515,1.7366) (5.0515,1.7614) (5.0692,1.7614)
+(5.0692,1.7902) (5.0869,1.7902) (5.0869,1.8217) (5.1046,1.8217) (5.1046,1.8556)
+(5.1223,1.8556) (5.1223,1.8916) (5.1400,1.8916) (5.1400,1.9296) (5.1577,1.9296)
+(5.1577,1.9695) (5.1754,1.9695) (5.1754,2.0112) (5.1931,2.0112) (5.1931,2.0547)
+(5.2108,2.0547) (5.2108,2.0999) (5.2285,2.0999) (5.2285,2.1468) (5.2462,2.1468)
+(5.2462,2.1954) (5.2638,2.1954) (5.2638,2.2457) (5.2815,2.2457) (5.2815,2.2975)
+(5.2992,2.2975) (5.2992,2.3510) (5.3169,2.3510) (5.3169,2.4061) (5.3346,2.4061)
+(5.3346,2.4629) (5.3523,2.4629) (5.3523,2.5212) (5.3700,2.5212) (5.3700,2.5811)
+(5.3877,2.5811) (5.3877,2.6427) (5.4054,2.6427) (5.4054,2.7058) (5.4231,2.7058)
+(5.4231,2.7706) (5.4408,2.7706) (5.4408,2.8370) (5.4585,2.8370) (5.4585,2.9049)
+(5.4762,2.9049) (5.4762,2.9746) (5.4938,2.9746) (5.4938,3.0458) (5.5115,3.0458)
+(5.5115,3.1187) (5.5292,3.1187) (5.5292,3.1932) (5.5469,3.1932) (5.5469,3.2693)
+(5.5646,3.2693) (5.5646,3.3472) (5.5823,3.3472) (5.5823,3.4266) (5.6000,3.4266)
+};
+\fill (1.33333,0) circle (2.1pt);
+\node[left,font=\footnotesize] at (0,3.4) {$H_\rho=8$};
+\node[rotate=90] at (-.48,1.7) {$\lambda/D^3$};
+\node[left,font=\footnotesize] at (0,0) {$L_\rho=0$};
+\node[above] at (2,3.5) {$\rho=0$};
+\node[below] at (2,-.02) {$s$};
+\node[below,font=\footnotesize] at (4.45,-.14) {$0$};
+\node[below,font=\footnotesize] at (5.025,-.14) {$F_D^{\mathrm{spec}}$};
+\node[below,font=\footnotesize] at (5.60,-.14) {$1$};
+\node[below] at (0,-.02) {$0$};
+\node[below] at (4,-.02) {$1$};
+\end{scope}
+\begin{scope}[shift={(7.95,0)}]
+\draw[black!40] (0,0) -- (5.6,0) (0,3.4) -- (5.6,3.4);
+\draw[black!55] (4.45,0) -- (4.45,3.4) (0,0) -- (0,3.4);
+\path[fill=ink!18] plot coordinates {
+(0.0000,0.2519) (0.0667,0.2869) (0.1333,0.3222) (0.2000,0.3579) (0.2667,0.3940)
+(0.3333,0.4305) (0.4000,0.4673) (0.4667,0.5046) (0.5333,0.5422) (0.6000,0.5802)
+(0.6667,0.6186) (0.7333,0.6575) (0.8000,0.6968) (0.8667,0.7365) (0.9333,0.7766)
+(1.0000,0.8173) (1.0667,0.8583) (1.1333,0.8999) (1.2000,0.9419) (1.2667,0.9844)
+(1.3333,1.0274) (1.4000,1.0710) (1.4667,1.1150) (1.5333,1.1596) (1.6000,1.2048)
+(1.6667,1.2505) (1.7333,1.2968) (1.8000,1.3437) (1.8667,1.3912) (1.9333,1.4393)
+(2.0000,1.4880) (2.0667,1.5374) (2.1333,1.5875) (2.2000,1.6383) (2.2667,1.6897)
+(2.3333,1.7420) (2.4000,1.7949) (2.4667,1.8487) (2.5333,1.9032) (2.6000,1.9586)
+(2.6667,2.0148) (2.7333,2.0719) (2.8000,2.1300) (2.8667,2.1889) (2.9333,2.2489)
+(3.0000,2.3099) (3.0667,2.3720) (3.1333,2.4352) (3.2000,2.4995) (3.2667,2.5651)
+(3.3333,2.6320) (3.4000,2.7003) (3.4667,2.7700) (3.5333,2.8413) (3.6000,2.9142)
+(3.6667,2.9889) (3.7333,3.0657) (3.8000,3.1446) (3.8667,3.2261) (3.9333,3.3108)
+(4.0000,3.4000) (4.0000,3.4000) (3.9333,3.3012) (3.8667,3.1995) (3.8000,3.0965)
+(3.7333,2.9928) (3.6667,2.8888) (3.6000,2.7847) (3.5333,2.6808) (3.4667,2.5774)
+(3.4000,2.4745) (3.3333,2.3724) (3.2667,2.2711) (3.2000,2.1708) (3.1333,2.0716)
+(3.0667,1.9737) (3.0000,1.8771) (2.9333,1.7820) (2.8667,1.6884) (2.8000,1.5964)
+(2.7333,1.5062) (2.6667,1.4178) (2.6000,1.3314) (2.5333,1.2469) (2.4667,1.1645)
+(2.4000,1.0842) (2.3333,1.0063) (2.2667,0.9306) (2.2000,0.8573) (2.1333,0.7865)
+(2.0667,0.7183) (2.0000,0.6527) (1.9333,0.5898) (1.8667,0.5297) (1.8000,0.4724)
+(1.7333,0.4181) (1.6667,0.3667) (1.6000,0.3184) (1.5333,0.2732) (1.4667,0.2313)
+(1.4000,0.1926) (1.3333,0.1572) (1.2667,0.1252) (1.2000,0.0967) (1.1333,0.0718)
+(1.0667,0.0504) (1.0000,0.0327) (0.9333,0.0188) (0.8667,0.0086) (0.8000,0.0024)
+(0.7333,0.0000) (0.6667,0.0017) (0.6000,0.0074) (0.5333,0.0172) (0.4667,0.0312)
+(0.4000,0.0495) (0.3333,0.0721) (0.2667,0.0990) (0.2000,0.1304) (0.1333,0.1663)
+(0.0667,0.2068) (0.0000,0.2519)
+} -- cycle;
+\draw[ink,thick] plot coordinates {
+(0.0000,0.2519) (0.0667,0.2869) (0.1333,0.3222) (0.2000,0.3579) (0.2667,0.3940)
+(0.3333,0.4305) (0.4000,0.4673) (0.4667,0.5046) (0.5333,0.5422) (0.6000,0.5802)
+(0.6667,0.6186) (0.7333,0.6575) (0.8000,0.6968) (0.8667,0.7365) (0.9333,0.7766)
+(1.0000,0.8173) (1.0667,0.8583) (1.1333,0.8999) (1.2000,0.9419) (1.2667,0.9844)
+(1.3333,1.0274) (1.4000,1.0710) (1.4667,1.1150) (1.5333,1.1596) (1.6000,1.2048)
+(1.6667,1.2505) (1.7333,1.2968) (1.8000,1.3437) (1.8667,1.3912) (1.9333,1.4393)
+(2.0000,1.4880) (2.0667,1.5374) (2.1333,1.5875) (2.2000,1.6383) (2.2667,1.6897)
+(2.3333,1.7420) (2.4000,1.7949) (2.4667,1.8487) (2.5333,1.9032) (2.6000,1.9586)
+(2.6667,2.0148) (2.7333,2.0719) (2.8000,2.1300) (2.8667,2.1889) (2.9333,2.2489)
+(3.0000,2.3099) (3.0667,2.3720) (3.1333,2.4352) (3.2000,2.4995) (3.2667,2.5651)
+(3.3333,2.6320) (3.4000,2.7003) (3.4667,2.7700) (3.5333,2.8413) (3.6000,2.9142)
+(3.6667,2.9889) (3.7333,3.0657) (3.8000,3.1446) (3.8667,3.2261) (3.9333,3.3108)
+(4.0000,3.4000)
+};
+\draw[ink,thick,dashed] plot coordinates {
+(0.0000,0.2519) (0.0667,0.2068) (0.1333,0.1663) (0.2000,0.1304) (0.2667,0.0990)
+(0.3333,0.0721) (0.4000,0.0495) (0.4667,0.0312) (0.5333,0.0172) (0.6000,0.0074)
+(0.6667,0.0017) (0.7333,0.0000) (0.8000,0.0024) (0.8667,0.0086) (0.9333,0.0188)
+(1.0000,0.0327) (1.0667,0.0504) (1.1333,0.0718) (1.2000,0.0967) (1.2667,0.1252)
+(1.3333,0.1572) (1.4000,0.1926) (1.4667,0.2313) (1.5333,0.2732) (1.6000,0.3184)
+(1.6667,0.3667) (1.7333,0.4181) (1.8000,0.4724) (1.8667,0.5297) (1.9333,0.5898)
+(2.0000,0.6527) (2.0667,0.7183) (2.1333,0.7865) (2.2000,0.8573) (2.2667,0.9306)
+(2.3333,1.0063) (2.4000,1.0842) (2.4667,1.1645) (2.5333,1.2469) (2.6000,1.3314)
+(2.6667,1.4178) (2.7333,1.5062) (2.8000,1.5964) (2.8667,1.6884) (2.9333,1.7820)
+(3.0000,1.8771) (3.0667,1.9737) (3.1333,2.0716) (3.2000,2.1708) (3.2667,2.2711)
+(3.3333,2.3724) (3.4000,2.4745) (3.4667,2.5774) (3.5333,2.6808) (3.6000,2.7847)
+(3.6667,2.8888) (3.7333,2.9928) (3.8000,3.0965) (3.8667,3.1995) (3.9333,3.3012)
+(4.0000,3.4000)
+};
+\draw[black,thin] plot coordinates {
+(4.4500,0.0042) (4.4677,0.0042) (4.4677,0.0377) (4.4854,0.0377) (4.4854,0.0699)
+(4.5031,0.0699) (4.5031,0.1009) (4.5208,0.1009) (4.5208,0.1304) (4.5385,0.1304)
+(4.5385,0.1585) (4.5562,0.1585) (4.5562,0.1849) (4.5738,0.1849) (4.5738,0.2094)
+(4.5915,0.2094) (4.5915,0.2314) (4.6092,0.2314) (4.6092,0.2487) (4.6269,0.2487)
+(4.6269,0.2624) (4.6446,0.2624) (4.6446,0.2818) (4.6623,0.2818) (4.6623,0.3051)
+(4.6800,0.3051) (4.6800,0.3309) (4.6977,0.3309) (4.6977,0.3589) (4.7154,0.3589)
+(4.7154,0.3888) (4.7331,0.3888) (4.7331,0.4204) (4.7508,0.4204) (4.7508,0.4537)
+(4.7685,0.4537) (4.7685,0.4887) (4.7862,0.4887) (4.7862,0.5251) (4.8038,0.5251)
+(4.8038,0.5630) (4.8215,0.5630) (4.8215,0.6023) (4.8392,0.6023) (4.8392,0.6431)
+(4.8569,0.6431) (4.8569,0.6852) (4.8746,0.6852) (4.8746,0.7286) (4.8923,0.7286)
+(4.8923,0.7733) (4.9100,0.7733) (4.9100,0.8193) (4.9277,0.8193) (4.9277,0.8665)
+(4.9454,0.8665) (4.9454,0.9150) (4.9631,0.9150) (4.9631,0.9647) (4.9808,0.9647)
+(4.9808,1.0157) (4.9985,1.0157) (4.9985,1.0678) (5.0162,1.0678) (5.0162,1.1211)
+(5.0338,1.1211) (5.0338,1.1756) (5.0515,1.1756) (5.0515,1.2312) (5.0692,1.2312)
+(5.0692,1.2880) (5.0869,1.2880) (5.0869,1.3460) (5.1046,1.3460) (5.1046,1.4051)
+(5.1223,1.4051) (5.1223,1.4653) (5.1400,1.4653) (5.1400,1.5266) (5.1577,1.5266)
+(5.1577,1.5890) (5.1754,1.5890) (5.1754,1.6526) (5.1931,1.6526) (5.1931,1.7173)
+(5.2108,1.7173) (5.2108,1.7830) (5.2285,1.7830) (5.2285,1.8499) (5.2462,1.8499)
+(5.2462,1.9179) (5.2638,1.9179) (5.2638,1.9869) (5.2815,1.9869) (5.2815,2.0570)
+(5.2992,2.0570) (5.2992,2.1282) (5.3169,2.1282) (5.3169,2.2005) (5.3346,2.2005)
+(5.3346,2.2739) (5.3523,2.2739) (5.3523,2.3484) (5.3700,2.3484) (5.3700,2.4239)
+(5.3877,2.4239) (5.3877,2.5005) (5.4054,2.5005) (5.4054,2.5782) (5.4231,2.5782)
+(5.4231,2.6569) (5.4408,2.6569) (5.4408,2.7368) (5.4585,2.7368) (5.4585,2.8176)
+(5.4762,2.8176) (5.4762,2.8996) (5.4938,2.8996) (5.4938,2.9826) (5.5115,2.9826)
+(5.5115,3.0667) (5.5292,3.0667) (5.5292,3.1519) (5.5469,3.1519) (5.5469,3.2381)
+(5.5646,3.2381) (5.5646,3.3254) (5.5823,3.3254) (5.5823,3.4138) (5.6000,3.4138)
+};
+\fill (0.72727,0) circle (2.1pt);
+\node[left,font=\footnotesize] at (0,3.4) {$H_\rho=29$};
+\node[rotate=90] at (-.48,1.7) {$\lambda/D^3$};
+\node[left,font=\footnotesize] at (0,0) {$L_\rho=2$};
+\node[above] at (2,3.5) {$\rho=3$};
+\node[below] at (2,-.02) {$s$};
+\node[below,font=\footnotesize] at (4.45,-.14) {$0$};
+\node[below,font=\footnotesize] at (5.025,-.14) {$F_D^{\mathrm{spec}}$};
+\node[below,font=\footnotesize] at (5.60,-.14) {$1$};
+\node[below] at (0,-.02) {$0$};
+\node[below] at (4,-.02) {$1$};
+\end{scope}
+\begin{scope}[shift={(0,-5.05)}]
+\draw[black!40] (0,0) -- (5.6,0) (0,3.4) -- (5.6,3.4);
+\draw[black!55] (4.45,0) -- (4.45,3.4) (0,0) -- (0,3.4);
+\path[fill=ink!18] plot coordinates {
+(0.0000,0.0000) (0.0667,0.0427) (0.1333,0.0856) (0.2000,0.1289) (0.2667,0.1726)
+(0.3333,0.2165) (0.4000,0.2608) (0.4667,0.3055) (0.5333,0.3505) (0.6000,0.3958)
+(0.6667,0.4415) (0.7333,0.4876) (0.8000,0.5340) (0.8667,0.5808) (0.9333,0.6280)
+(1.0000,0.6756) (1.0667,0.7236) (1.1333,0.7720) (1.2000,0.8208) (1.2667,0.8700)
+(1.3333,0.9196) (1.4000,0.9697) (1.4667,1.0202) (1.5333,1.0711) (1.6000,1.1225)
+(1.6667,1.1744) (1.7333,1.2267) (1.8000,1.2795) (1.8667,1.3328) (1.9333,1.3866)
+(2.0000,1.4409) (2.0667,1.4957) (2.1333,1.5511) (2.2000,1.6070) (2.2667,1.6635)
+(2.3333,1.7205) (2.4000,1.7782) (2.4667,1.8364) (2.5333,1.8952) (2.6000,1.9547)
+(2.6667,2.0148) (2.7333,2.0756) (2.8000,2.1371) (2.8667,2.1992) (2.9333,2.2621)
+(3.0000,2.3258) (3.0667,2.3902) (3.1333,2.4554) (3.2000,2.5215) (3.2667,2.5884)
+(3.3333,2.6562) (3.4000,2.7250) (3.4667,2.7948) (3.5333,2.8656) (3.6000,2.9376)
+(3.6667,3.0107) (3.7333,3.0852) (3.8000,3.1610) (3.8667,3.2385) (3.9333,3.3179)
+(4.0000,3.4000) (4.0000,3.4000) (3.9333,3.3128) (3.8667,3.2243) (3.8000,3.1354)
+(3.7333,3.0464) (3.6667,2.9575) (3.6000,2.8687) (3.5333,2.7804) (3.4667,2.6925)
+(3.4000,2.6052) (3.3333,2.5185) (3.2667,2.4325) (3.2000,2.3473) (3.1333,2.2629)
+(3.0667,2.1794) (3.0000,2.0969) (2.9333,2.0153) (2.8667,1.9348) (2.8000,1.8554)
+(2.7333,1.7771) (2.6667,1.7000) (2.6000,1.6241) (2.5333,1.5495) (2.4667,1.4762)
+(2.4000,1.4042) (2.3333,1.3337) (2.2667,1.2645) (2.2000,1.1968) (2.1333,1.1306)
+(2.0667,1.0659) (2.0000,1.0028) (1.9333,0.9413) (1.8667,0.8815) (1.8000,0.8233)
+(1.7333,0.7668) (1.6667,0.7121) (1.6000,0.6591) (1.5333,0.6079) (1.4667,0.5586)
+(1.4000,0.5111) (1.3333,0.4656) (1.2667,0.4219) (1.2000,0.3803) (1.1333,0.3406)
+(1.0667,0.3029) (1.0000,0.2673) (0.9333,0.2338) (0.8667,0.2024) (0.8000,0.1732)
+(0.7333,0.1461) (0.6667,0.1212) (0.6000,0.0986) (0.5333,0.0782) (0.4667,0.0601)
+(0.4000,0.0443) (0.3333,0.0309) (0.2667,0.0198) (0.2000,0.0112) (0.1333,0.0050)
+(0.0667,0.0013) (0.0000,0.0000)
+} -- cycle;
+\draw[ink,thick] plot coordinates {
+(0.0000,0.0000) (0.0667,0.0427) (0.1333,0.0856) (0.2000,0.1289) (0.2667,0.1726)
+(0.3333,0.2165) (0.4000,0.2608) (0.4667,0.3055) (0.5333,0.3505) (0.6000,0.3958)
+(0.6667,0.4415) (0.7333,0.4876) (0.8000,0.5340) (0.8667,0.5808) (0.9333,0.6280)
+(1.0000,0.6756) (1.0667,0.7236) (1.1333,0.7720) (1.2000,0.8208) (1.2667,0.8700)
+(1.3333,0.9196) (1.4000,0.9697) (1.4667,1.0202) (1.5333,1.0711) (1.6000,1.1225)
+(1.6667,1.1744) (1.7333,1.2267) (1.8000,1.2795) (1.8667,1.3328) (1.9333,1.3866)
+(2.0000,1.4409) (2.0667,1.4957) (2.1333,1.5511) (2.2000,1.6070) (2.2667,1.6635)
+(2.3333,1.7205) (2.4000,1.7782) (2.4667,1.8364) (2.5333,1.8952) (2.6000,1.9547)
+(2.6667,2.0148) (2.7333,2.0756) (2.8000,2.1371) (2.8667,2.1992) (2.9333,2.2621)
+(3.0000,2.3258) (3.0667,2.3902) (3.1333,2.4554) (3.2000,2.5215) (3.2667,2.5884)
+(3.3333,2.6562) (3.4000,2.7250) (3.4667,2.7948) (3.5333,2.8656) (3.6000,2.9376)
+(3.6667,3.0107) (3.7333,3.0852) (3.8000,3.1610) (3.8667,3.2385) (3.9333,3.3179)
+(4.0000,3.4000)
+};
+\draw[ink,thick,dashed] plot coordinates {
+(0.0000,0.0000) (0.0667,0.0013) (0.1333,0.0050) (0.2000,0.0112) (0.2667,0.0198)
+(0.3333,0.0309) (0.4000,0.0443) (0.4667,0.0601) (0.5333,0.0782) (0.6000,0.0986)
+(0.6667,0.1212) (0.7333,0.1461) (0.8000,0.1732) (0.8667,0.2024) (0.9333,0.2338)
+(1.0000,0.2673) (1.0667,0.3029) (1.1333,0.3406) (1.2000,0.3803) (1.2667,0.4219)
+(1.3333,0.4656) (1.4000,0.5111) (1.4667,0.5586) (1.5333,0.6079) (1.6000,0.6591)
+(1.6667,0.7121) (1.7333,0.7668) (1.8000,0.8233) (1.8667,0.8815) (1.9333,0.9413)
+(2.0000,1.0028) (2.0667,1.0659) (2.1333,1.1306) (2.2000,1.1968) (2.2667,1.2645)
+(2.3333,1.3337) (2.4000,1.4042) (2.4667,1.4762) (2.5333,1.5495) (2.6000,1.6241)
+(2.6667,1.7000) (2.7333,1.7771) (2.8000,1.8554) (2.8667,1.9348) (2.9333,2.0153)
+(3.0000,2.0969) (3.0667,2.1794) (3.1333,2.2629) (3.2000,2.3473) (3.2667,2.4325)
+(3.3333,2.5185) (3.4000,2.6052) (3.4667,2.6925) (3.5333,2.7804) (3.6000,2.8687)
+(3.6667,2.9575) (3.7333,3.0464) (3.8000,3.1354) (3.8667,3.2243) (3.9333,3.3128)
+(4.0000,3.4000)
+};
+\draw[black,thin] plot coordinates {
+(4.4500,-0.0033) (4.4677,-0.0033) (4.4677,0.0083) (4.4854,0.0083) (4.4854,0.0251)
+(4.5031,0.0251) (4.5031,0.0451) (4.5208,0.0451) (4.5208,0.0676) (4.5385,0.0676)
+(4.5385,0.0922) (4.5562,0.0922) (4.5562,0.1187) (4.5738,0.1187) (4.5738,0.1469)
+(4.5915,0.1469) (4.5915,0.1768) (4.6092,0.1768) (4.6092,0.2081) (4.6269,0.2081)
+(4.6269,0.2408) (4.6446,0.2408) (4.6446,0.2748) (4.6623,0.2748) (4.6623,0.3101)
+(4.6800,0.3101) (4.6800,0.3467) (4.6977,0.3467) (4.6977,0.3844) (4.7154,0.3844)
+(4.7154,0.4232) (4.7331,0.4232) (4.7331,0.4632) (4.7508,0.4632) (4.7508,0.5042)
+(4.7685,0.5042) (4.7685,0.5463) (4.7862,0.5463) (4.7862,0.5894) (4.8038,0.5894)
+(4.8038,0.6335) (4.8215,0.6335) (4.8215,0.6786) (4.8392,0.6786) (4.8392,0.7246)
+(4.8569,0.7246) (4.8569,0.7716) (4.8746,0.7716) (4.8746,0.8195) (4.8923,0.8195)
+(4.8923,0.8684) (4.9100,0.8684) (4.9100,0.9182) (4.9277,0.9182) (4.9277,0.9688)
+(4.9454,0.9688) (4.9454,1.0203) (4.9631,1.0203) (4.9631,1.0727) (4.9808,1.0727)
+(4.9808,1.1260) (4.9985,1.1260) (4.9985,1.1801) (5.0162,1.1801) (5.0162,1.2351)
+(5.0338,1.2351) (5.0338,1.2909) (5.0515,1.2909) (5.0515,1.3475) (5.0692,1.3475)
+(5.0692,1.4050) (5.0869,1.4050) (5.0869,1.4632) (5.1046,1.4632) (5.1046,1.5223)
+(5.1223,1.5223) (5.1223,1.5822) (5.1400,1.5822) (5.1400,1.6429) (5.1577,1.6429)
+(5.1577,1.7043) (5.1754,1.7043) (5.1754,1.7666) (5.1931,1.7666) (5.1931,1.8296)
+(5.2108,1.8296) (5.2108,1.8935) (5.2285,1.8935) (5.2285,1.9581) (5.2462,1.9581)
+(5.2462,2.0234) (5.2638,2.0234) (5.2638,2.0896) (5.2815,2.0896) (5.2815,2.1565)
+(5.2992,2.1565) (5.2992,2.2241) (5.3169,2.2241) (5.3169,2.2926) (5.3346,2.2926)
+(5.3346,2.3617) (5.3523,2.3617) (5.3523,2.4317) (5.3700,2.4317) (5.3700,2.5024)
+(5.3877,2.5024) (5.3877,2.5738) (5.4054,2.5738) (5.4054,2.6460) (5.4231,2.6460)
+(5.4231,2.7189) (5.4408,2.7189) (5.4408,2.7925) (5.4585,2.7925) (5.4585,2.8669)
+(5.4762,2.8669) (5.4762,2.9421) (5.4938,2.9421) (5.4938,3.0179) (5.5115,3.0179)
+(5.5115,3.0945) (5.5292,3.0945) (5.5292,3.1719) (5.5469,3.1719) (5.5469,3.2500)
+(5.5646,3.2500) (5.5646,3.3288) (5.5823,3.3288) (5.5823,3.4083) (5.6000,3.4083)
+};
+\fill (0.00000,0) circle (2.1pt);
+\node[left,font=\footnotesize] at (0,3.4) {$H_\rho=68$};
+\node[rotate=90] at (-.48,1.7) {$\lambda/D^3$};
+\node[left,font=\footnotesize] at (0,0) {$L_\rho=4$};
+\node[above] at (2,3.5) {$\rho=6$};
+\node[below] at (2,-.02) {$s$};
+\node[below,font=\footnotesize] at (4.45,-.14) {$0$};
+\node[below,font=\footnotesize] at (5.025,-.14) {$F_D^{\mathrm{spec}}$};
+\node[below,font=\footnotesize] at (5.60,-.14) {$1$};
+\node[below] at (0,-.02) {$0$};
+\node[below] at (4,-.02) {$1$};
+\end{scope}
+\begin{scope}[shift={(7.95,-5.05)}]
+\draw[black!40] (0,0) -- (5.6,0) (0,3.4) -- (5.6,3.4);
+\draw[black!55] (4.45,0) -- (4.45,3.4) (0,0) -- (0,3.4);
+\path[fill=ink!18] plot coordinates {
+(0.0000,0.0000) (0.0667,0.0454) (0.1333,0.0911) (0.2000,0.1371) (0.2667,0.1834)
+(0.3333,0.2299) (0.4000,0.2767) (0.4667,0.3238) (0.5333,0.3713) (0.6000,0.4190)
+(0.6667,0.4670) (0.7333,0.5153) (0.8000,0.5639) (0.8667,0.6129) (0.9333,0.6621)
+(1.0000,0.7117) (1.0667,0.7616) (1.1333,0.8118) (1.2000,0.8624) (1.2667,0.9133)
+(1.3333,0.9646) (1.4000,1.0162) (1.4667,1.0682) (1.5333,1.1205) (1.6000,1.1732)
+(1.6667,1.2263) (1.7333,1.2798) (1.8000,1.3336) (1.8667,1.3879) (1.9333,1.4425)
+(2.0000,1.4976) (2.0667,1.5530) (2.1333,1.6089) (2.2000,1.6653) (2.2667,1.7220)
+(2.3333,1.7792) (2.4000,1.8369) (2.4667,1.8950) (2.5333,1.9537) (2.6000,2.0128)
+(2.6667,2.0724) (2.7333,2.1325) (2.8000,2.1931) (2.8667,2.2543) (2.9333,2.3160)
+(3.0000,2.3783) (3.0667,2.4412) (3.1333,2.5047) (3.2000,2.5688) (3.2667,2.6336)
+(3.3333,2.6990) (3.4000,2.7651) (3.4667,2.8320) (3.5333,2.8996) (3.6000,2.9680)
+(3.6667,3.0373) (3.7333,3.1075) (3.8000,3.1787) (3.8667,3.2510) (3.9333,3.3246)
+(4.0000,3.4000) (4.0000,3.4000) (3.9333,3.3214) (3.8667,3.2422) (3.8000,3.1628)
+(3.7333,3.0835) (3.6667,3.0043) (3.6000,2.9254) (3.5333,2.8468) (3.4667,2.7687)
+(3.4000,2.6910) (3.3333,2.6138) (3.2667,2.5372) (3.2000,2.4612) (3.1333,2.3858)
+(3.0667,2.3110) (3.0000,2.2370) (2.9333,2.1636) (2.8667,2.0911) (2.8000,2.0193)
+(2.7333,1.9483) (2.6667,1.8782) (2.6000,1.8089) (2.5333,1.7405) (2.4667,1.6730)
+(2.4000,1.6065) (2.3333,1.5409) (2.2667,1.4763) (2.2000,1.4127) (2.1333,1.3501)
+(2.0667,1.2885) (2.0000,1.2281) (1.9333,1.1686) (1.8667,1.1103) (1.8000,1.0532)
+(1.7333,0.9971) (1.6667,0.9423) (1.6000,0.8886) (1.5333,0.8361) (1.4667,0.7848)
+(1.4000,0.7348) (1.3333,0.6860) (1.2667,0.6385) (1.2000,0.5922) (1.1333,0.5473)
+(1.0667,0.5037) (1.0000,0.4614) (0.9333,0.4206) (0.8667,0.3810) (0.8000,0.3429)
+(0.7333,0.3062) (0.6667,0.2709) (0.6000,0.2370) (0.5333,0.2046) (0.4667,0.1737)
+(0.4000,0.1443) (0.3333,0.1164) (0.2667,0.0900) (0.2000,0.0652) (0.1333,0.0419)
+(0.0667,0.0201) (0.0000,0.0000)
+} -- cycle;
+\draw[ink,thick] plot coordinates {
+(0.0000,0.0000) (0.0667,0.0454) (0.1333,0.0911) (0.2000,0.1371) (0.2667,0.1834)
+(0.3333,0.2299) (0.4000,0.2767) (0.4667,0.3238) (0.5333,0.3713) (0.6000,0.4190)
+(0.6667,0.4670) (0.7333,0.5153) (0.8000,0.5639) (0.8667,0.6129) (0.9333,0.6621)
+(1.0000,0.7117) (1.0667,0.7616) (1.1333,0.8118) (1.2000,0.8624) (1.2667,0.9133)
+(1.3333,0.9646) (1.4000,1.0162) (1.4667,1.0682) (1.5333,1.1205) (1.6000,1.1732)
+(1.6667,1.2263) (1.7333,1.2798) (1.8000,1.3336) (1.8667,1.3879) (1.9333,1.4425)
+(2.0000,1.4976) (2.0667,1.5530) (2.1333,1.6089) (2.2000,1.6653) (2.2667,1.7220)
+(2.3333,1.7792) (2.4000,1.8369) (2.4667,1.8950) (2.5333,1.9537) (2.6000,2.0128)
+(2.6667,2.0724) (2.7333,2.1325) (2.8000,2.1931) (2.8667,2.2543) (2.9333,2.3160)
+(3.0000,2.3783) (3.0667,2.4412) (3.1333,2.5047) (3.2000,2.5688) (3.2667,2.6336)
+(3.3333,2.6990) (3.4000,2.7651) (3.4667,2.8320) (3.5333,2.8996) (3.6000,2.9680)
+(3.6667,3.0373) (3.7333,3.1075) (3.8000,3.1787) (3.8667,3.2510) (3.9333,3.3246)
+(4.0000,3.4000)
+};
+\draw[ink,thick,dashed] plot coordinates {
+(0.0000,0.0000) (0.0667,0.0201) (0.1333,0.0419) (0.2000,0.0652) (0.2667,0.0900)
+(0.3333,0.1164) (0.4000,0.1443) (0.4667,0.1737) (0.5333,0.2046) (0.6000,0.2370)
+(0.6667,0.2709) (0.7333,0.3062) (0.8000,0.3429) (0.8667,0.3810) (0.9333,0.4206)
+(1.0000,0.4614) (1.0667,0.5037) (1.1333,0.5473) (1.2000,0.5922) (1.2667,0.6385)
+(1.3333,0.6860) (1.4000,0.7348) (1.4667,0.7848) (1.5333,0.8361) (1.6000,0.8886)
+(1.6667,0.9423) (1.7333,0.9971) (1.8000,1.0532) (1.8667,1.1103) (1.9333,1.1686)
+(2.0000,1.2281) (2.0667,1.2885) (2.1333,1.3501) (2.2000,1.4127) (2.2667,1.4763)
+(2.3333,1.5409) (2.4000,1.6065) (2.4667,1.6730) (2.5333,1.7405) (2.6000,1.8089)
+(2.6667,1.8782) (2.7333,1.9483) (2.8000,2.0193) (2.8667,2.0911) (2.9333,2.1636)
+(3.0000,2.2370) (3.0667,2.3110) (3.1333,2.3858) (3.2000,2.4612) (3.2667,2.5372)
+(3.3333,2.6138) (3.4000,2.6910) (3.4667,2.7687) (3.5333,2.8468) (3.6000,2.9254)
+(3.6667,3.0043) (3.7333,3.0835) (3.8000,3.1628) (3.8667,3.2422) (3.9333,3.3214)
+(4.0000,3.4000)
+};
+\draw[black,thin] plot coordinates {
+(4.4500,-0.0006) (4.4677,-0.0006) (4.4677,0.0279) (4.4854,0.0279) (4.4854,0.0578)
+(4.5031,0.0578) (4.5031,0.0889) (4.5208,0.0889) (4.5208,0.1212) (4.5385,0.1212)
+(4.5385,0.1546) (4.5562,0.1546) (4.5562,0.1890) (4.5738,0.1890) (4.5738,0.2244)
+(4.5915,0.2244) (4.5915,0.2608) (4.6092,0.2608) (4.6092,0.2981) (4.6269,0.2981)
+(4.6269,0.3363) (4.6446,0.3363) (4.6446,0.3754) (4.6623,0.3754) (4.6623,0.4153)
+(4.6800,0.4153) (4.6800,0.4561) (4.6977,0.4561) (4.6977,0.4976) (4.7154,0.4976)
+(4.7154,0.5400) (4.7331,0.5400) (4.7331,0.5831) (4.7508,0.5831) (4.7508,0.6269)
+(4.7685,0.6269) (4.7685,0.6715) (4.7862,0.6715) (4.7862,0.7169) (4.8038,0.7169)
+(4.8038,0.7630) (4.8215,0.7630) (4.8215,0.8097) (4.8392,0.8097) (4.8392,0.8572)
+(4.8569,0.8572) (4.8569,0.9053) (4.8746,0.9053) (4.8746,0.9542) (4.8923,0.9542)
+(4.8923,1.0037) (4.9100,1.0037) (4.9100,1.0538) (4.9277,1.0538) (4.9277,1.1047)
+(4.9454,1.1047) (4.9454,1.1562) (4.9631,1.1562) (4.9631,1.2083) (4.9808,1.2083)
+(4.9808,1.2610) (4.9985,1.2610) (4.9985,1.3144) (5.0162,1.3144) (5.0162,1.3684)
+(5.0338,1.3684) (5.0338,1.4231) (5.0515,1.4231) (5.0515,1.4783) (5.0692,1.4783)
+(5.0692,1.5342) (5.0869,1.5342) (5.0869,1.5907) (5.1046,1.5907) (5.1046,1.6477)
+(5.1223,1.6477) (5.1223,1.7054) (5.1400,1.7054) (5.1400,1.7637) (5.1577,1.7637)
+(5.1577,1.8225) (5.1754,1.8225) (5.1754,1.8820) (5.1931,1.8820) (5.1931,1.9420)
+(5.2108,1.9420) (5.2108,2.0026) (5.2285,2.0026) (5.2285,2.0638) (5.2462,2.0638)
+(5.2462,2.1256) (5.2638,2.1256) (5.2638,2.1880) (5.2815,2.1880) (5.2815,2.2509)
+(5.2992,2.2509) (5.2992,2.3144) (5.3169,2.3144) (5.3169,2.3784) (5.3346,2.3784)
+(5.3346,2.4430) (5.3523,2.4430) (5.3523,2.5082) (5.3700,2.5082) (5.3700,2.5739)
+(5.3877,2.5739) (5.3877,2.6402) (5.4054,2.6402) (5.4054,2.7071) (5.4231,2.7071)
+(5.4231,2.7745) (5.4408,2.7745) (5.4408,2.8424) (5.4585,2.8424) (5.4585,2.9109)
+(5.4762,2.9109) (5.4762,2.9800) (5.4938,2.9800) (5.4938,3.0496) (5.5115,3.0496)
+(5.5115,3.1197) (5.5292,3.1197) (5.5292,3.1904) (5.5469,3.1904) (5.5469,3.2616)
+(5.5646,3.2616) (5.5646,3.3334) (5.5823,3.3334) (5.5823,3.4057) (5.6000,3.4057)
+};
+\fill (0.00000,0) circle (2.1pt);
+\node[left,font=\footnotesize] at (0,3.4) {$H_\rho=125$};
+\node[rotate=90] at (-.48,1.7) {$\lambda/D^3$};
+\node[left,font=\footnotesize] at (0,0) {$L_\rho=4$};
+\node[above] at (2,3.5) {$\rho=9$};
+\node[below] at (2,-.02) {$s$};
+\node[below,font=\footnotesize] at (4.45,-.14) {$0$};
+\node[below,font=\footnotesize] at (5.025,-.14) {$F_D^{\mathrm{spec}}$};
+\node[below,font=\footnotesize] at (5.60,-.14) {$1$};
+\node[below] at (0,-.02) {$0$};
+\node[below] at (4,-.02) {$1$};
+\end{scope}
+\end{tikzpicture}
+\caption{The vertical coordinate is the scaled spectral value.
+In each panel the solid and dashed curves show
+\(b(\rho,s)+2a(\rho,s)\) and \(b(\rho,s)-2a(\rho,s)\).
+The dot marks the minimizing site. At the same height \(x\), the
+horizontal coordinate on the right gives the empirical spectral CDF
+\(F_D^{\mathrm{spec}}(x)=\#\{j:\lambda_j/D^3\le x\}/(D+1)\).
+Horizontal segments mark its jumps. The staircase starts and ends at
+the two extreme eigenvalues, which can lie beyond the gray lines.
+Here \(D=64,\ m=\rho D,\ e=t=0\). Vertical scales vary by panel.}
+\label{fig:bands}
+\end{figure}
+
+\section{The limiting spectral distribution}\label{sec:distribution}
+
+Write \(L_\rho,H_\rho\) for the minimum and maximum in
+Theorem~\ref{thm:bands}, respectively. Define
+\[
+ B_\rho(s,u)=b(\rho,s)+2a(\rho,s)\cos u.
+\]
+\begin{theorem}\label{thm:weak}
+Let \(D\to\infty\) with \(m>-1\), \(m/D\to\rho\),
+\(e\in\{0,1\}\), \(t=o(D^2)\) and \eqref{eq:sharp} at every degree.
+All parameters may depend on \(D\).
+For each \(\varepsilon>0\), all the scaled eigenvalues \(\lambda_j/D^3\)
+lie in \((L_\rho-\varepsilon,H_\rho+\varepsilon)\) for all sufficiently
+large \(D\). For every continuous function \(\varphi\colon\mathbb R\to\mathbb R\),
+\begin{equation}\label{eq:weak}
+ \lim_{D\to\infty}\frac1{D+1}\sum_{j=0}^{D}\varphi(\lambda_j/D^3)
+ =\int_0^1\frac1\pi\int_0^\pi \varphi(B_\rho(s,u))\,du\,ds.
+\end{equation}
+Thus the empirical spectral measures converge weakly to the law of
+\(B_\rho(S,U)\) for independent uniform variables \(S\) on \([0,1]\)
+and \(U\) on \([0,\pi]\).
+\end{theorem}
+
+Write \(K=J/D^3\), with diagonal entries \(\delta_k\) and
+\(\alpha_k=K_{k-1,k}=a_{k-1}/D^3\) for \(1\le k\le D\).
+For row estimates set \(\alpha_0=\alpha_{D+1}=0\).
+\begin{proof}
+Take a component of maximal absolute value in an eigenvector. The
+corresponding row of the eigenvalue equation gives
+\begin{equation}\label{eq:row}
+ |\lambda_j/D^3-\delta_k|\leq \alpha_k+\alpha_{k+1}.
+\end{equation}
+For any sequence of such rows, pass to a subsequence with \(k/D\to s\).
+By Lemma~\ref{lem:scaling}, the diagonal tends to \(b=b(\rho,s)\)
+and both adjacent entries tend to \(a=a(\rho,s)\), including at
+the endpoints where \(a=0\). This rules out any subsequence violating
+the claimed inclusion.
+
+For the moments use the test vector \(w_i=\cos((i-p)u)\).
+At \(p=k\), averaging \((K^\ell w)_k\) over the angle will select
+\((K^\ell)_{kk}\). First allow any \(p\in\{0,\ldots,D\}\) and keep
+it fixed during the induction as the row moves to a neighbor.
+
+The product \((K^\ell w)_k\) sums over paths of
+length \(\ell\) from \(k\) with steps \(0,\pm1\), multiplying the
+matrix entries along the path and the value of \(w\) at its endpoint.
+For every fixed integer \(\ell\ge0\), if \(k/D\to s\) then
+\begin{equation}\label{eq:walk}
+ (K^\ell w)_k-B_\rho(s,u)^\ell w_k\longrightarrow0
+\end{equation}
+uniformly over \(p\) and \(0\le u\le\pi\). It suffices to let \(p\)
+vary arbitrarily and to test every convergent sequence of angles, since
+any sequence violating uniformity has a subsequence on which the angles
+converge. The assertion holds identically for \(\ell=0\). In the induction step each existing neighbor has the same
+limiting site \(s\). Its error is multiplied by a bounded coefficient.
+Extending the cosine formula to indices outside the matrix, use
+\(w_{k-1}+w_{k+1}=2\cos(u)w_k\). The remaining error is
+\[
+ B_\rho(s,u)^\ell\big((\delta_k-b)w_k+
+ (\alpha_k-a)w_{k-1}+(\alpha_{k+1}-a)w_{k+1}\big),
+\]
+which tends uniformly to zero. At the boundary the missing neighbor
+has coefficient zero in the matrix and \(a=0\) in the limit.
+
+Set \(p=k\) and average in \(u\). The average of \(w_i\) vanishes unless
+\(i=k\), in which case it equals one. Only closed walks remain, giving
+\[
+ (K^\ell)_{kk}\ \longrightarrow\
+ G_\ell(s)=\frac1\pi\int_0^\pi B_\rho(s,u)^\ell\,du .
+\]
+The function \(G_\ell\) is continuous. Divide \([0,1]\) into \(D+1\)
+equal cells. For \(0\le k\le D\), the cell
+\([k/(D+1),(k+1)/(D+1)]\) contains \(k/D\). The difference
+between \((K^\ell)_{kk}\) and \(G_\ell(x)\) tends uniformly to zero for
+\(x\) in cell \(k\), since otherwise exceptional cells have a subsequence
+with \(k/D\) convergent and \(x\) tending to the same limit. Integrating
+over the cells yields
+\[
+ \frac1{D+1}\sum_{j=0}^D(\lambda_j/D^3)^\ell
+ =\frac{\operatorname{tr}(K^\ell)}{D+1}
+ \longrightarrow\int_0^1 G_\ell(s)\,ds .
+\]
+This proves \eqref{eq:weak} for polynomials. The interval
+\([L_\rho-1,H_\rho+1]\) contains the range of \(B_\rho\) and eventually
+all scaled eigenvalues. Uniform polynomial approximation on that interval
+proves the assertion for continuous \(\varphi\).
+\end{proof}
+
+\begin{remark}\label{rem:arrays}
+Here are the reductions to two results on varying matrices.
+In \cite[Theorems~1.4 and~1.10]{KVA}, take \(n=D+1,\ N=D\), so
+\(n/N\to1\). Use \(\widetilde b_k=\delta_k\) and
+\(\widetilde a_k=\alpha_k\) through \(k=D\). For \(k>D\) take
+\(\widetilde b_k=H_\rho,\ \widetilde a_k=1/D\).
+Expanding the characteristic determinant of each leading block
+along its last row gives
+\[
+ Q_0=1,\quad Q_1=x-\widetilde b_0,\qquad
+ Q_{k+1}=(x-\widetilde b_k)Q_k-\widetilde a_k^2 Q_{k-1}\quad(k\ge1).
+\]
+Dividing \(Q_k\) by \(\prod_{i=1}^k\widetilde a_i>0\)
+gives the recurrence of Kuijlaars and Van Assche. At \(k=n\) its
+zeros are precisely the eigenvalues of \(K\).
+The extension matches \(b(\rho,1)=H_\rho,\ a(\rho,1)=0\) in the limit,
+with both functions continued constantly to \(s>1\).
+Lemma~\ref{lem:scaling} includes \(s=0\) as required for the extreme
+zeros. Compare the row bound in \cite[(3.9)]{KVA}.
+
+For \(a>0\) the substitution \(x=b+2a\cos u\) converts the arcsine
+average on \([b-2a,b+2a]\) to the angular average used here.
+At \(a=0\) both evaluate the test function at \(b\).
+By the row bounds we can first cut off continuous tests outside a
+compact neighborhood of the limiting interval. To allow repeated
+or missing dimensions, pass from any subsequence to strictly
+increasing dimensions and fill gaps with \(m=\rho D,\ e=t=0\).
+This preserves the hypotheses. The limits on the filled sequence
+therefore give the same limits on the original sequence.
+
+The same filling works for \cite[Theorem~6]{Shapiro}.
+The matrices have bandwidth one on each side and bounded entries.
+Compactness and the moving-site limits give uniform approximation
+along each diagonal by its continuous limit. For \(k\in\mathbb Z\),
+\[
+ [z^k]\bigl(b+a(z+z^{-1})\bigr)^\ell
+ =\frac1\pi\int_0^\pi B_\rho(s,u)^\ell\cos(ku)\,du .
+\]
+Indeed both sides start at \(\mathbf 1_{k=0}\) for \(\ell=0\)
+and obey the same recurrence by the cosine addition formula.
+Thus the constant coefficient in the trace formula is \(G_\ell(s)\).
+\end{remark}
+
+\section{Ordered eigenvalues and the two edges}\label{sec:quantile}
+
+Let \(F_\rho(x)\) denote the distribution function of the law in
+Theorem~\ref{thm:weak}, with the convention \(\Pr(B_\rho(S,U)\le x)\).
+\begin{theorem}\label{thm:quantile}
+The limiting law is atomless with support \([L_\rho,H_\rho]\).
+For \(0\le\theta\le1\) let \(\Lambda(\rho,\theta)\) be the unique point in
+that interval satisfying \(F_\rho(\Lambda(\rho,\theta))=\theta\).
+Under the hypotheses of Theorem~\ref{thm:weak}, if \(j/D\to\theta\), then
+\[
+ \frac{\lambda_j}{D^3}\longrightarrow\Lambda(\rho,\theta).
+\]
+In particular \(\Lambda(\rho,0)=L_\rho\) and
+\(\Lambda(\rho,1)=H_\rho\), with the explicit values of
+Theorem~\ref{thm:bands}. This covers fixed ranks from either end and,
+more generally, all ranks within \(o(D)\) of that end.
+\end{theorem}
+
+\begin{proof}
+Use normalized area on the open rectangle \(0<s<1,\ 0<u<\pi\).
+For each \(s\), the section of a level set of \(B_\rho\) contains at
+most one point, since \(a(\rho,s)>0\) and cosine is strictly decreasing.
+Thus each level has area zero. By dominated convergence \(F_\rho\)
+is continuous. The image lies in \([L_\rho,H_\rho]\). To see that every
+interior interval has positive mass, let \(s_*\) be the minimizing site
+of Theorem~\ref{thm:bands} and consider
+\[
+  (s,u)=\big((1-v)s_*+v,(1-v)\pi\big),\qquad 0\le v\le 1 .
+\]
+The values at the two ends are \(L_\rho\) and \(H_\rho\). The open
+segment lies inside the rectangle, so the inverse image of every open
+subinterval of \((L_\rho,H_\rho)\) contains a nonempty open set.
+Consequently \(F_\rho\) increases strictly from zero to one on the
+stated support.
+
+For \(x_1<x_2\), use the function equal to one on
+\((-\infty,x_1]\), zero on \([x_2,\infty)\) and linear in between.
+Its limiting average lies between \(F_\rho(x_1)\) and \(F_\rho(x_2)\).
+Put \(q=\Lambda(\rho,\theta)\). If \(L_\rho\le x_1<x_2<q\), this
+average is less than \(\theta\). Whenever \(\lambda_j/D^3\le x_1\)
+the empirical average is at least \((j+1)/(D+1)\to\theta\).
+By \eqref{eq:weak}, eventually \(\lambda_j/D^3>x_1\).
+If \(q<x_1<x_2\le H_\rho\), the limiting average exceeds \(\theta\),
+whereas \(\lambda_j/D^3\ge x_2\) would force the empirical average
+to be at most \(j/(D+1)\). Thus eventually \(\lambda_j/D^3<x_2\).
+Together with the uniform bounds in Theorem~\ref{thm:weak}, the same
+argument gives convergence when \(q\) is an endpoint.
+\end{proof}
+
+\section{The zero law of a single eigenpolynomial}\label{sec:measures}
+
+The \(D+1\) eigenvalues in \eqref{eq:weak} label \(D+1\) different
+polynomials. We now keep one label at each degree and count the \(D\)
+zeros of that polynomial. The spectral quantile selects the constant
+in the equation for its limiting zero law.
+
+\begin{theorem}[Joint limit]\label{thm:measure}
+Let \(D\to\infty\) with \(m>-1\), \(m/D\to\rho\),
+\(e\in\{0,1\}\), \(t=o(D^2)\), \eqref{eq:sharp} and
+\(j/D\to\theta\in[0,1]\). All parameters may depend on \(D\).
+For the zeros \(r_1,\ldots,r_D\) in the \(X\)-coordinate of the monic
+eigenpolynomial of \(\lambda_j\), put
+\[
+ \nu_{D,j}=\frac{1}{D}\sum_{i=1}^D\delta_{r_i-4}.
+\]
+Then
+\[
+ \left(\frac{\lambda_j}{D^3},\nu_{D,j}\right)
+   \longrightarrow \big(\Lambda(\rho,\theta),\nu_{\rho,\theta}\big)
+\]
+with weak convergence in the measure coordinate. The limit
+\(\nu=\nu_{\rho,\theta}\) is the unique probability measure on \(\mathbb R\) with
+\(\nu([-4,\infty))=1\) whose Cauchy transform
+\(G(y)=\int (y-u)^{-1}\,d\nu(u)\) satisfies
+\begin{equation}\label{eq:cauchy}
+ \begin{aligned}
+ 0={}&-y^2 X^2 G(y)^3+yX(3X+4\rho)G(y)^2\\
+     &+y(\rho^2-3X)G(y)+X-\Lambda(\rho,\theta),
+ \qquad X=y+4 ,
+ \end{aligned}
+\end{equation}
+for \(y\in\mathbb C\setminus[-4,\infty)\). It has no atoms, and
+\[
+ \nu((-4,0))=\theta,\qquad \nu((0,\infty))=1-\theta .
+\]
+\end{theorem}
+
+\begin{proof}
+Write \(\Lambda=\Lambda(\rho,\theta)\). We first work on a compact
+interval so that no bound on the largest zero is needed.
+
+\smallskip\noindent\emph{The equation for a subsequential limit.}
+Replace each zero \(r_i>0\) by \(z_i=1/(1+r_i)\). On the compact interval
+\([0,1]\), every subsequence of these empirical probability measures has
+a further weakly convergent subsequence. Write \(\sigma\) for its limit.
+The point \(z=0\) represents infinity. For \(X\notin[0,\infty)\) the kernel
+\[
+ k_X(z)=\frac{z}{(X+1)z-1}
+\]
+is continuous even at \(z=0\), and \(k_X(z_i)=1/(X-r_i)\).
+Write \(S_k=D^{-1}\sum_i k_X(z_i)^k\), \(h=1/D\), and let \(f\) denote
+the monic eigenpolynomial in \(X\). Differentiating its product of linear
+factors gives the exact identities
+\begin{equation}\label{eq:jets}
+ \frac{f'}{Df}=S_1,\qquad
+ \frac{f''}{D^2f}=S_1^2-hS_2,\qquad
+ \frac{f'''}{D^3f}=S_1^3-3hS_1S_2+2h^2S_3 .
+\end{equation}
+Indeed, derivatives of order \(k\) select ordered tuples of distinct
+factors. At order three the three equal-pair conditions subtract the
+all-equal tuples three times, so two copies must be added back.
+All three averages converge by continuity of the kernels. Divide
+\eqref{eq:op} with \(\mathcal P_t f=\lambda_j f\) by \(D^3 f\).
+The coefficients \(B/D\) and \(C_t/D^2\) tend to
+\(X(X-4)(3X+4\rho)\) and \((X-4)(\rho^2-3X)\), respectively. The extra term \(tX/D^2\) vanishes.
+Theorem~\ref{thm:quantile} and \eqref{eq:jets} give \eqref{eq:cauchy}
+with \(G(y)=\int k_X\,d\sigma\) for now.
+
+\smallskip\noindent\emph{Mass at infinity and uniqueness.}
+For \(\kappa>0\), take \(X=-1/\kappa\) and put
+\[
+ q_\kappa=XG(X-4)=\int_{[0,1]}\frac{z}{z+\kappa(1-z)}\,d\sigma(z)\in[0,1].
+\]
+Multiplication of \eqref{eq:cauchy} by \(-\kappa\) gives \(R_\kappa(q_\kappa)=0\), where
+\begin{equation}\label{eq:residual}
+ \begin{aligned}
+ R_\kappa(q)={}&-(1+4\kappa)^2q^3+(1+4\kappa)(3-4\rho \kappa)q^2\\
+          &-(1+4\kappa)(3+\rho^2\kappa)q+1+\Lambda \kappa .
+ \end{aligned}
+\end{equation}
+Let \(\kappa\downarrow0\). Dominated convergence gives \(q_\kappa\to\sigma((0,1])\).
+Since \(R_0(q)=(1-q)^3\), the limit is one. Thus \(\sigma(\{0\})=0\).
+
+For \(q,q'\in[0,1]\) the difference \(R_\kappa(q)-R_\kappa(q')\) equals
+\(-(1+4\kappa)(q-q')\) times
+\[
+ \begin{aligned}
+ &(1-q)^2+(1-q)(1-q')+(1-q')^2\\
+ &\qquad+4\kappa(q^2+qq'+q'^2)+4\rho \kappa(q+q')+\rho^2 \kappa .
+ \end{aligned}
+\]
+The displayed sum is strictly positive for \(\kappa>0\).
+Its first line vanishes only at \(q=q'=1\), where the second is
+positive. Hence \(q_\kappa\) is uniquely specified for every \(\kappa>0\).
+
+Values of \(q_\kappa\) near \(\kappa=0\) ruled out mass at infinity.
+To recover the moments, now let \(\kappa\) approach \(1\) from above.
+For \(0\le v\le1/2\) put \(M_k(v)=\int z^k/(1-vz)\,d\sigma(z)\).
+At \(\kappa=(1-v)^{-1}\) the denominator \(z+\kappa(1-z)\) equals
+\((1-vz)/(1-v)\), so \(q_\kappa=(1-v)M_1(v)\). Starting at \(k=1\),
+we can therefore use, for \(0<v\le1/2\),
+\[
+ M_k(0)=\lim_{v\downarrow0}M_k(v),\qquad
+ M_{k+1}(v)=\frac{M_k(v)-M_k(0)}{v}.
+\]
+The integrands are bounded by two, so the first equality follows by
+dominated convergence. This determines all positive moments, and the
+zeroth moment is one. Uniform polynomial approximation on \([0,1]\)
+determines \(\sigma\) uniquely. Consequently the entire sequence of
+compactified measures converges, since otherwise a subsequence outside a
+neighborhood of \(\sigma\) would have a further subsequence converging to
+\(\sigma\).
+
+\smallskip\noindent\emph{Returning to the real line.}
+Since \(z=1/(1+X)\) and \(y=X-4\), we recover the zero coordinate
+as \(y=z^{-1}-5\) for \(z>0\). The map is continuous on \((0,1]\)
+and \(\sigma(\{0\})=0\). For an open subset of
+the real line, its inverse image with \(0\) removed is relatively open
+and has the same limiting mass as the full inverse image. The open-set
+criterion for weak convergence therefore gives weak convergence of
+\(\nu_{D,j}\) to the image \(\nu\) of \(\sigma\). This is a probability
+measure on \([-4,\infty)\), and the kernel identity gives its usual
+Cauchy transform in \eqref{eq:cauchy}. Conversely, any probability
+measure on that half-line satisfying the equation pushes forward under
+\(u\mapsto1/(5+u)\) to a compactified solution. The preceding uniqueness
+argument then identifies the original measure as well.
+
+\smallskip\noindent\emph{Point masses.}
+Fix \(a\in\mathbb R\) and let \(\eta\downarrow0\).
+The kernel \(i\eta/(a+i\eta-u)\) has modulus at most one and tends
+to the indicator of \(u=a\). Hence \(i\eta G(a+i\eta)\to w=\nu(\{a\})\).
+For \(a\notin\{-4,0\}\), multiply \eqref{eq:cauchy} by \((i\eta)^3\) and
+pass to the limit to obtain \(-a^2(a+4)^2 w^3=0\). At the two exceptional
+points multiplication by \(i\eta\) gives, respectively,
+\[
+ -4w(2w+\rho)^2=0,\qquad 16w^2(3+\rho-w)=0 .
+\]
+In each case \(0\le w\le1\) implies \(w=0\). The two intervals in
+Theorem~\ref{thm:roots} are now continuity sets in the \(y\)-coordinate.
+Their masses \(j/D\) and \(1-j/D\) converge to the stated values. Together
+with Theorem~\ref{thm:quantile} this proves the joint limit.
+\end{proof}
+
+\section{The density and the gap in the zero distribution}\label{sec:density}
+
+Return to the original zero coordinate \(X=y+4\). Write \(\mu\) for
+the translate by \(4\) of the limiting measure in Theorem~\ref{thm:measure}.
+Put \(r=\rho\), \(\Lambda=\Lambda(r,\theta)\), \(L=L_r\) and \(H=H_r\).
+The masses \(\theta\) and \(1-\theta\) on the two sides of \(4\) will
+select the branch of an algebraic function. Define
+\[
+ G_X(z)=G(z-4),\qquad h(z)=z(z-4)G_X(z).
+\]
+Multiplication of \eqref{eq:cauchy} by \(-z(z-4)\) gives
+\begin{equation}\label{eq:zero-cubic}
+ P(z,h)=h^3-(3z+4r)h^2-(z-4)(r^2-3z)h-z(z-4)(z-\Lambda)=0 .
+\end{equation}
+Define the polynomial \(C\) of degree at most two by
+\begin{align*}
+ [z^2]C &= 27(H-\Lambda)^2,\\
+ C(0)&=16r^3(2\Lambda+r^3+6r^2+12r),\\
+ C(4)&=-256(\Lambda-4)(r+3)^3.
+\end{align*}
+For later use set \(c_r=4r^3/(27(r+2))\).
+
+\begin{theorem}[Zero density and support]\label{thm:density}
+The measure \(\mu\) is absolutely continuous. At \(x>0\) put
+\(\Delta(x)=-x(x-4)C(x)\). Where \(\Delta(x)<0\), there is exactly
+one root \(h_+(x)\) of \(P(x,\cdot)\) with positive imaginary part.
+A density of \(\mu\) is
+\begin{equation}\label{eq:density}
+ f(x)=\frac{\operatorname{Im} h_+(x)}{\pi x|x-4|}
+ \qquad (x>0,\ \Delta(x)<0)
+\end{equation}
+and \(f(x)=0\) elsewhere. The table gives the closed support of \(\mu\).
+In the two rows with \(a<b\), these are the roots of \(C\).
+At \(\Lambda=H\), \(a_H\) is the root of the linear polynomial \(C\).
+\[
+\begin{array}{lll}
+ \text{Energy} & \text{Parameters or endpoints} & \operatorname{supp}\mu\\ \hline
+ \Lambda=L & 0\le r\le6 & [4,\infty)\\
+ \Lambda=L & r>6,\quad c_r>4 & [c_r,\infty)\\
+ L<\Lambda<4 & 0\le a<b<4 & [a,b]\cup[4,\infty)\\
+ L<\Lambda=4<H & c_r<4 & [c_r,\infty)\\
+ 4<\Lambda<H & 0\le a<4<b & [a,4]\cup[b,\infty)\\
+ \Lambda=H & 0\le a_H<4 & [a_H,4]
+\end{array}
+\]
+For \(0<\theta<1\) the support is connected exactly when
+\(\theta=F_r(4)\). The value \(F_r(4)\) lies in \((0,1)\) for \(r<6\) and
+equals zero for \(r\ge6\).
+\end{theorem}
+
+\begin{proof}
+\emph{Upper boundary values.}
+The Cauchy transform is continuous on the open upper half-plane by
+dominated convergence. At each real \(x\), the values of \(h(z)\)
+stay bounded as \(z\) approaches \(x\) from above. Otherwise one could
+divide \eqref{eq:zero-cubic} by \(h^3\) along an unbounded subsequence
+with \(|h|\to\infty\) and obtain \(1=0\).
+All cluster values are roots of \(P(x,\cdot)\), a finite set.
+If \(w\) is one such value, a circle of arbitrarily small positive
+radius about \(w\) avoids all these roots. Its compactness then excludes
+it from the image of a sufficiently small open upper half-disk about
+\(x\). The image is connected and meets the inside of the circle, so it
+lies wholly inside. This proves that \(h\) has a limit \(h_0(x)\).
+Taking boundary limits at nearby real points in the same half-disk
+estimate gives continuity of \(h_0\).
+
+\smallskip\noindent\emph{Inversion.}
+For \(\eta>0\), \(-\operatorname{Im}G_X(x+i\eta)/\pi\) is the integral
+against \(\mu(du)\) of \(\eta/(\pi((x-u)^2+\eta^2))\). On a compact
+interval \([p,q]\) avoiding \(0,4\), these averages are uniformly
+bounded as \(\eta\downarrow0\) and tend pointwise to
+\[
+ f(x)=-\frac{\operatorname{Im}h_0(x)}{\pi x(x-4)} .
+\]
+Indeed any sequence of sample points has a convergent subsequence and
+the preceding boundary limit holds along arbitrary approaches from
+above. By Fubini the integral of the averages from \(p\) to \(q\) is
+\[
+ \frac1\pi\int\left(\arctan\frac{q-u}{\eta}
+                    -\arctan\frac{p-u}{\eta}\right)d\mu(u).
+\]
+The integrand including \(1/\pi\) is bounded by one and tends to the
+interval indicator away from the endpoints. Theorem~\ref{thm:measure}
+excludes atoms there. Thus \(f\ge0\) recovers the interval masses.
+Exhausting each open interval between the exceptional points and using
+atomlessness at \(0,4\) proves \(\mu=f\,dx\) on the whole line. Set
+\(f(0)=f(4)=0\). Continuity away from these two points and the support
+bound of Theorem~\ref{thm:measure} give \(f=0\) on the negative axis.
+
+\smallskip\noindent\emph{Possible cuts.}
+We compute discriminants before specializing parameters. In particular,
+for a quadratic expression \(Ax^2+Bx+C_0\) we use \(B^2-4AC_0\)
+even when \(A=0\). Expansion gives
+\begin{align}
+ \operatorname{disc}_h P(x,h)&=-x(x-4)C(x),\label{eq:zero-discr}\\
+ \operatorname{disc}_x C&=
+ 16(27\Lambda+r^3-9r^2)(3\Lambda+r^3+7r^2+16r)^3.\notag
+\end{align}
+In particular, the two roots are distinct for \(L<\Lambda<H\),
+since \(L\ge r^2(9-r)/27\).
+Expanding \(-[x]C\) gives \(108\Lambda^2\) plus terms with positive
+coefficients in \(r,\Lambda\). Thus \([x]C<0\) there since \(\Lambda>L\ge0\),
+and \(C(0)\ge0\) places both roots in \([0,\infty)\).
+For \(\Lambda>4\), \(C(4)<0\) puts \(4\) between them.
+For \(\Lambda<4\), we have \(r<6\) and \(C(4)>0\).
+Here \(C'(4)>0\), as can be checked from
+\[
+\begin{aligned}
+ C'(4)={}&4(r+2)^3(6-r)(r+3)^2\\
+ &+(4-\Lambda)\bigl[432(r^2+4r)+108(4-\Lambda)+2592\\
+ &\hspace{41mm}+72r^3+360r^2+864r\bigr].
+\end{aligned}
+\]
+Thus both roots lie below \(4\). At the special energies one obtains
+\[
+\begin{aligned}
+ C(x)\big|_{\Lambda=4}
+   &=(r+2)^3(x-4)(27(r+2)x-4r^3),\\
+ C(x)\big|_{\Lambda=r^2(9-r)/27}
+   &=\frac{\bigl((r+6)^3x-20r^3-72r^2\bigr)^2}{27}.
+\end{aligned}
+\]
+In the first line \(c_r-4\) has the sign of \(r-6\). In the second
+the squared factor has no zero above \(4\) for \(r\le6\), since its
+value before squaring at \(4\) is \(16(6-r)(r+3)^2\).
+At \(H\) the polynomial is linear with \(C(0)\ge0>C(4)\).
+Consequently \(\Delta<0\) describes at most one open interval on
+each side of \(4\) in the positive half-line.
+
+\smallskip\noindent\emph{Branch selection.}
+Write \(h_0(x)=u+iv\) and \(P(x,h)=h^3-Ah^2-Bh-E\). Its imaginary
+part gives \(vR=0\) with \(R=3u^2-v^2-2Au-B\).
+When \(R=0\), its real part gives \(E=(A-2u)(u^2+v^2)\), and hence
+\[
+ \Delta=-4v^2\bigl((3u-A)^2+v^2\bigr)^2 .
+\]
+In particular \(f>0\) requires \(\Delta<0\). On each candidate interval
+the closed sets \(v=0\) and \(R=0\) are disjoint and cover the interval.
+Thus \(f\) is either zero throughout or positive throughout.
+The two masses from Theorem~\ref{thm:measure} force positivity on both
+intervals for interior ranks. At the lower and upper ranks there is
+only the right and the left interval, respectively, each of mass one.
+When \(v\ne0\), the roots are \(u\pm iv,A-2u\), which proves
+\eqref{eq:density}. Taking closures gives the table. Finally the
+strict increase of \(F_r\) on \([L,H]\) gives the asserted critical rank.
+\end{proof}
+
+\begin{corollary}[Density near \(4\)]\label{cor:zero-four}
+If \(\Lambda\ne4\), then as \(x\to4\) with
+\((x-4)(\Lambda-4)<0\),
+\[
+ \sqrt{|x-4|}\,f(x)\longrightarrow
+ \frac{\sqrt{|\Lambda-4|}}{4\pi\sqrt{r+3}} .
+\]
+If \(\Lambda=4\) and \(r<6\), the limit of \(f(x)\) from either side is
+\(\sqrt{(6-r)(r+2)^3}/(32\pi(r+3))\).
+At \(r=6,\ \theta=0\),
+\[
+ \lim_{x\downarrow4}\frac{f(x)}{\sqrt{x-4}}
+ =\frac{1}{9\sqrt3\,\pi}.
+\]
+\end{corollary}
+\begin{proof}
+With \(h_0=u+iv\) as above put \(D_0=(3u-3x-4r)^2+v^2\).
+The residue calculation in Theorem~\ref{thm:measure} gives \(h_0(4)=0\).
+Hence \(D_0\to16(r+3)^2\).
+At every point with \(f(x)>0\) the discriminant identity gives
+\[
+ 4\pi^2xD_0^2(x-4) f(x)^2=C(x).
+\]
+In the first case \(C(4)\ne0\), so the stated side has positive
+density near \(4\), and substitution gives the limit.
+In the other two cases use the factorization of \(C\) at
+\(\Lambda=4\). After cancellation of \(x-4\), the remaining factor at
+\(4\) is \(4(r+2)^3(6-r)(r+3)^2\). At \(r=6\) one has
+\(C(x)=27\cdot8^4(x-4)^2\), giving the last limit.
+\end{proof}
+
+\begin{corollary}[Tail and moment threshold]\label{cor:zero-tail}
+For \(\theta<1\), put
+\(K=\sqrt{3}\,(H-\Lambda)^{1/3}/(2\pi)\). Then
+\begin{equation}\label{eq:zero-tail}
+ f(x)\sim Kx^{-4/3},\qquad
+ \mu([x,\infty))\sim 3Kx^{-1/3}\qquad (x\to\infty).
+\end{equation}
+For any rank and \(p\ge0\), the moment \(\int x^p\,d\mu(x)\) is
+finite exactly when \(\theta=1\) or \(p<1/3\).
+\end{corollary}
+\begin{proof}
+The upper rank has compact support. Otherwise \(H-\Lambda>0\)
+and \(f\) is positive for all sufficiently large \(x\).
+Put \(x=s^3\) and \(h_0(x)=x+s^2v\) in \eqref{eq:zero-cubic}.
+Division by \(s^6\) gives \(v^3-Av^2-Bv-E=0\), with
+\[
+ A=\frac{4r}{s^2},\quad
+ B=\frac{(r+2)(r+6)}{s}-\frac{4r^2}{s^4},\quad
+ E=H-\Lambda-\frac{4(r^2-\Lambda)}{s^3}.
+\]
+The roots stay bounded. Since \(v\) belongs to the nonreal pair,
+any cluster value \(u+iw\) satisfies
+\(3u^2-w^2=0\) and \(H-\Lambda=-2u(u^2+w^2)\) by the coefficient
+identities in the proof of Theorem~\ref{thm:density}.
+Thus \(|w|=\sqrt3\,(H-\Lambda)^{1/3}/2\), proving the first
+equivalence in \eqref{eq:zero-tail}. Integrating the bounds
+\((K\pm\varepsilon)x^{-4/3}\) on a sufficiently distant half-line
+gives the second. The moment test reduces to integrability of
+\(x^{p-4/3}\) at infinity.
+\end{proof}
+
+\section{The same curve and the spectral bands}\label{sec:dual}
+
+The cubic also recovers the local Jacobi bands. Put
+\(s=(z-4)G_X(z)\), so \(P(z,zs)=-zQ(s,z)\), where
+\[
+ Q(s,z)=(1-s)^3z^2+M(s)z+4\Lambda-4r^2s,\qquad
+ M(s)=4rs^2+(r^2+12)s-4-\Lambda .
+\]
+Here \(s\) is an algebraic coordinate. Its real interval \([0,1]\)
+enters when we compare the discriminant with the Jacobi symbol.
+
+\begin{proposition}\label{prop:dual}
+The quadratic discriminant \(J_\Lambda(s)\) of \(Q\) in \(z\) has degree at most
+three in \(s\). On \(0\le s\le1\),
+\begin{equation}\label{eq:dual}
+ J_\Lambda(s)=(b(r,s)-\Lambda)^2-4a(r,s)^2.
+\end{equation}
+For \(L<\Lambda<H\) and \(\Lambda\ne4\) the curve \(Q=0\) has an
+elliptic model.
+\end{proposition}
+
+\begin{proof}
+Expand \(M^2-16(1-s)^3(\Lambda-r^2s)\) to get \eqref{eq:dual}.
+The leading cubic coefficient is \(A=8(2\Lambda+r^3+6r^2+12r)\).
+A second discriminant calculation gives
+\[
+ \operatorname{disc}_s J_\Lambda
+ =256(\Lambda-4)^2(27\Lambda+r^3-9r^2)(H-\Lambda)^3 .
+\]
+For \(s\ne1\) the change \(w=2(1-s)^3z+M(s)\) is invertible and
+gives \(w^2=J_\Lambda(s)\). Write \(J_\Lambda=As^3+Bs^2+Cs+E\).
+In the stated range \(A>0\), and \(U=As,\ V=Aw\) give the
+Weierstrass equation
+\[
+ V^2=U^3+BU^2+ACU+A^2E .
+\]
+Its discriminant is \(16A^2\operatorname{disc}_s J_\Lambda\ne0\).
+\end{proof}
+
+
+Algebraic degeneration alone does not identify a spectral edge.
+For example, when \(r>6\) the value \(r^2(9-r)/27\) lies strictly below
+\(L=4\), since \(108-r^2(9-r)=(r-6)^2(r+3)\).
+
+\begin{corollary}\label{cor:spectral-density}
+The spectral distribution has density
+\[
+ p_r(\lambda)=\frac1\pi\int_{\{0<s<1:\ J_\lambda(s)<0\}}
+      \frac{ds}{\sqrt{-J_\lambda(s)}} .
+\]
+In particular, \(F_r(\lambda)=\int_{-\infty}^\lambda p_r(t)\,dt\)
+for all \(\lambda\), and \(F_r'=p_r\) almost everywhere.
+\end{corollary}
+\begin{proof}
+For fixed \(0<s<1\), the map \(u\mapsto t=b+2a\cos u\)
+decreases strictly from \(b+2a\) to \(b-2a\) as \(u\) runs from
+\(0\) to \(\pi\). Its absolute derivative is
+\(2a\sin u=\sqrt{-J_t(s)}\).
+Changing variables gives the indicated kernel on the open band,
+with integral \(\pi\) before normalization. Thus the kernel is
+integrable on the product space. Integrating first in \(s\) proves
+the formula for \(F_r\), and Lebesgue differentiation gives the
+derivative. Values of the density on the null set where the
+displayed integral diverges may be chosen arbitrarily.
+\end{proof}
+
+\section{The critical spectral distribution}\label{sec:critical}
+
+The lower spectral edge changes formula at \(r=6\). We study the
+limiting distribution function in a neighborhood of that transition.
+In the following integral formulas \(\arccos\) is extended by \(0\)
+above \(1\) and by \(\pi\) below \(-1\). For \(0<s<1\) set
+\[
+ W_r(s,\lambda)=\arccos\frac{b(r,s)-\lambda}{2a(r,s)}.
+\]
+At fixed \(s\), the angles in \((0,\pi)\) with \(B_r(s,u)\le\lambda\)
+form an interval of length \(W_r(s,\lambda)\), since cosine is
+decreasing. Thus
+\begin{equation}\label{eq:angle-width}
+ F_r(\lambda)=\frac{1}{\pi}\int_0^1 W_r(s,\lambda)\,ds .
+\end{equation}
+
+\begin{theorem}[Critical scaling]\label{thm:critical-scaling}
+Let \(\varepsilon\downarrow0\), \(r=6+\varepsilon k\), and let
+\(k=k(\varepsilon)\to\kappa\in\mathbb R\).
+For every fixed \(z\in\mathbb R\),
+\begin{equation}\label{eq:critical-scaling}
+ \frac{F_r(4+\varepsilon^2z)}{\varepsilon^{3/2}}
+ \longrightarrow
+ \frac{1}{\pi}\int_0^\infty
+ \sqrt{\frac{[z-\tfrac{32}3\kappa x-\tfrac{256}3x^2]_+}{12x}}\,dx ,
+\end{equation}
+where \([y]_+=\max(y,0)\).
+In particular, as \(\delta,\theta\downarrow0\),
+\[
+ F_6(4+\delta)\sim C_*\delta^{3/4},\qquad
+ \Lambda(6,\theta)-4\sim(\theta/C_*)^{4/3},
+ \qquad
+ C_*=\frac{\sqrt{\sqrt3/16}}{2\pi\sqrt{12}}
+       \mathrm B\!\left(\tfrac14,\tfrac32\right).
+\]
+\end{theorem}
+
+\begin{proof}
+Write \(A=4\sqrt{(1-s)^3(3+r-s)}\) and
+\(E=r^2-12+(24+4r)s-8s^2\), so that \(a=sA\) and \(b=4+sE\).
+For \(5\le r\le7\), \(0\le s\le1\), we have \(13\le E\le89\)
+and \(0\le A\le16\). Rationalizing the lower band gives
+\[
+ E-2A=(r+8s-6)M,\qquad M=\frac{(r+2)^3}{E+2A},\qquad 1\le M\le60.
+\]
+Here \(A\ge1\) if \(s\le1/2\).
+With \(s=\varepsilon x\) and \(\lambda=4+\varepsilon^2z\), we obtain
+\[
+ W_r(s,\lambda)=\arccos(1-\varepsilon R),\qquad
+ R=\frac{z-x(k+8x)M}{2xA}.
+\]
+For fixed \(x>0\), \(A\to12\) and \(M\to32/3\).
+If \(R\to R_0\), the angular width divided by \(\sqrt\varepsilon\)
+tends to \(\sqrt{[2R_0]_+}\). Indeed, with \(w=\arccos(1-\varepsilon R)\),
+one has \(2\sin(w/2)=\sqrt{[2\varepsilon R]_+}\) for all sufficiently
+small \(\varepsilon\), and \(\sin(w/2)/(w/2)\) extends continuously by
+one at zero.
+
+Take \(K=\max(1,z,1-\kappa)\), so eventually \(k\ge-K\) and
+\(\varepsilon K<1/2\). For \(x\ge K\) with \(s<1\) the numerator of
+\(R\) is nonpositive, giving width zero. For \(0<x<K\),
+\(2R\le(K+60K^2)/x\). The bound
+\(\arccos y\le(\pi/2)\sqrt{[2(1-y)]_+}\) follows from
+\(2v/\pi\le\sin v\) for \(0\le v\le\pi/2\).
+Thus a constant times \(x^{-1/2}\) dominates the scaled width on
+\((0,K)\). Substitution in \eqref{eq:angle-width} and dominated
+convergence give \eqref{eq:critical-scaling}.
+
+At \(k=0,\ z=1\) take \(\varepsilon=\sqrt\delta\).
+The integral is positive, and \(x=(\sqrt3/16)\sqrt u\) reduces it to
+the stated constant with
+\(\mathrm B(1/4,3/2)=\int_0^1u^{-3/4}\sqrt{1-u}\,du\).
+By strict increase, \(\Lambda(6,\theta)-4\) approaches zero from above.
+Taking this difference for \(\delta\) and using \(F_6(\Lambda)=\theta\)
+gives the inverse asymptotic.
+\end{proof}
+
+These conclusions concern the limiting law. They do not estimate
+the error of a finite-degree eigenvalue at a fixed rank.
+
+\subsection{The rank at which the gap closes}
+
+For \(0\le r<6\) write \(d=r+2\) and
+\(K(z)=(z^2-4z-8)/(8\sqrt{z+1})\). The critical rank of
+Theorem~\ref{thm:density} is
+\begin{equation}\label{eq:critical-rank}
+ \theta_c(r)=F_r(4)=
+ \frac{1}{\pi}\left[\arccos K(d)
+       -d\arctan\left(\frac13\sqrt{\frac{8-d}{d}}\right)\right].
+\end{equation}
+In particular, \(\theta_c(0)=1/2\) and
+\(\theta_c(r)\sim \sqrt2\,(6-r)^{3/2}/(18\pi)\) as \(r\uparrow6\).
+
+Indeed, put \(z=d/(1-s)\), \(V(z)=\sqrt{(8-z)/z}\) for \(0<z\le8\),
+and \(T(z)=\arccos K(z)\).
+Then \(W_r(s,4)=T(z)\), which vanishes for \(z\ge8\).
+For \(0<z<8\), the identity
+\(1-K(z)^2=z^3(8-z)/(64(z+1))\) gives
+\[
+ T'(z)=\frac{-3}{2V(z)(z+1)},\qquad
+ \frac{d}{dz}\arctan(V(z)/3)=\frac{T'(z)}z.
+\]
+Thus \((s-1)T(z)+d\arctan(V(z)/3)\) is a primitive of \(T(z)\) in
+\(s\) up to \(s=1-d/8\), where it vanishes. This proves
+\eqref{eq:critical-rank} by \eqref{eq:angle-width}. At \(d=2\)
+the two angles are \(5\pi/6\) and \(\pi/6\).
+For the asymptotic take \(\kappa=k=-1\) and \(z=0\) in
+\eqref{eq:critical-scaling}. The integrand on the right is
+\((2\sqrt2/3)\sqrt{1-8x}\) up to \(x=1/8\) and zero thereafter,
+giving the stated coefficient.
+
+\section{Fixed rank at the transition}\label{sec:quartic}
+
+The polynomial \(V(x)=(256x^2+32\kappa x)/3\) in the integrand of
+\eqref{eq:critical-scaling} reappears as a potential. We return to
+finite degree and now use \(z\) for the rescaled zero coordinate
+\(D^{2/3}(4-X)/12\). Fix \(j\ge0\) and \(\alpha>0\). As in
+Section~\ref{sec:sharp}, take
+\[
+ e=\alpha-\tfrac12,\qquad t=4e(e-1).
+\]
+For real \(e\), the correction \(-16ke(e-1)\) to \(c_k\) from
+Section~\ref{sec:bands} cancels \(4tk\), giving
+\[
+ c_{k+1}=16(k+1)(k+\alpha)(3D+m+\alpha+\tfrac12-k).
+\]
+For all sufficiently large \(D\ge\max(1,j)\) let \(f_{D,j}\) be the monic eigenpolynomial
+of rank \(j\). Put
+\[
+ h=D^{-1/3},\qquad m=6D+\kappa_D/h.
+\]
+We assume \(\kappa_D\to\kappa\in\mathbb R\), so \(m>-1\) for large \(D\).
+
+\begin{theorem}[Fixed-rank limit]\label{thm:quartic}
+There is exactly one real \(E=E_j(\alpha,\kappa)\) and entire
+function \(U\), real on the real axis, satisfying
+\begin{equation}\label{eq:level}
+ 12(zU''+\alpha U')=(V(z)-E)U,\qquad
+ U(0)=1,\qquad\lim_{x\to+\infty}U(x)=0
+\end{equation}
+with precisely \(j\) positive zeros. The energies increase strictly
+with \(j\) and exhaust the real energies of \eqref{eq:level} under
+the prescribed regularity and reality conditions.
+The function \(U\) belongs to the Laguerre--P\'olya class.
+Its zeros are all real and simple, and infinitely many are negative.
+Moreover
+\begin{align}
+ E_D&=h^5(\lambda_j-4D^3+12\alpha D^2)\longrightarrow E,
+ \label{eq:energy-scale}\\
+ F_D(z)&=\exp(-z/h)\frac{f_{D,j}(4-12h^2z)}{f_{D,j}(4)}
+ \longrightarrow U(z)\label{eq:profile-scale}
+\end{align}
+locally uniformly in the complex variable in the second line.
+\end{theorem}
+
+\begin{proof}
+We first bound \(E_D\) from below and control the largest positive
+zero of \(F_D\) whenever \(E_D\) is bounded above. We use the dilation
+\(w=1\) for the desired limit. If \(E_D\to+\infty\) along a subsequence,
+taking \(w=1/E_D\) keeps \(wE_D=1\) and removes the potential from the
+limiting equation, producing too many positive zeros.
+
+\smallskip\noindent\emph{Exact equation.}
+The barrier below uses the signs of the two highest derivative
+coefficients and a lower bound for \(P\). The first two Taylor
+equations at zero then give local bounds.
+Suppress the index $D$ on the polynomial and write $k=\kappa_D$. Define
+\begin{align*}
+c&=-2\alpha h(2\alpha h+2k+h)/3,\\
+b&=32k/3+(36\alpha+92/3)h+k^2h^2+(4\alpha+3)kh^3+(4\alpha^2+2\alpha-2)h^4,\\
+P(x)&=c+bx+x^2[256/3+4kh^2-50h^3+12h^6
+           +(-44+36h^3)h^2x+12h^4x^2],\\
+d&=-12\alpha+hc,\qquad v=-12-4kh^2/3+2h^3/3,\\
+l&=28kh/3+(36\alpha+94/3)h^2+k^2h^3+(4\alpha+3)kh^4+(4\alpha^2+2\alpha-2)h^5,\\
+B(x)&=d+lx+x^2(136h+8kh^3-64h^4+12h^7)
+            +x^3(-96h^3+72h^6)+36h^5x^4 .
+\end{align*}
+For $w>0$ put $s=h^2wz$. Then $G(z)=F_D(wz)$ satisfies
+\[
+ \tfrac43 h^3z^2(1-3s)^2 G^{(3)} +
+ z(1-3s)[v+(16-12h^3)s-12s^2]G''+
+ B(wz)G'+w(P(wz)-E_D)G=0.
+\]
+Indeed substitute $X=4-12h^2wz$ and
+$\partial_X=-(\partial_z+w/h)/(12h^2w)$ into the eigenvalue equation,
+then multiply by $wh^5$.
+As \(w\to w_0\) and \(wE_D\to L\), the coefficients of \(G^{(3)},G'',G'\)
+tend to \(0,-12z,-12\alpha\). Thus any locally uniform subsequential
+limit \(U\) of \(G\) satisfies
+\[
+ 12(zU''+\alpha U')=[w_0 V(w_0z)-L]U,\qquad
+ V(x)=(256x^2+32\kappa x)/3 .
+\]
+
+\smallskip\noindent\emph{Barrier.}
+Take $w=1$. On $0\le x\le A=1/(3h^2)$ the coefficient of $G''$ is nonpositive
+for all sufficiently small $h$, since $-v>9$ and $s\le1/3$.
+The coefficient of $G^{(3)}$ is nonnegative. The bracket in $P$ is at least
+$70-44/3>50$, so $P(x)\ge c-b^2+x^2$.
+Let $\xi_i=(4-r_i)/(12h^2)$ for the roots $r_i$ in $X$.
+Beyond the last zero use
+\[
+ H(x)=G'(x)/G(x)=-1/h+\sum_i(x-\xi_i)^{-1}.
+\]
+Suppose $E_D\le R$ for a fixed real $R$. At $A$, the identity at $X=0$
+gives $H(A)=-1/h+3h^2\lambda_j/[(m+1)(m+2)]<0$ for all sufficiently large $D$,
+since $3(4-12\alpha h^3+Rh^4)<(6+kh^2+h^3)(6+kh^2+2h^3)$.
+Whenever $x\in[0,A]$ lies beyond every zero and $H(x)\ge0$,
+there is a $y\in[x,A]$ with $H(y)=0$. There
+\[
+ G''/G=-\sum_i(y-\xi_i)^{-2}\le0,\qquad
+ G^{(3)}/G=2\sum_i(y-\xi_i)^{-3}\ge0.
+\]
+The equation gives $E_D\ge P(y)\ge c-b^2+x^2$.
+If there is a positive zero, take $x$ just beyond the last one, where $H>0$.
+If there is none, take $x=0$ when $H(0)\ge0$.
+Otherwise $E_D=c+dH(0)\ge c$ as $d<0$.
+Taking $R=0$ bounds $E_D$ below in all cases.
+On any subsequence bounded above, all positive zeros remain bounded, and for
+every sufficiently large fixed $x$, $F_D(x)F_D'(x)\le0$ eventually.
+
+\smallskip\noindent\emph{Normality.}
+For $w\to w_0$ and $wE_D\to L$ finite, the first two rows are
+\[
+ dG'(0)=wE_D-wc,\quad (v+d)G''(0)+w(l+c-E_D)G'(0)+w^2b=0.
+\]
+They bound both derivatives since $d\to-12\alpha$, $v+d\to-12(1+\alpha)$.
+Write $G(z)=\exp(-wz/h)\prod_i(1+\beta_i z)$ with $\beta_i$ real.
+Then $\sum_i\beta_i^2=G'(0)^2-G''(0)$. Applying
+$|1+\beta z|\le\exp(\beta\Re z+\beta^2|z|^2/2)$ to each factor gives
+\[
+ |G(z)|\le\exp(G'(0)\Re z+\tfrac12 |z|^2\sum_i\beta_i^2).
+\]
+Cauchy's bound on unit circles and Arzel\`a--Ascoli now yield a locally uniformly
+convergent subsequence. All derivatives converge locally uniformly.
+Its limit $U$ is entire, real on the real axis, $U(0)=1$, and solves the
+limiting equation. For each fixed real $x$, $|G(x+iy)|$ is nondecreasing in
+$|y|$, hence so is $|U(x+iy)|$. A nonreal zero would force a segment of zeros.
+Write $Q=[w_0V(w_0z)-L]/12$. Differentiating $zU''+\alpha U'=QU$ gives
+\[
+ zU^{(n+2)}+(\alpha+n)U^{(n+1)}=(QU)^{(n)}.
+\]
+These rows give uniqueness from $U(0)$ and simplicity of all zeros by Taylor expansion.
+The limit has at most $j$ positive zeros, since signs persist on disjoint
+intervals about any finite collection of simple zeros.
+
+\smallskip\noindent\emph{Upper bound and oscillation.}
+A real solution of $12(xY''+\alpha Y')=C(x)Y$ with $C\le-1$ eventually
+has arbitrarily large zeros. Indeed, on a zero-free tail,
+$g=xY'/Y$ satisfies $xg'\le (1-\alpha)g-g^2-x/12$.
+For large $x$ this implies both $g'\le-1/24$ and $xg'\le-g^2/2$.
+Eventually $g<-8$, but on $[R,2R]$ one has $(1/g)'\ge1/(4R)$, a contradiction.
+If $E_D\to+\infty$ along a subsequence, use $w=1/E_D$.
+The limiting equation then has $C=-1$, contradicting the bound of $j$ positive
+zeros. This proves boundedness. Return to $w=1$. The same argument for
+$Y(x)=U(-x)$, with $C(x)=L-V(-x)$, gives infinitely many negative zeros.
+The $j$ positive zeros at finite degree are confined by the barrier. Pass to
+limits of all $j$ together. None limits to zero since $U(0)=1$, and coalescence
+would yield a double zero by Rolle's theorem and convergence of the derivatives.
+Thus the limit has exactly $j$ positive zeros.
+
+\smallskip\noindent\emph{Boundary selection.}
+Every such limit obeys $UU'\le0$ eventually by the barrier.
+For large $x$ one has $V-L\ge12x$, so $(UU')'\ge U^2$.
+As $U^2$ is nonincreasing there, $(x-R)U(x)^2\le-U(R)U'(R)$ for large $R<x$.
+Also $(x^\alpha U')^2$ is nonincreasing there by the equation.
+Thus $U\to0$ and $x^\alpha U'$ is bounded.
+
+\smallskip\noindent\emph{Nodal comparison.}
+Consider any two solutions $U,W$ of \eqref{eq:level} with energies
+$L<M$. The same flux bound holds
+for any normalized real entire solution with decay, even before
+counting zeros. Indeed, on the tail,
+\[
+ (x^\alpha U U')'=x^\alpha (U')^2+
+ x^{\alpha-1}(V-L)U^2/12\ge0 .
+\]
+If $UU'>0$ there at any point, then $U^2$ would be strictly increasing
+from that point on, contrary to decay. Thus $UU'\le0$, as required.
+No zero can occur far out, since $U^2$ would then vanish on a
+half-line. Compact sets contain only finitely many zeros, so every
+such solution has a finite node count.
+For the two solutions we have
+\[
+ [x^\alpha(U'W-UW')]'=\tfrac{M-L}{12}x^{\alpha-1}UW.
+\]
+If $W$ has no zero on a nodal interval of $U$, change a sign to make $UW>0$.
+The bracket is strictly increasing there. At finite nodal endpoints its
+values are nonnegative on the left and nonpositive on the right, as follows
+by differentiating $UW$ from the interior. Its limits at zero and infinity
+vanish by regularity and the preceding bounds. This contradiction gives at
+least one zero of $W$ in each of the $j+1$ intervals. Consequently the greater energy has more positive zeros. Equal
+energies give identical solutions by Taylor uniqueness. This proves
+both uniqueness at fixed $j$ and the asserted ordering. Each subsequence
+of degrees has a further subsequence converging to a pair with these
+properties, so the pair exists and the full sequence converges.
+This applies to every \(j\) and every \(\kappa\), for instance along
+\(\kappa_D=\kappa\) after omitting finitely many degrees.
+
+To see the Laguerre--P\'olya assertion, replace the exponential in
+\(F_D\), for fixed \(D\), by \((1-z/(nh))^n\). The resulting
+polynomials have only real zeros. These exponential approximants
+are bounded by \(\exp(|z|/h)\) and converge pointwise to
+\(\exp(-z/h)\). By the same normality argument a subsequence
+converges locally uniformly. Thus \(F_D\) lies in the closure of
+the real-rooted polynomials for uniform convergence on compact
+sets. So does \(U\).
+\end{proof}
+
+
+\begin{corollary}[Complementary parameters]\label{cor:interlace}
+For \(0<\alpha<1\),
+\[
+ E_j(\alpha,\kappa)<E_j(2-\alpha,\kappa)<E_{j+1}(\alpha,\kappa).
+\]
+\end{corollary}
+
+\begin{proof}
+All the decaying solutions just obtained satisfy
+\(\lvert U(x)\rvert\le C\exp(-x)\) for large \(x\).
+Indeed \(K=UU'+U^2\) has derivative at least \((U'+U)^2\) there,
+since \(V-E\ge12x\) and \(UU'\le0\). Also \(K\le U^2\to0\).
+Thus \(K\le0\), so \(\exp(2x)U^2\) is eventually nonincreasing.
+
+Take two solutions \(f,g\) with parameters \(a,d\) in either order,
+\(a+d=2\), and energies \(L,M\), respectively. Then
+\[
+ W=x(f'g-fg')+(a-1)fg,\qquad W'=(M-L)fg/12.
+\]
+The flux bounds and exponential decay give \(W(\infty)=0\),
+whereas \(W(0)=a-1\ne0\). Thus the energies differ.
+
+Suppose \(L<M\). On every nodal interval of \(f\) starting at
+a positive zero, the argument of Theorem~\ref{thm:quartic}
+applies to \(W\). The added product vanishes at finite nodal
+endpoints. Hence \(g\) has a zero in each such interval, including
+the unbounded one. If \(a>1\), the same holds in the first interval
+starting at \(0\), since \(fg>0\) near zero and \(W(0)>0\).
+At equal node counts, the lower energy must therefore have
+\(a=\alpha\). A solution with \(j+1\) positive zeros cannot be
+lower in energy than one with \(j\) positive zeros for the
+complementary parameter. This gives both inequalities.
+\end{proof}
+
+\section{The quartic oscillator and the zeros near 4}\label{sec:sector}
+
+We now recover the two parities of the original finite problem.
+For any \(\alpha>0\), the solution of Theorem~\ref{thm:quartic}
+satisfies \(x^\alpha U'(x)\to0\) as \(x\downarrow0\) by regularity.
+The even entire function \(W(q)=U(q^2)\) satisfies, for \(q\ne0\),
+\[
+ -3\left(W''+\frac{2\alpha-1}{q}W'\right)+V(q^2)W=E W.
+\]
+Indeed \(W'=2qU'(q^2)\) and \(W''=2U'(q^2)+4q^2U''(q^2)\).
+On \(q>0\) the substitution \(Y=q^{\alpha-1/2}W\) gives
+\[
+ -3Y''+\left(V(q^2)+\frac{3(\alpha-1/2)(\alpha-3/2)}{q^2}\right)Y
+ =E Y
+\]
+by differentiating the power twice. We impose regularity on \(U\).
+The extra power in \(Y\) need not be integral.
+
+\begin{corollary}[Even and odd sectors]\label{cor:sector}
+Take \(t=0\) and fix \(e\in\{0,1\}\). For the levels and solutions of
+Theorem~\ref{thm:quartic} with \(\alpha=e+1/2\) write
+\[
+ \mathcal E_{2j+e}=E_j(e+1/2,\kappa),\qquad
+ \psi_{2j+e}(q)=q^e U(q^2).
+\]
+These energies are strictly increasing in \(2j+e\).
+The functions are even for \(e=0\), odd for \(e=1\), and decay
+at both ends of the real axis. They are square integrable there
+and satisfy
+\begin{equation}\label{eq:oscillator}
+ -3\psi''+\left(\frac{256}{3}q^4+\frac{32}{3}\kappa q^2\right)\psi
+   =\mathcal E_{2j+e}\psi ,
+ \qquad \psi^{(e)}(0)=1 .
+\end{equation}
+All their zeros lie on the real and imaginary axes.
+There are \(j\) positive real zeros and infinitely many zeros on the
+positive imaginary axis. For \(m=6D+\kappa_D D^{1/3}\),
+\(\kappa_D\to\kappa\),
+\begin{align}
+ \lambda_j&=4D^3-(6+12e)D^2+
+ D^{5/3}\bigl(\mathcal E_{2j+e}+o(1)\bigr),\label{eq:even-odd}\\
+ q^e\exp(-D^{1/3}q^2)
+ \frac{f_{D,j}(4-12D^{-2/3}q^2)}{f_{D,j}(4)}
+ &\longrightarrow\psi_{2j+e}(q)\label{eq:osc-profile}
+\end{align}
+with locally uniform convergence on \(\mathbb C\) in the second line.
+For fixed \(e\), the gap \((\lambda_{j+1}-\lambda_j)/D^{5/3}\)
+tends to \(\mathcal E_{2j+2+e}-\mathcal E_{2j+e}\).
+\end{corollary}
+
+\begin{proof}
+Corollary~\ref{cor:interlace} gives the ordering. The exponential
+bound in its proof extends to \(x\ge0\) by enlarging the constant.
+Thus \(|\psi(q)|^2\le C^2q^{2e}\exp(-2q^2)\) on the real axis,
+giving decay and square integrability in both sectors.
+The inverse-square term vanishes, so \eqref{eq:oscillator} follows,
+including at \(q=0\) by continuity. The initial conditions follow
+from \(U(0)=1\). Squaring \(q\) sends each axis to a real half-line,
+so the zero assertions follow from Theorem~\ref{thm:quartic}.
+The two limits are \eqref{eq:energy-scale} and
+\eqref{eq:profile-scale} at the specified \(\alpha\), since squaring
+maps compact sets to compact sets. Subtraction gives the gap limit.
+\end{proof}
+
+\begin{corollary}[Individual zeros]\label{cor:tracking}
+In the setting of Theorem~\ref{thm:quartic}, order the zeros of
+\(f_{D,j}\) on each side by increasing distance to \(4\),
+\[
+ 4>r^-_{D,1}>\cdots>r^-_{D,j},\qquad
+ 4<r^+_{D,1}<\cdots<r^+_{D,D-j}.
+\]
+Write \(0<x_1<\cdots<x_j\) for the positive zeros of \(U\) and
+\(-y_1,-y_2,\ldots\), with \(0<y_1<y_2<\cdots\), for its negative
+zeros. Then
+\[
+ \frac{D^{2/3}}{12}(4-r^-_{D,\ell})\longrightarrow x_\ell
+ \quad(1\le\ell\le j),\qquad
+ \frac{D^{2/3}}{12}(r^+_{D,\ell}-4)\longrightarrow y_\ell
+ \quad(\ell\ge1\ \text{fixed}).
+\]
+For \(\alpha=e+1/2\), \(e=0,1\), the corresponding positive real and
+positive imaginary zeros of \(\psi_{2j+e}\) are \(\sqrt{x_\ell}\)
+and \(i\sqrt{y_\ell}\), respectively.
+\end{corollary}
+
+\begin{proof}
+For the positive zeros choose \(R\) larger than the last one, or any
+\(R>0\) if \(j=0\). For the negative zeros work with \(U(-x)\)
+and choose \(R\) past the required zeros with \(U(-R)\ne0\).
+In either case each simple zero in \([0,R]\) has arbitrarily small
+isolating intervals on which the endpoint signs are opposite.
+These signs persist for \(F_D(x)\) or \(F_D(-x)\), respectively.
+There cannot be extra zeros along any subsequence. Otherwise,
+compactness and uniform convergence would give a further limit zero,
+or two zeros converging to one, impossible by Rolle's theorem and
+convergence of derivatives. Thus the lists in each interval have the
+same length eventually, and their entries converge in order.
+The change of variable in \eqref{eq:profile-scale} gives the two
+scalings, and squaring \(q\) gives the last assertion.
+\end{proof}
+
+At fixed \(j\), the \(j\) zeros to the left of \(4\) contribute
+vanishing mass to the measure of Theorem~\ref{thm:measure}.
+The last corollary locates all of them at the transition.
+On the other side, a fixed number of zeros near \(4\) is visible
+in the same coordinates, even though the limiting zero distribution
+at \(\theta=0\) has the unbounded tail of
+Corollary~\ref{cor:zero-tail}.
+
+\section*{Formal verification}
+The project repository is
+\url{https://github.com/ixixi/polynomial-eigenfunction-zeros}.
+The accompanying Lean source archive matches this manuscript and uses Lean 4.35.0 and mathlib at revision
+\texttt{56a005855ea17e0b0958f73ec801ae140b0a1679}.
+From the extracted directory run \texttt{lake exe cache get},
+\texttt{lake build} and \texttt{lake env lean checks/Verify.lean}.
+All declarations below are in the namespace
+\texttt{PolynomialEigenfunctionZeros}, with the last group in its
+subnamespace \texttt{Quartic}. The proofs use only the
+standard axioms of propositional extensionality, classical choice
+and quotient soundness. The numerical diagrams are illustrative.
+
+We also formalize the applications of the cited common-sign, mesh,
+varying-recurrence and finite-band theorems as implications from
+their general statements. All conclusions for our polynomials have
+independent proofs in Lean. In particular, the quantitative root
+ratio bound follows there by polar differentiation.
+\begin{center}
+\small
+\begin{tabular}{@{}ll@{}}
+\hline
+Result & Principal Lean declarations\\
+\hline
+Theorems~\ref{thm:finite}, \ref{thm:roots}
+ & \texttt{ordered\_eigenpairs}, \texttt{ordered\_locations}\\
+Remark~\ref{rem:preserver} & \texttt{fails\_preservation}, \texttt{fails\_on\_quadratics}\\
+Section~\ref{sec:matrix} & \texttt{opposite\_signs}, \texttt{euler\_factorization}\\
+Lemma~\ref{lem:test}, Theorem~\ref{thm:collision}
+ & \texttt{double\_root\_criterion\_splits}, \texttt{no\_collision}\\
+Lemma~\ref{lem:multiplier}, Theorem~\ref{thm:profiles}
+ & \texttt{multiplier\_simple}, \texttt{both\_limits}\\
+ & \texttt{multiplier\_mesh}, \texttt{series\_limits}\\
+Theorem~\ref{thm:sharp}
+ & \texttt{fiveFull\_spectrum}, \texttt{fiveSharp}\\
+Equation~\eqref{eq:sharp} & \texttt{deformation\_sharp}, \texttt{extended\_spectrum}\\
+Lemma~\ref{lem:scaling}, Theorem~\ref{thm:bands}
+ & \texttt{jacobi\_shift\_limit}, \texttt{band\_bounds}\\
+Theorem~\ref{thm:weak}
+ & \texttt{no\_outliers}, \texttt{moments}, \texttt{spectral\_weak}\\
+Equation~\eqref{eq:walk}, Remark~\ref{rem:arrays}
+ & \texttt{uniform\_propagation}, \texttt{array\_limits}, \texttt{band\_constant}\\
+Theorem~\ref{thm:quantile}
+ & \texttt{spectral\_quantile}, \texttt{spectral\_edges}\\
+Theorem~\ref{thm:measure}
+ & \texttt{spectral\_and\_zero\_limit}, \texttt{branch\_right\_limit}\\
+ & \texttt{momentTransform\_quotient}, \texttt{vertical\_residue\_limit}\\
+Theorem~\ref{thm:density} & \texttt{zeroXLaw\_density}, \texttt{zeroXLaw\_support}, \texttt{poisson\_local}\\
+Corollary~\ref{cor:zero-four} & \texttt{density\_four\_regular}, \texttt{density\_four\_critical}\\
+Corollary~\ref{cor:zero-tail} & \texttt{tail\_probability\_limit}, \texttt{zero\_moment\_iff}\\
+Proposition~\ref{prop:dual} & \texttt{dual\_link}, \texttt{band\_elliptic}\\
+Corollary~\ref{cor:spectral-density} & \texttt{lawCDF\_density\_integral}, \texttt{lawCDF\_band\_integral\_ae}\\
+Theorem~\ref{thm:critical-scaling} & \texttt{criticalLaw\_limit}, \texttt{four\_thirds\_quantile}\\
+Equation~\eqref{eq:critical-rank} & \texttt{critical\_rank\_explicit}, \texttt{critical\_rank\_asymptotic}\\
+\hline
+Theorem~\ref{thm:quartic} & \texttt{critical\_limit}, \texttt{Level.unique}, \texttt{Level.ordered}\\
+ & \texttt{Level.classify}, \texttt{Level.laguerre\_polya}\\
+Corollary~\ref{cor:interlace} & \texttt{complementary\_same\_rank}, \texttt{complementary\_next\_rank}\\
+Section~\ref{sec:sector} & \texttt{radial\_equation}, \texttt{State.gauge\_equation}\\
+Corollary~\ref{cor:sector} & \texttt{sector\_equation}, \texttt{sector\_limit}, \texttt{Level.axes}, \texttt{gap\_limit}\\
+ & \texttt{Level.sector\_square\_integrable}\\
+Corollary~\ref{cor:tracking} & \texttt{critical\_tracking}, \texttt{Tracks.limit}, \texttt{Window.track}\\
+\hline
+\end{tabular}
+\end{center}
+
+\section*{Use of AI}
+OpenAI Codex assisted with the mathematical arguments, the Lean
+formalization, the numerical checks and the preparation of the
+manuscript. A review by ChatGPT suggested extensions including the
+quartic limit. The arguments and formal proofs in this version were
+developed and checked in the course of revision.
+
+\begin{thebibliography}{99}
+\bibitem{BBS}
+J. Borcea, R. B\o gvad and B. Shapiro,
+\href{https://doi.org/10.2977/prims/1241553129}{Homogenized spectral
+problems for exactly solvable operators: asymptotics of polynomial
+eigenfunctions}, \emph{Publ. Res. Inst. Math. Sci.} \textbf{45}
+(2009), 525--568. \href{https://doi.org/10.2977/PRIMS/68}{Corrigendum},
+\textbf{48} (2012), 229--233.
+\bibitem{BS}
+J. Borcea and B. Shapiro,
+\href{https://arxiv.org/abs/math/0701883}{Root asymptotics of spectral
+polynomials for the Lam\'e operator}, \emph{Comm. Math. Phys.}
+\textbf{282} (2008), 323--337.
+\bibitem{BM}
+A. Bourget and T. McMillen,
+\href{https://www.ams.org/journals/proc/2010-138-09/S0002-9939-10-10348-7/}{On
+the distribution and interlacing of the zeros of Stieltjes polynomials},
+\emph{Proc. Amer. Math. Soc.} \textbf{138} (2010), 3267--3275.
+Numbering follows the preprint
+\href{https://arxiv.org/abs/0903.0644v1}{arXiv:0903.0644v1}.
+\bibitem{Branden}
+P. Br\"and\'en,
+\href{https://arxiv.org/abs/0907.0648v3}{A generalization of the
+Heine--Stieltjes theorem}, \emph{Constr. Approx.} \textbf{34} (2011),
+135--148. Numbering follows arXiv:0907.0648v3.
+\bibitem{CC}
+G. Csordas and M. Chasse,
+\href{https://arxiv.org/abs/1005.5186v2}{Discrete analogues of the
+Laguerre inequalities and a conjecture of I. Krasikov},
+arXiv:1005.5186v2 (2010).
+\bibitem{DLMF}
+NIST Digital Library of Mathematical Functions,
+\href{https://dlmf.nist.gov/18}{Chapter~18, Orthogonal polynomials}.
+\bibitem{EG}
+A. Eremenko and A. Gabrielov,
+\href{https://arxiv.org/abs/0904.1714v1}{Irreducibility of some spectral
+determinants}, preprint arXiv:0904.1714v1 (2009).
+\bibitem{EGS}
+A. Eremenko, A. Gabrielov and B. Shapiro,
+\href{https://doi.org/10.5802/aif.2362}{Zeros of eigenfunctions of
+some anharmonic oscillators}, \emph{Ann. Inst. Fourier (Grenoble)}
+\textbf{58} (2008), 603--624.
+\bibitem{Holst}
+T. Holst and B. Shapiro,
+\href{https://doi.org/10.1007/s11856-011-0051-3}{On higher
+Heine--Stieltjes polynomials}, \emph{Israel J. Math.} \textbf{183}
+(2011), 321--345. Numbering follows
+\href{https://arxiv.org/abs/0904.0218v1}{arXiv:0904.0218v1}.
+\bibitem{KSV}
+O. Katkova, B. Shapiro and A. Vishnyakova,
+\href{https://doi.org/10.1016/j.crma.2010.11.031}{Multiplier sequences and
+logarithmic mesh}, \emph{C. R. Math. Acad. Sci. Paris} \textbf{349}
+(2011), 35--38.
+\bibitem{KVA}
+A. B. J. Kuijlaars and W. Van Assche,
+\href{https://doi.org/10.1006/jath.1999.3316}{The asymptotic zero
+distribution of orthogonal polynomials with varying recurrence
+coefficients}, \emph{J. Approx. Theory} \textbf{99} (1999), 167--197.
+Numbering follows the
+\href{https://wis.kuleuven.be/analyse/members/walter/varrec.pdf}{authors' manuscript}.
+\bibitem{MFS}
+A. Mart\'inez-Finkelshtein and E. B. Saff,
+\href{https://doi.org/10.1006/jath.2002.3705}{Asymptotic properties
+of Heine--Stieltjes and Van Vleck polynomials}, \emph{J. Approx. Theory}
+\textbf{118} (2002), 131--151.
+\bibitem{Shapiro}
+B. Shapiro,
+\href{https://doi.org/10.1007/s13324-026-01290-8}{Van Vleck spectra of high-order
+Heun operators: finite-band universality and exterior asymptotics},
+\emph{Anal. Math. Phys.} \textbf{17} (2027), article~6.
+Numbering follows
+\href{https://arxiv.org/abs/2607.02700v1}{arXiv:2607.02700v1}.
+
+\bibitem{ST}
+B. Shapiro and M. Tater,
+\href{https://doi.org/10.1080/10586458.2017.1325792}{Asymptotics and monodromy
+of the algebraic spectrum of quasi-exactly solvable sextic oscillator},
+\emph{Exp. Math.} \textbf{28} (2019), 16--23.
+\end{thebibliography}
+\end{document}

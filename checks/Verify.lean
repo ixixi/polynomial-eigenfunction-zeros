@@ -1,0 +1,4497 @@
+import PolynomialEigenfunctionZeros
+
+#check PolynomialEigenfunctionZeros.arcsine_change
+#print PolynomialEigenfunctionZeros.arcsine_change
+#print axioms PolynomialEigenfunctionZeros.arcsine_change
+
+#check PolynomialEigenfunctionZeros.arcsineTest
+#print PolynomialEigenfunctionZeros.arcsineTest
+#print axioms PolynomialEigenfunctionZeros.arcsineTest
+
+#check PolynomialEigenfunctionZeros.array_arcsine
+#print PolynomialEigenfunctionZeros.array_arcsine
+#print axioms PolynomialEigenfunctionZeros.array_arcsine
+
+#check PolynomialEigenfunctionZeros.array_arcsine_mean
+#print PolynomialEigenfunctionZeros.array_arcsine_mean
+#print axioms PolynomialEigenfunctionZeros.array_arcsine_mean
+
+#check PolynomialEigenfunctionZeros.bandCutoff
+#print PolynomialEigenfunctionZeros.bandCutoff
+#print axioms PolynomialEigenfunctionZeros.bandCutoff
+
+#check PolynomialEigenfunctionZeros.bandCutoff_continuous
+#print PolynomialEigenfunctionZeros.bandCutoff_continuous
+#print axioms PolynomialEigenfunctionZeros.bandCutoff_continuous
+
+#check PolynomialEigenfunctionZeros.bandCutoff_support
+#print PolynomialEigenfunctionZeros.bandCutoff_support
+#print axioms PolynomialEigenfunctionZeros.bandCutoff_support
+
+#check PolynomialEigenfunctionZeros.bandCutoff_eq
+#print PolynomialEigenfunctionZeros.bandCutoff_eq
+#print axioms PolynomialEigenfunctionZeros.bandCutoff_eq
+
+#check PolynomialEigenfunctionZeros.cutoff_integral
+#print PolynomialEigenfunctionZeros.cutoff_integral
+#print axioms PolynomialEigenfunctionZeros.cutoff_integral
+
+#check PolynomialEigenfunctionZeros.VaryingRecurrenceTheorems
+#print PolynomialEigenfunctionZeros.VaryingRecurrenceTheorems
+#print axioms PolynomialEigenfunctionZeros.VaryingRecurrenceTheorems
+
+#check PolynomialEigenfunctionZeros.from_varying_recurrence
+#print PolynomialEigenfunctionZeros.from_varying_recurrence
+#print axioms PolynomialEigenfunctionZeros.from_varying_recurrence
+
+#check PolynomialEigenfunctionZeros.fillSizes
+#print PolynomialEigenfunctionZeros.fillSizes
+#print axioms PolynomialEigenfunctionZeros.fillSizes
+
+#check PolynomialEigenfunctionZeros.fill_hit
+#print PolynomialEigenfunctionZeros.fill_hit
+#print axioms PolynomialEigenfunctionZeros.fill_hit
+
+#check PolynomialEigenfunctionZeros.fill_gap
+#print PolynomialEigenfunctionZeros.fill_gap
+#print axioms PolynomialEigenfunctionZeros.fill_gap
+
+#check PolynomialEigenfunctionZeros.fill_growth
+#print PolynomialEigenfunctionZeros.fill_growth
+#print axioms PolynomialEigenfunctionZeros.fill_growth
+
+#check PolynomialEigenfunctionZeros.array_extraction
+#print PolynomialEigenfunctionZeros.array_extraction
+#print axioms PolynomialEigenfunctionZeros.array_extraction
+
+#check PolynomialEigenfunctionZeros.recover_dimensions
+#print PolynomialEigenfunctionZeros.recover_dimensions
+#print axioms PolynomialEigenfunctionZeros.recover_dimensions
+
+#check PolynomialEigenfunctionZeros.arrayBlim
+#print PolynomialEigenfunctionZeros.arrayBlim
+#print axioms PolynomialEigenfunctionZeros.arrayBlim
+
+#check PolynomialEigenfunctionZeros.arrayAlim
+#print PolynomialEigenfunctionZeros.arrayAlim
+#print axioms PolynomialEigenfunctionZeros.arrayAlim
+
+#check PolynomialEigenfunctionZeros.array_continuous
+#print PolynomialEigenfunctionZeros.array_continuous
+#print axioms PolynomialEigenfunctionZeros.array_continuous
+
+#check PolynomialEigenfunctionZeros.array_ends
+#print PolynomialEigenfunctionZeros.array_ends
+#print axioms PolynomialEigenfunctionZeros.array_ends
+
+#check PolynomialEigenfunctionZeros.size_ratio
+#print PolynomialEigenfunctionZeros.size_ratio
+#print axioms PolynomialEigenfunctionZeros.size_ratio
+
+#check PolynomialEigenfunctionZeros.array_uniform
+#print PolynomialEigenfunctionZeros.array_uniform
+#print axioms PolynomialEigenfunctionZeros.array_uniform
+
+#check PolynomialEigenfunctionZeros.array_moving
+#print PolynomialEigenfunctionZeros.array_moving
+#print axioms PolynomialEigenfunctionZeros.array_moving
+
+#check PolynomialEigenfunctionZeros.array_extremes
+#print PolynomialEigenfunctionZeros.array_extremes
+#print axioms PolynomialEigenfunctionZeros.array_extremes
+
+#check PolynomialEigenfunctionZeros.arrayZeros
+#print PolynomialEigenfunctionZeros.arrayZeros
+#print axioms PolynomialEigenfunctionZeros.arrayZeros
+
+#check PolynomialEigenfunctionZeros.zeroMean
+#print PolynomialEigenfunctionZeros.zeroMean
+#print axioms PolynomialEigenfunctionZeros.zeroMean
+
+#check PolynomialEigenfunctionZeros.leastZero
+#print PolynomialEigenfunctionZeros.leastZero
+#print axioms PolynomialEigenfunctionZeros.leastZero
+
+#check PolynomialEigenfunctionZeros.greatestZero
+#print PolynomialEigenfunctionZeros.greatestZero
+#print axioms PolynomialEigenfunctionZeros.greatestZero
+
+#check PolynomialEigenfunctionZeros.array_values
+#print PolynomialEigenfunctionZeros.array_values
+#print axioms PolynomialEigenfunctionZeros.array_values
+
+#check PolynomialEigenfunctionZeros.arrayMixture
+#print PolynomialEigenfunctionZeros.arrayMixture
+#print axioms PolynomialEigenfunctionZeros.arrayMixture
+
+#check PolynomialEigenfunctionZeros.array_mixture
+#print PolynomialEigenfunctionZeros.array_mixture
+#print axioms PolynomialEigenfunctionZeros.array_mixture
+
+#check PolynomialEigenfunctionZeros.array_hypotheses
+#print PolynomialEigenfunctionZeros.array_hypotheses
+#print axioms PolynomialEigenfunctionZeros.array_hypotheses
+
+#check PolynomialEigenfunctionZeros.ordered_family
+#print PolynomialEigenfunctionZeros.ordered_family
+#print axioms PolynomialEigenfunctionZeros.ordered_family
+
+#check PolynomialEigenfunctionZeros.ArrayConclusion
+#print PolynomialEigenfunctionZeros.ArrayConclusion
+#print axioms PolynomialEigenfunctionZeros.ArrayConclusion
+
+#check PolynomialEigenfunctionZeros.array_iff
+#print PolynomialEigenfunctionZeros.array_iff
+#print axioms PolynomialEigenfunctionZeros.array_iff
+
+#check PolynomialEigenfunctionZeros.array_recover
+#print PolynomialEigenfunctionZeros.array_recover
+#print axioms PolynomialEigenfunctionZeros.array_recover
+
+#check PolynomialEigenfunctionZeros.array_limits
+#print PolynomialEigenfunctionZeros.array_limits
+#print axioms PolynomialEigenfunctionZeros.array_limits
+
+#check PolynomialEigenfunctionZeros.BandApproximation
+#print PolynomialEigenfunctionZeros.BandApproximation
+#print axioms PolynomialEigenfunctionZeros.BandApproximation
+
+#check PolynomialEigenfunctionZeros.tridiagonal_band_width
+#print PolynomialEigenfunctionZeros.tridiagonal_band_width
+#print axioms PolynomialEigenfunctionZeros.tridiagonal_band_width
+
+#check PolynomialEigenfunctionZeros.band_approximation
+#print PolynomialEigenfunctionZeros.band_approximation
+#print axioms PolynomialEigenfunctionZeros.band_approximation
+
+#check PolynomialEigenfunctionZeros.band_bounded
+#print PolynomialEigenfunctionZeros.band_bounded
+#print axioms PolynomialEigenfunctionZeros.band_bounded
+
+#check PolynomialEigenfunctionZeros.FiniteBandTheorem
+#print PolynomialEigenfunctionZeros.FiniteBandTheorem
+#print axioms PolynomialEigenfunctionZeros.FiniteBandTheorem
+
+#check PolynomialEigenfunctionZeros.from_finite_band
+#print PolynomialEigenfunctionZeros.from_finite_band
+#print axioms PolynomialEigenfunctionZeros.from_finite_band
+
+#check PolynomialEigenfunctionZeros.bandLaurent
+#print PolynomialEigenfunctionZeros.bandLaurent
+#print axioms PolynomialEigenfunctionZeros.bandLaurent
+
+#check PolynomialEigenfunctionZeros.cosineMoment
+#print PolynomialEigenfunctionZeros.cosineMoment
+#print axioms PolynomialEigenfunctionZeros.cosineMoment
+
+#check PolynomialEigenfunctionZeros.cosineMoment_step
+#print PolynomialEigenfunctionZeros.cosineMoment_step
+#print axioms PolynomialEigenfunctionZeros.cosineMoment_step
+
+#check PolynomialEigenfunctionZeros.bandLaurent_coeff
+#print PolynomialEigenfunctionZeros.bandLaurent_coeff
+#print axioms PolynomialEigenfunctionZeros.bandLaurent_coeff
+
+#check PolynomialEigenfunctionZeros.band_constant
+#print PolynomialEigenfunctionZeros.band_constant
+#print axioms PolynomialEigenfunctionZeros.band_constant
+
+#check PolynomialEigenfunctionZeros.band_trace_limit
+#print PolynomialEigenfunctionZeros.band_trace_limit
+#print axioms PolynomialEigenfunctionZeros.band_trace_limit
+
+#check PolynomialEigenfunctionZeros.centre
+#print PolynomialEigenfunctionZeros.centre
+#print axioms PolynomialEigenfunctionZeros.centre
+
+#check PolynomialEigenfunctionZeros.radicand
+#print PolynomialEigenfunctionZeros.radicand
+#print axioms PolynomialEigenfunctionZeros.radicand
+
+#check PolynomialEigenfunctionZeros.link
+#print PolynomialEigenfunctionZeros.link
+#print axioms PolynomialEigenfunctionZeros.link
+
+#check PolynomialEigenfunctionZeros.upper
+#print PolynomialEigenfunctionZeros.upper
+#print axioms PolynomialEigenfunctionZeros.upper
+
+#check PolynomialEigenfunctionZeros.cubic
+#print PolynomialEigenfunctionZeros.cubic
+#print axioms PolynomialEigenfunctionZeros.cubic
+
+#check PolynomialEigenfunctionZeros.lower
+#print PolynomialEigenfunctionZeros.lower
+#print axioms PolynomialEigenfunctionZeros.lower
+
+#check PolynomialEigenfunctionZeros.minimizer
+#print PolynomialEigenfunctionZeros.minimizer
+#print axioms PolynomialEigenfunctionZeros.minimizer
+
+#check PolynomialEigenfunctionZeros.link_sq
+#print PolynomialEigenfunctionZeros.link_sq
+#print axioms PolynomialEigenfunctionZeros.link_sq
+
+#check PolynomialEigenfunctionZeros.link_pos
+#print PolynomialEigenfunctionZeros.link_pos
+#print axioms PolynomialEigenfunctionZeros.link_pos
+
+#check PolynomialEigenfunctionZeros.upper_factor
+#print PolynomialEigenfunctionZeros.upper_factor
+#print axioms PolynomialEigenfunctionZeros.upper_factor
+
+#check PolynomialEigenfunctionZeros.flat_factor
+#print PolynomialEigenfunctionZeros.flat_factor
+#print axioms PolynomialEigenfunctionZeros.flat_factor
+
+#check PolynomialEigenfunctionZeros.cubic_factor
+#print PolynomialEigenfunctionZeros.cubic_factor
+#print axioms PolynomialEigenfunctionZeros.cubic_factor
+
+#check PolynomialEigenfunctionZeros.centre_le_upper
+#print PolynomialEigenfunctionZeros.centre_le_upper
+#print axioms PolynomialEigenfunctionZeros.centre_le_upper
+
+#check PolynomialEigenfunctionZeros.flat_le_centre
+#print PolynomialEigenfunctionZeros.flat_le_centre
+#print axioms PolynomialEigenfunctionZeros.flat_le_centre
+
+#check PolynomialEigenfunctionZeros.cubic_le_centre
+#print PolynomialEigenfunctionZeros.cubic_le_centre
+#print axioms PolynomialEigenfunctionZeros.cubic_le_centre
+
+#check PolynomialEigenfunctionZeros.band_bounds
+#print PolynomialEigenfunctionZeros.band_bounds
+#print axioms PolynomialEigenfunctionZeros.band_bounds
+
+#check PolynomialEigenfunctionZeros.upper_attained
+#print PolynomialEigenfunctionZeros.upper_attained
+#print axioms PolynomialEigenfunctionZeros.upper_attained
+
+#check PolynomialEigenfunctionZeros.minimizer_mem
+#print PolynomialEigenfunctionZeros.minimizer_mem
+#print axioms PolynomialEigenfunctionZeros.minimizer_mem
+
+#check PolynomialEigenfunctionZeros.minimizer_pos_iff
+#print PolynomialEigenfunctionZeros.minimizer_pos_iff
+#print axioms PolynomialEigenfunctionZeros.minimizer_pos_iff
+
+#check PolynomialEigenfunctionZeros.lower_attained
+#print PolynomialEigenfunctionZeros.lower_attained
+#print axioms PolynomialEigenfunctionZeros.lower_attained
+
+#check PolynomialEigenfunctionZeros.factors_list
+#print PolynomialEigenfunctionZeros.factors_list
+#print axioms PolynomialEigenfunctionZeros.factors_list
+
+#check PolynomialEigenfunctionZeros.factors_injective
+#print PolynomialEigenfunctionZeros.factors_injective
+#print axioms PolynomialEigenfunctionZeros.factors_injective
+
+#check PolynomialEigenfunctionZeros.root_bound
+#print PolynomialEigenfunctionZeros.root_bound
+#print axioms PolynomialEigenfunctionZeros.root_bound
+
+#check PolynomialEigenfunctionZeros.interval_positive
+#print PolynomialEigenfunctionZeros.interval_positive
+#print axioms PolynomialEigenfunctionZeros.interval_positive
+
+#check PolynomialEigenfunctionZeros.location_closed
+#print PolynomialEigenfunctionZeros.location_closed
+#print axioms PolynomialEigenfunctionZeros.location_closed
+
+#check PolynomialEigenfunctionZeros.rootProduct
+#print PolynomialEigenfunctionZeros.rootProduct
+#print axioms PolynomialEigenfunctionZeros.rootProduct
+
+#check PolynomialEigenfunctionZeros.laguerre
+#print PolynomialEigenfunctionZeros.laguerre
+#print axioms PolynomialEigenfunctionZeros.laguerre
+
+#check PolynomialEigenfunctionZeros.laguerre_step
+#print PolynomialEigenfunctionZeros.laguerre_step
+#print axioms PolynomialEigenfunctionZeros.laguerre_step
+
+#check PolynomialEigenfunctionZeros.laguerre_nonneg
+#print PolynomialEigenfunctionZeros.laguerre_nonneg
+#print axioms PolynomialEigenfunctionZeros.laguerre_nonneg
+
+#check PolynomialEigenfunctionZeros.thirdDx
+#print PolynomialEigenfunctionZeros.thirdDx
+#print axioms PolynomialEigenfunctionZeros.thirdDx
+
+#check PolynomialEigenfunctionZeros.secondDx
+#print PolynomialEigenfunctionZeros.secondDx
+#print axioms PolynomialEigenfunctionZeros.secondDx
+
+#check PolynomialEigenfunctionZeros.obstruction
+#print PolynomialEigenfunctionZeros.obstruction
+#print axioms PolynomialEigenfunctionZeros.obstruction
+
+#check PolynomialEigenfunctionZeros.obstruction_expansion
+#print PolynomialEigenfunctionZeros.obstruction_expansion
+#print axioms PolynomialEigenfunctionZeros.obstruction_expansion
+
+#check PolynomialEigenfunctionZeros.obstruction_pos
+#print PolynomialEigenfunctionZeros.obstruction_pos
+#print axioms PolynomialEigenfunctionZeros.obstruction_pos
+
+#check PolynomialEigenfunctionZeros.obstruction_identity
+#print PolynomialEigenfunctionZeros.obstruction_identity
+#print axioms PolynomialEigenfunctionZeros.obstruction_identity
+
+#check PolynomialEigenfunctionZeros.double_jets
+#print PolynomialEigenfunctionZeros.double_jets
+#print axioms PolynomialEigenfunctionZeros.double_jets
+
+#check PolynomialEigenfunctionZeros.no_double
+#print PolynomialEigenfunctionZeros.no_double
+#print axioms PolynomialEigenfunctionZeros.no_double
+
+#check PolynomialEigenfunctionZeros.Segment
+#print PolynomialEigenfunctionZeros.Segment
+#print axioms PolynomialEigenfunctionZeros.Segment
+
+#check PolynomialEigenfunctionZeros.CompactLaw
+#print PolynomialEigenfunctionZeros.CompactLaw
+#print axioms PolynomialEigenfunctionZeros.CompactLaw
+
+#check PolynomialEigenfunctionZeros.pack
+#print PolynomialEigenfunctionZeros.pack
+#print axioms PolynomialEigenfunctionZeros.pack
+
+#check PolynomialEigenfunctionZeros.unpack
+#print PolynomialEigenfunctionZeros.unpack
+#print axioms PolynomialEigenfunctionZeros.unpack
+
+#check PolynomialEigenfunctionZeros.unpack_pack
+#print PolynomialEigenfunctionZeros.unpack_pack
+#print axioms PolynomialEigenfunctionZeros.unpack_pack
+
+#check PolynomialEigenfunctionZeros.positive_coordinate
+#print PolynomialEigenfunctionZeros.positive_coordinate
+#print axioms PolynomialEigenfunctionZeros.positive_coordinate
+
+#check PolynomialEigenfunctionZeros.unpack_lower
+#print PolynomialEigenfunctionZeros.unpack_lower
+#print axioms PolynomialEigenfunctionZeros.unpack_lower
+
+#check PolynomialEigenfunctionZeros.unpack_measurable
+#print PolynomialEigenfunctionZeros.unpack_measurable
+#print axioms PolynomialEigenfunctionZeros.unpack_measurable
+
+#check PolynomialEigenfunctionZeros.compactKernel
+#print PolynomialEigenfunctionZeros.compactKernel
+#print axioms PolynomialEigenfunctionZeros.compactKernel
+
+#check PolynomialEigenfunctionZeros.kernel_at_zero
+#print PolynomialEigenfunctionZeros.kernel_at_zero
+#print axioms PolynomialEigenfunctionZeros.kernel_at_zero
+
+#check PolynomialEigenfunctionZeros.kernel_denominator
+#print PolynomialEigenfunctionZeros.kernel_denominator
+#print axioms PolynomialEigenfunctionZeros.kernel_denominator
+
+#check PolynomialEigenfunctionZeros.compactKernel_continuous
+#print PolynomialEigenfunctionZeros.compactKernel_continuous
+#print axioms PolynomialEigenfunctionZeros.compactKernel_continuous
+
+#check PolynomialEigenfunctionZeros.kernel_unpack
+#print PolynomialEigenfunctionZeros.kernel_unpack
+#print axioms PolynomialEigenfunctionZeros.kernel_unpack
+
+#check PolynomialEigenfunctionZeros.kernel_pack
+#print PolynomialEigenfunctionZeros.kernel_pack
+#print axioms PolynomialEigenfunctionZeros.kernel_pack
+
+#check PolynomialEigenfunctionZeros.atoms
+#print PolynomialEigenfunctionZeros.atoms
+#print axioms PolynomialEigenfunctionZeros.atoms
+
+#check PolynomialEigenfunctionZeros.atoms_integral
+#print PolynomialEigenfunctionZeros.atoms_integral
+#print axioms PolynomialEigenfunctionZeros.atoms_integral
+
+#check PolynomialEigenfunctionZeros.transformMoment
+#print PolynomialEigenfunctionZeros.transformMoment
+#print axioms PolynomialEigenfunctionZeros.transformMoment
+
+#check PolynomialEigenfunctionZeros.transform
+#print PolynomialEigenfunctionZeros.transform
+#print axioms PolynomialEigenfunctionZeros.transform
+
+#check PolynomialEigenfunctionZeros.compact_moment_atoms
+#print PolynomialEigenfunctionZeros.compact_moment_atoms
+#print axioms PolynomialEigenfunctionZeros.compact_moment_atoms
+
+#check PolynomialEigenfunctionZeros.transform_tendsto
+#print PolynomialEigenfunctionZeros.transform_tendsto
+#print axioms PolynomialEigenfunctionZeros.transform_tendsto
+
+#check PolynomialEigenfunctionZeros.preserves_degree_bound
+#print PolynomialEigenfunctionZeros.preserves_degree_bound
+#print axioms PolynomialEigenfunctionZeros.preserves_degree_bound
+
+#check PolynomialEigenfunctionZeros.rootProduct_monic
+#print PolynomialEigenfunctionZeros.rootProduct_monic
+#print axioms PolynomialEigenfunctionZeros.rootProduct_monic
+
+#check PolynomialEigenfunctionZeros.rootProduct_degree
+#print PolynomialEigenfunctionZeros.rootProduct_degree
+#print axioms PolynomialEigenfunctionZeros.rootProduct_degree
+
+#check PolynomialEigenfunctionZeros.no_collision
+#print PolynomialEigenfunctionZeros.no_collision
+#print axioms PolynomialEigenfunctionZeros.no_collision
+
+#check PolynomialEigenfunctionZeros.jacobi_limit
+#print PolynomialEigenfunctionZeros.jacobi_limit
+#print axioms PolynomialEigenfunctionZeros.jacobi_limit
+
+#check PolynomialEigenfunctionZeros.Time
+#print PolynomialEigenfunctionZeros.Time
+#print axioms PolynomialEigenfunctionZeros.Time
+
+#check PolynomialEigenfunctionZeros.branch_continuous
+#print PolynomialEigenfunctionZeros.branch_continuous
+#print axioms PolynomialEigenfunctionZeros.branch_continuous
+
+#check PolynomialEigenfunctionZeros.coefficients_continuous
+#print PolynomialEigenfunctionZeros.coefficients_continuous
+#print axioms PolynomialEigenfunctionZeros.coefficients_continuous
+
+#check PolynomialEigenfunctionZeros.pointwise_continuous
+#print PolynomialEigenfunctionZeros.pointwise_continuous
+#print axioms PolynomialEigenfunctionZeros.pointwise_continuous
+
+#check PolynomialEigenfunctionZeros.location_open
+#print PolynomialEigenfunctionZeros.location_open
+#print axioms PolynomialEigenfunctionZeros.location_open
+
+#check PolynomialEigenfunctionZeros.slope
+#print PolynomialEigenfunctionZeros.slope
+#print axioms PolynomialEigenfunctionZeros.slope
+
+#check PolynomialEigenfunctionZeros.y_affine
+#print PolynomialEigenfunctionZeros.y_affine
+#print axioms PolynomialEigenfunctionZeros.y_affine
+
+#check PolynomialEigenfunctionZeros.slope_charpoly
+#print PolynomialEigenfunctionZeros.slope_charpoly
+#print axioms PolynomialEigenfunctionZeros.slope_charpoly
+
+#check PolynomialEigenfunctionZeros.ordered
+#print PolynomialEigenfunctionZeros.ordered
+#print axioms PolynomialEigenfunctionZeros.ordered
+
+#check PolynomialEigenfunctionZeros.determinant_factored
+#print PolynomialEigenfunctionZeros.determinant_factored
+#print axioms PolynomialEigenfunctionZeros.determinant_factored
+
+#check PolynomialEigenfunctionZeros.scaled_factored
+#print PolynomialEigenfunctionZeros.scaled_factored
+#print axioms PolynomialEigenfunctionZeros.scaled_factored
+
+#check PolynomialEigenfunctionZeros.finite_continuation
+#print PolynomialEigenfunctionZeros.finite_continuation
+#print axioms PolynomialEigenfunctionZeros.finite_continuation
+
+#check PolynomialEigenfunctionZeros.infinite_continuation
+#print PolynomialEigenfunctionZeros.infinite_continuation
+#print axioms PolynomialEigenfunctionZeros.infinite_continuation
+
+#check PolynomialEigenfunctionZeros.bandAngle
+#print PolynomialEigenfunctionZeros.bandAngle
+#print axioms PolynomialEigenfunctionZeros.bandAngle
+
+#check PolynomialEigenfunctionZeros.bandAngle_measurable
+#print PolynomialEigenfunctionZeros.bandAngle_measurable
+#print axioms PolynomialEigenfunctionZeros.bandAngle_measurable
+
+#check PolynomialEigenfunctionZeros.angle_le_cos
+#print PolynomialEigenfunctionZeros.angle_le_cos
+#print axioms PolynomialEigenfunctionZeros.angle_le_cos
+
+#check PolynomialEigenfunctionZeros.band_width
+#print PolynomialEigenfunctionZeros.band_width
+#print axioms PolynomialEigenfunctionZeros.band_width
+
+#check PolynomialEigenfunctionZeros.lawCDF_angle
+#print PolynomialEigenfunctionZeros.lawCDF_angle
+#print axioms PolynomialEigenfunctionZeros.lawCDF_angle
+
+#check PolynomialEigenfunctionZeros.arccos_half
+#print PolynomialEigenfunctionZeros.arccos_half
+#print axioms PolynomialEigenfunctionZeros.arccos_half
+
+#check PolynomialEigenfunctionZeros.arccos_bound
+#print PolynomialEigenfunctionZeros.arccos_bound
+#print axioms PolynomialEigenfunctionZeros.arccos_bound
+
+#check PolynomialEigenfunctionZeros.arccos_sinc
+#print PolynomialEigenfunctionZeros.arccos_sinc
+#print axioms PolynomialEigenfunctionZeros.arccos_sinc
+
+#check PolynomialEigenfunctionZeros.arccos_scaling
+#print PolynomialEigenfunctionZeros.arccos_scaling
+#print axioms PolynomialEigenfunctionZeros.arccos_scaling
+
+#check PolynomialEigenfunctionZeros.cubic_cluster
+#print PolynomialEigenfunctionZeros.cubic_cluster
+#print axioms PolynomialEigenfunctionZeros.cubic_cluster
+
+#check PolynomialEigenfunctionZeros.upperRegion
+#print PolynomialEigenfunctionZeros.upperRegion
+#print axioms PolynomialEigenfunctionZeros.upperRegion
+
+#check PolynomialEigenfunctionZeros.upperRegion_away
+#print PolynomialEigenfunctionZeros.upperRegion_away
+#print axioms PolynomialEigenfunctionZeros.upperRegion_away
+
+#check PolynomialEigenfunctionZeros.upper_approach
+#print PolynomialEigenfunctionZeros.upper_approach
+#print axioms PolynomialEigenfunctionZeros.upper_approach
+
+#check PolynomialEigenfunctionZeros.cauchy_continuous_upper
+#print PolynomialEigenfunctionZeros.cauchy_continuous_upper
+#print axioms PolynomialEigenfunctionZeros.cauchy_continuous_upper
+
+#check PolynomialEigenfunctionZeros.zeroBranch_continuous
+#print PolynomialEigenfunctionZeros.zeroBranch_continuous
+#print axioms PolynomialEigenfunctionZeros.zeroBranch_continuous
+
+#check PolynomialEigenfunctionZeros.zeroCubic_finite
+#print PolynomialEigenfunctionZeros.zeroCubic_finite
+#print axioms PolynomialEigenfunctionZeros.zeroCubic_finite
+
+#check PolynomialEigenfunctionZeros.zeroBranch_cluster
+#print PolynomialEigenfunctionZeros.zeroBranch_cluster
+#print axioms PolynomialEigenfunctionZeros.zeroBranch_cluster
+
+#check PolynomialEigenfunctionZeros.zeroBranch_cluster_root
+#print PolynomialEigenfunctionZeros.zeroBranch_cluster_root
+#print axioms PolynomialEigenfunctionZeros.zeroBranch_cluster_root
+
+#check PolynomialEigenfunctionZeros.zeroBranch_has_limit
+#print PolynomialEigenfunctionZeros.zeroBranch_has_limit
+#print axioms PolynomialEigenfunctionZeros.zeroBranch_has_limit
+
+#check PolynomialEigenfunctionZeros.zeroBoundary
+#print PolynomialEigenfunctionZeros.zeroBoundary
+#print axioms PolynomialEigenfunctionZeros.zeroBoundary
+
+#check PolynomialEigenfunctionZeros.zeroBoundary_limit
+#print PolynomialEigenfunctionZeros.zeroBoundary_limit
+#print axioms PolynomialEigenfunctionZeros.zeroBoundary_limit
+
+#check PolynomialEigenfunctionZeros.zeroBoundary_root
+#print PolynomialEigenfunctionZeros.zeroBoundary_root
+#print axioms PolynomialEigenfunctionZeros.zeroBoundary_root
+
+#check PolynomialEigenfunctionZeros.zeroBoundary_continuous
+#print PolynomialEigenfunctionZeros.zeroBoundary_continuous
+#print axioms PolynomialEigenfunctionZeros.zeroBoundary_continuous
+
+#check PolynomialEigenfunctionZeros.quantile_interior
+#print PolynomialEigenfunctionZeros.quantile_interior
+#print axioms PolynomialEigenfunctionZeros.quantile_interior
+
+#check PolynomialEigenfunctionZeros.flat_quantile
+#print PolynomialEigenfunctionZeros.flat_quantile
+#print axioms PolynomialEigenfunctionZeros.flat_quantile
+
+#check PolynomialEigenfunctionZeros.critical_rank_interior
+#print PolynomialEigenfunctionZeros.critical_rank_interior
+#print axioms PolynomialEigenfunctionZeros.critical_rank_interior
+
+#check PolynomialEigenfunctionZeros.critical_rank_zero
+#print PolynomialEigenfunctionZeros.critical_rank_zero
+#print axioms PolynomialEigenfunctionZeros.critical_rank_zero
+
+#check PolynomialEigenfunctionZeros.support_flat
+#print PolynomialEigenfunctionZeros.support_flat
+#print axioms PolynomialEigenfunctionZeros.support_flat
+
+#check PolynomialEigenfunctionZeros.support_lower
+#print PolynomialEigenfunctionZeros.support_lower
+#print axioms PolynomialEigenfunctionZeros.support_lower
+
+#check PolynomialEigenfunctionZeros.support_lower_above
+#print PolynomialEigenfunctionZeros.support_lower_above
+#print axioms PolynomialEigenfunctionZeros.support_lower_above
+
+#check PolynomialEigenfunctionZeros.support_upper
+#print PolynomialEigenfunctionZeros.support_upper
+#print axioms PolynomialEigenfunctionZeros.support_upper
+
+#check PolynomialEigenfunctionZeros.support_interior
+#print PolynomialEigenfunctionZeros.support_interior
+#print axioms PolynomialEigenfunctionZeros.support_interior
+
+#check PolynomialEigenfunctionZeros.support_connected
+#print PolynomialEigenfunctionZeros.support_connected
+#print axioms PolynomialEigenfunctionZeros.support_connected
+
+#check PolynomialEigenfunctionZeros.bandAngle_bound
+#print PolynomialEigenfunctionZeros.bandAngle_bound
+#print axioms PolynomialEigenfunctionZeros.bandAngle_bound
+
+#check PolynomialEigenfunctionZeros.angle_cut_integral
+#print PolynomialEigenfunctionZeros.angle_cut_integral
+#print axioms PolynomialEigenfunctionZeros.angle_cut_integral
+
+#check PolynomialEigenfunctionZeros.lawCDF_rescaled
+#print PolynomialEigenfunctionZeros.lawCDF_rescaled
+#print axioms PolynomialEigenfunctionZeros.lawCDF_rescaled
+
+#check PolynomialEigenfunctionZeros.criticalLaw
+#print PolynomialEigenfunctionZeros.criticalLaw
+#print axioms PolynomialEigenfunctionZeros.criticalLaw
+
+#check PolynomialEigenfunctionZeros.criticalLaw_cut
+#print PolynomialEigenfunctionZeros.criticalLaw_cut
+#print axioms PolynomialEigenfunctionZeros.criticalLaw_cut
+
+#check PolynomialEigenfunctionZeros.criticalLaw_limit
+#print PolynomialEigenfunctionZeros.criticalLaw_limit
+#print axioms PolynomialEigenfunctionZeros.criticalLaw_limit
+
+#check PolynomialEigenfunctionZeros.zeroCubic
+#print PolynomialEigenfunctionZeros.zeroCubic
+#print axioms PolynomialEigenfunctionZeros.zeroCubic
+
+#check PolynomialEigenfunctionZeros.zeroBranch
+#print PolynomialEigenfunctionZeros.zeroBranch
+#print axioms PolynomialEigenfunctionZeros.zeroBranch
+
+#check PolynomialEigenfunctionZeros.dualMiddle
+#print PolynomialEigenfunctionZeros.dualMiddle
+#print axioms PolynomialEigenfunctionZeros.dualMiddle
+
+#check PolynomialEigenfunctionZeros.dualCurve
+#print PolynomialEigenfunctionZeros.dualCurve
+#print axioms PolynomialEigenfunctionZeros.dualCurve
+
+#check PolynomialEigenfunctionZeros.zeroCubic_scale
+#print PolynomialEigenfunctionZeros.zeroCubic_scale
+#print axioms PolynomialEigenfunctionZeros.zeroCubic_scale
+
+#check PolynomialEigenfunctionZeros.zeroCubic_dual
+#print PolynomialEigenfunctionZeros.zeroCubic_dual
+#print axioms PolynomialEigenfunctionZeros.zeroCubic_dual
+
+#check PolynomialEigenfunctionZeros.zeroBranch_solves
+#print PolynomialEigenfunctionZeros.zeroBranch_solves
+#print axioms PolynomialEigenfunctionZeros.zeroBranch_solves
+
+#check PolynomialEigenfunctionZeros.dualCurve_solves
+#print PolynomialEigenfunctionZeros.dualCurve_solves
+#print axioms PolynomialEigenfunctionZeros.dualCurve_solves
+
+#check PolynomialEigenfunctionZeros.edgeQuadraticA
+#print PolynomialEigenfunctionZeros.edgeQuadraticA
+#print axioms PolynomialEigenfunctionZeros.edgeQuadraticA
+
+#check PolynomialEigenfunctionZeros.edgeQuadraticB
+#print PolynomialEigenfunctionZeros.edgeQuadraticB
+#print axioms PolynomialEigenfunctionZeros.edgeQuadraticB
+
+#check PolynomialEigenfunctionZeros.edgeQuadraticC
+#print PolynomialEigenfunctionZeros.edgeQuadraticC
+#print axioms PolynomialEigenfunctionZeros.edgeQuadraticC
+
+#check PolynomialEigenfunctionZeros.edgeQuadratic
+#print PolynomialEigenfunctionZeros.edgeQuadratic
+#print axioms PolynomialEigenfunctionZeros.edgeQuadratic
+
+#check PolynomialEigenfunctionZeros.zeroDiscriminant
+#print PolynomialEigenfunctionZeros.zeroDiscriminant
+#print axioms PolynomialEigenfunctionZeros.zeroDiscriminant
+
+#check PolynomialEigenfunctionZeros.zero_discr
+#print PolynomialEigenfunctionZeros.zero_discr
+#print axioms PolynomialEigenfunctionZeros.zero_discr
+
+#check PolynomialEigenfunctionZeros.edge_discr
+#print PolynomialEigenfunctionZeros.edge_discr
+#print axioms PolynomialEigenfunctionZeros.edge_discr
+
+#check PolynomialEigenfunctionZeros.edge_at_four
+#print PolynomialEigenfunctionZeros.edge_at_four
+#print axioms PolynomialEigenfunctionZeros.edge_at_four
+
+#check PolynomialEigenfunctionZeros.edge_flat
+#print PolynomialEigenfunctionZeros.edge_flat
+#print axioms PolynomialEigenfunctionZeros.edge_flat
+
+#check PolynomialEigenfunctionZeros.edge_cubic
+#print PolynomialEigenfunctionZeros.edge_cubic
+#print axioms PolynomialEigenfunctionZeros.edge_cubic
+
+#check PolynomialEigenfunctionZeros.bandCubic
+#print PolynomialEigenfunctionZeros.bandCubic
+#print axioms PolynomialEigenfunctionZeros.bandCubic
+
+#check PolynomialEigenfunctionZeros.bandDiscriminant
+#print PolynomialEigenfunctionZeros.bandDiscriminant
+#print axioms PolynomialEigenfunctionZeros.bandDiscriminant
+
+#check PolynomialEigenfunctionZeros.dual_discr
+#print PolynomialEigenfunctionZeros.dual_discr
+#print axioms PolynomialEigenfunctionZeros.dual_discr
+
+#check PolynomialEigenfunctionZeros.dual_link
+#print PolynomialEigenfunctionZeros.dual_link
+#print axioms PolynomialEigenfunctionZeros.dual_link
+
+#check PolynomialEigenfunctionZeros.dual_square
+#print PolynomialEigenfunctionZeros.dual_square
+#print axioms PolynomialEigenfunctionZeros.dual_square
+
+#check PolynomialEigenfunctionZeros.dual_inverse
+#print PolynomialEigenfunctionZeros.dual_inverse
+#print axioms PolynomialEigenfunctionZeros.dual_inverse
+
+#check PolynomialEigenfunctionZeros.band_coeffs
+#print PolynomialEigenfunctionZeros.band_coeffs
+#print axioms PolynomialEigenfunctionZeros.band_coeffs
+
+#check PolynomialEigenfunctionZeros.band_discr
+#print PolynomialEigenfunctionZeros.band_discr
+#print axioms PolynomialEigenfunctionZeros.band_discr
+
+#check PolynomialEigenfunctionZeros.bandModel
+#print PolynomialEigenfunctionZeros.bandModel
+#print axioms PolynomialEigenfunctionZeros.bandModel
+
+#check PolynomialEigenfunctionZeros.band_rescale
+#print PolynomialEigenfunctionZeros.band_rescale
+#print axioms PolynomialEigenfunctionZeros.band_rescale
+
+#check PolynomialEigenfunctionZeros.band_model_discr
+#print PolynomialEigenfunctionZeros.band_model_discr
+#print axioms PolynomialEigenfunctionZeros.band_model_discr
+
+#check PolynomialEigenfunctionZeros.band_elliptic
+#print PolynomialEigenfunctionZeros.band_elliptic
+#print axioms PolynomialEigenfunctionZeros.band_elliptic
+
+#check PolynomialEigenfunctionZeros.leftCut
+#print PolynomialEigenfunctionZeros.leftCut
+#print axioms PolynomialEigenfunctionZeros.leftCut
+
+#check PolynomialEigenfunctionZeros.rightCut
+#print PolynomialEigenfunctionZeros.rightCut
+#print axioms PolynomialEigenfunctionZeros.rightCut
+
+#check PolynomialEigenfunctionZeros.flatRoot
+#print PolynomialEigenfunctionZeros.flatRoot
+#print axioms PolynomialEigenfunctionZeros.flatRoot
+
+#check PolynomialEigenfunctionZeros.cut_mul_pos
+#print PolynomialEigenfunctionZeros.cut_mul_pos
+#print axioms PolynomialEigenfunctionZeros.cut_mul_pos
+
+#check PolynomialEigenfunctionZeros.cut_mul_neg
+#print PolynomialEigenfunctionZeros.cut_mul_neg
+#print axioms PolynomialEigenfunctionZeros.cut_mul_neg
+
+#check PolynomialEigenfunctionZeros.cut_negative
+#print PolynomialEigenfunctionZeros.cut_negative
+#print axioms PolynomialEigenfunctionZeros.cut_negative
+
+#check PolynomialEigenfunctionZeros.lower_ge_cubic
+#print PolynomialEigenfunctionZeros.lower_ge_cubic
+#print axioms PolynomialEigenfunctionZeros.lower_ge_cubic
+
+#check PolynomialEigenfunctionZeros.lower_nonnegative
+#print PolynomialEigenfunctionZeros.lower_nonnegative
+#print axioms PolynomialEigenfunctionZeros.lower_nonnegative
+
+#check PolynomialEigenfunctionZeros.lower_below_four
+#print PolynomialEigenfunctionZeros.lower_below_four
+#print axioms PolynomialEigenfunctionZeros.lower_below_four
+
+#check PolynomialEigenfunctionZeros.lower_flat
+#print PolynomialEigenfunctionZeros.lower_flat
+#print axioms PolynomialEigenfunctionZeros.lower_flat
+
+#check PolynomialEigenfunctionZeros.flatRoot_below
+#print PolynomialEigenfunctionZeros.flatRoot_below
+#print axioms PolynomialEigenfunctionZeros.flatRoot_below
+
+#check PolynomialEigenfunctionZeros.flatRoot_above
+#print PolynomialEigenfunctionZeros.flatRoot_above
+#print axioms PolynomialEigenfunctionZeros.flatRoot_above
+
+#check PolynomialEigenfunctionZeros.cuts_flat
+#print PolynomialEigenfunctionZeros.cuts_flat
+#print axioms PolynomialEigenfunctionZeros.cuts_flat
+
+#check PolynomialEigenfunctionZeros.cuts_cubic
+#print PolynomialEigenfunctionZeros.cuts_cubic
+#print axioms PolynomialEigenfunctionZeros.cuts_cubic
+
+#check PolynomialEigenfunctionZeros.cuts_upper
+#print PolynomialEigenfunctionZeros.cuts_upper
+#print axioms PolynomialEigenfunctionZeros.cuts_upper
+
+#check PolynomialEigenfunctionZeros.edge_roots
+#print PolynomialEigenfunctionZeros.edge_roots
+#print axioms PolynomialEigenfunctionZeros.edge_roots
+
+#check PolynomialEigenfunctionZeros.cuts_interior
+#print PolynomialEigenfunctionZeros.cuts_interior
+#print axioms PolynomialEigenfunctionZeros.cuts_interior
+
+#check PolynomialEigenfunctionZeros.zeroDensity
+#print PolynomialEigenfunctionZeros.zeroDensity
+#print axioms PolynomialEigenfunctionZeros.zeroDensity
+
+#check PolynomialEigenfunctionZeros.zeroDensity_measurable
+#print PolynomialEigenfunctionZeros.zeroDensity_measurable
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_measurable
+
+#check PolynomialEigenfunctionZeros.zeroDensity_continuous
+#print PolynomialEigenfunctionZeros.zeroDensity_continuous
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_continuous
+
+#check PolynomialEigenfunctionZeros.inversion_joint_limit
+#print PolynomialEigenfunctionZeros.inversion_joint_limit
+#print axioms PolynomialEigenfunctionZeros.inversion_joint_limit
+
+#check PolynomialEigenfunctionZeros.zeroDensity_nonnegative
+#print PolynomialEigenfunctionZeros.zeroDensity_nonnegative
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_nonnegative
+
+#check PolynomialEigenfunctionZeros.inversion_bounded
+#print PolynomialEigenfunctionZeros.inversion_bounded
+#print axioms PolynomialEigenfunctionZeros.inversion_bounded
+
+#check PolynomialEigenfunctionZeros.inversion_local
+#print PolynomialEigenfunctionZeros.inversion_local
+#print axioms PolynomialEigenfunctionZeros.inversion_local
+
+#check PolynomialEigenfunctionZeros.measure_ext_off_two
+#print PolynomialEigenfunctionZeros.measure_ext_off_two
+#print axioms PolynomialEigenfunctionZeros.measure_ext_off_two
+
+#check PolynomialEigenfunctionZeros.zeroXLaw_density
+#print PolynomialEigenfunctionZeros.zeroXLaw_density
+#print axioms PolynomialEigenfunctionZeros.zeroXLaw_density
+
+#check PolynomialEigenfunctionZeros.zeroXLaw_ac
+#print PolynomialEigenfunctionZeros.zeroXLaw_ac
+#print axioms PolynomialEigenfunctionZeros.zeroXLaw_ac
+
+#check PolynomialEigenfunctionZeros.zeroBoundary_four
+#print PolynomialEigenfunctionZeros.zeroBoundary_four
+#print axioms PolynomialEigenfunctionZeros.zeroBoundary_four
+
+#check PolynomialEigenfunctionZeros.fourScale
+#print PolynomialEigenfunctionZeros.fourScale
+#print axioms PolynomialEigenfunctionZeros.fourScale
+
+#check PolynomialEigenfunctionZeros.fourScale_limit
+#print PolynomialEigenfunctionZeros.fourScale_limit
+#print axioms PolynomialEigenfunctionZeros.fourScale_limit
+
+#check PolynomialEigenfunctionZeros.fourScale_density
+#print PolynomialEigenfunctionZeros.fourScale_density
+#print axioms PolynomialEigenfunctionZeros.fourScale_density
+
+#check PolynomialEigenfunctionZeros.density_four_singular
+#print PolynomialEigenfunctionZeros.density_four_singular
+#print axioms PolynomialEigenfunctionZeros.density_four_singular
+
+#check PolynomialEigenfunctionZeros.flatSlope
+#print PolynomialEigenfunctionZeros.flatSlope
+#print axioms PolynomialEigenfunctionZeros.flatSlope
+
+#check PolynomialEigenfunctionZeros.flatSlope_four
+#print PolynomialEigenfunctionZeros.flatSlope_four
+#print axioms PolynomialEigenfunctionZeros.flatSlope_four
+
+#check PolynomialEigenfunctionZeros.density_four_regular
+#print PolynomialEigenfunctionZeros.density_four_regular
+#print axioms PolynomialEigenfunctionZeros.density_four_regular
+
+#check PolynomialEigenfunctionZeros.density_four_critical
+#print PolynomialEigenfunctionZeros.density_four_critical
+#print axioms PolynomialEigenfunctionZeros.density_four_critical
+
+#check PolynomialEigenfunctionZeros.zeroTailConstant_pos
+#print PolynomialEigenfunctionZeros.zeroTailConstant_pos
+#print axioms PolynomialEigenfunctionZeros.zeroTailConstant_pos
+
+#check PolynomialEigenfunctionZeros.zero_integrableOn_iff
+#print PolynomialEigenfunctionZeros.zero_integrableOn_iff
+#print axioms PolynomialEigenfunctionZeros.zero_integrableOn_iff
+
+#check PolynomialEigenfunctionZeros.zeroDensity_integrable
+#print PolynomialEigenfunctionZeros.zeroDensity_integrable
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_integrable
+
+#check PolynomialEigenfunctionZeros.zero_moment_lower
+#print PolynomialEigenfunctionZeros.zero_moment_lower
+#print axioms PolynomialEigenfunctionZeros.zero_moment_lower
+
+#check PolynomialEigenfunctionZeros.zero_moment_iff
+#print PolynomialEigenfunctionZeros.zero_moment_iff
+#print axioms PolynomialEigenfunctionZeros.zero_moment_iff
+
+#check PolynomialEigenfunctionZeros.zero_tail_integral
+#print PolynomialEigenfunctionZeros.zero_tail_integral
+#print axioms PolynomialEigenfunctionZeros.zero_tail_integral
+
+#check PolynomialEigenfunctionZeros.tail_probability_limit
+#print PolynomialEigenfunctionZeros.tail_probability_limit
+#print axioms PolynomialEigenfunctionZeros.tail_probability_limit
+
+#check PolynomialEigenfunctionZeros.zeroXLaw
+#print PolynomialEigenfunctionZeros.zeroXLaw
+#print axioms PolynomialEigenfunctionZeros.zeroXLaw
+
+#check PolynomialEigenfunctionZeros.zeroXLaw_cauchy
+#print PolynomialEigenfunctionZeros.zeroXLaw_cauchy
+#print axioms PolynomialEigenfunctionZeros.zeroXLaw_cauchy
+
+#check PolynomialEigenfunctionZeros.zeroXLaw_atomless
+#print PolynomialEigenfunctionZeros.zeroXLaw_atomless
+#print axioms PolynomialEigenfunctionZeros.zeroXLaw_atomless
+
+#check PolynomialEigenfunctionZeros.inversionKernel
+#print PolynomialEigenfunctionZeros.inversionKernel
+#print axioms PolynomialEigenfunctionZeros.inversionKernel
+
+#check PolynomialEigenfunctionZeros.inversionKernel_pos
+#print PolynomialEigenfunctionZeros.inversionKernel_pos
+#print axioms PolynomialEigenfunctionZeros.inversionKernel_pos
+
+#check PolynomialEigenfunctionZeros.inversionKernel_bound
+#print PolynomialEigenfunctionZeros.inversionKernel_bound
+#print axioms PolynomialEigenfunctionZeros.inversionKernel_bound
+
+#check PolynomialEigenfunctionZeros.inversionKernel_integral
+#print PolynomialEigenfunctionZeros.inversionKernel_integral
+#print axioms PolynomialEigenfunctionZeros.inversionKernel_integral
+
+#check PolynomialEigenfunctionZeros.inversionAverage
+#print PolynomialEigenfunctionZeros.inversionAverage
+#print axioms PolynomialEigenfunctionZeros.inversionAverage
+
+#check PolynomialEigenfunctionZeros.inversionAverage_eq
+#print PolynomialEigenfunctionZeros.inversionAverage_eq
+#print axioms PolynomialEigenfunctionZeros.inversionAverage_eq
+
+#check PolynomialEigenfunctionZeros.inversionAverage_nonneg
+#print PolynomialEigenfunctionZeros.inversionAverage_nonneg
+#print axioms PolynomialEigenfunctionZeros.inversionAverage_nonneg
+
+#check PolynomialEigenfunctionZeros.inversionAverage_integral
+#print PolynomialEigenfunctionZeros.inversionAverage_integral
+#print axioms PolynomialEigenfunctionZeros.inversionAverage_integral
+
+#check PolynomialEigenfunctionZeros.inversion_angle_limit
+#print PolynomialEigenfunctionZeros.inversion_angle_limit
+#print axioms PolynomialEigenfunctionZeros.inversion_angle_limit
+
+#check PolynomialEigenfunctionZeros.inversion_mass
+#print PolynomialEigenfunctionZeros.inversion_mass
+#print axioms PolynomialEigenfunctionZeros.inversion_mass
+
+#check PolynomialEigenfunctionZeros.rankAngle_integral
+#print PolynomialEigenfunctionZeros.rankAngle_integral
+#print axioms PolynomialEigenfunctionZeros.rankAngle_integral
+
+#check PolynomialEigenfunctionZeros.critical_rank_explicit
+#print PolynomialEigenfunctionZeros.critical_rank_explicit
+#print axioms PolynomialEigenfunctionZeros.critical_rank_explicit
+
+#check PolynomialEigenfunctionZeros.critical_rank_half
+#print PolynomialEigenfunctionZeros.critical_rank_half
+#print axioms PolynomialEigenfunctionZeros.critical_rank_half
+
+#check PolynomialEigenfunctionZeros.criticalLaw_left
+#print PolynomialEigenfunctionZeros.criticalLaw_left
+#print axioms PolynomialEigenfunctionZeros.criticalLaw_left
+
+#check PolynomialEigenfunctionZeros.critical_rank_asymptotic
+#print PolynomialEigenfunctionZeros.critical_rank_asymptotic
+#print axioms PolynomialEigenfunctionZeros.critical_rank_asymptotic
+
+#check PolynomialEigenfunctionZeros.rankKernel
+#print PolynomialEigenfunctionZeros.rankKernel
+#print axioms PolynomialEigenfunctionZeros.rankKernel
+
+#check PolynomialEigenfunctionZeros.rankRadical
+#print PolynomialEigenfunctionZeros.rankRadical
+#print axioms PolynomialEigenfunctionZeros.rankRadical
+
+#check PolynomialEigenfunctionZeros.rankAngle
+#print PolynomialEigenfunctionZeros.rankAngle
+#print axioms PolynomialEigenfunctionZeros.rankAngle
+
+#check PolynomialEigenfunctionZeros.rankOffset
+#print PolynomialEigenfunctionZeros.rankOffset
+#print axioms PolynomialEigenfunctionZeros.rankOffset
+
+#check PolynomialEigenfunctionZeros.rankCoordinate
+#print PolynomialEigenfunctionZeros.rankCoordinate
+#print axioms PolynomialEigenfunctionZeros.rankCoordinate
+
+#check PolynomialEigenfunctionZeros.rankPrimitive
+#print PolynomialEigenfunctionZeros.rankPrimitive
+#print axioms PolynomialEigenfunctionZeros.rankPrimitive
+
+#check PolynomialEigenfunctionZeros.rankAngle_eq
+#print PolynomialEigenfunctionZeros.rankAngle_eq
+#print axioms PolynomialEigenfunctionZeros.rankAngle_eq
+
+#check PolynomialEigenfunctionZeros.rankKernel_sq
+#print PolynomialEigenfunctionZeros.rankKernel_sq
+#print axioms PolynomialEigenfunctionZeros.rankKernel_sq
+
+#check PolynomialEigenfunctionZeros.rankKernel_cut
+#print PolynomialEigenfunctionZeros.rankKernel_cut
+#print axioms PolynomialEigenfunctionZeros.rankKernel_cut
+
+#check PolynomialEigenfunctionZeros.rankRadical_pos
+#print PolynomialEigenfunctionZeros.rankRadical_pos
+#print axioms PolynomialEigenfunctionZeros.rankRadical_pos
+
+#check PolynomialEigenfunctionZeros.rankKernel_sine
+#print PolynomialEigenfunctionZeros.rankKernel_sine
+#print axioms PolynomialEigenfunctionZeros.rankKernel_sine
+
+#check PolynomialEigenfunctionZeros.rankKernel_deriv
+#print PolynomialEigenfunctionZeros.rankKernel_deriv
+#print axioms PolynomialEigenfunctionZeros.rankKernel_deriv
+
+#check PolynomialEigenfunctionZeros.rankAngle_deriv
+#print PolynomialEigenfunctionZeros.rankAngle_deriv
+#print axioms PolynomialEigenfunctionZeros.rankAngle_deriv
+
+#check PolynomialEigenfunctionZeros.rankOffset_deriv
+#print PolynomialEigenfunctionZeros.rankOffset_deriv
+#print axioms PolynomialEigenfunctionZeros.rankOffset_deriv
+
+#check PolynomialEigenfunctionZeros.rankCoordinate_deriv
+#print PolynomialEigenfunctionZeros.rankCoordinate_deriv
+#print axioms PolynomialEigenfunctionZeros.rankCoordinate_deriv
+
+#check PolynomialEigenfunctionZeros.rankPrimitive_deriv
+#print PolynomialEigenfunctionZeros.rankPrimitive_deriv
+#print axioms PolynomialEigenfunctionZeros.rankPrimitive_deriv
+
+#check PolynomialEigenfunctionZeros.edgeAmp
+#print PolynomialEigenfunctionZeros.edgeAmp
+#print axioms PolynomialEigenfunctionZeros.edgeAmp
+
+#check PolynomialEigenfunctionZeros.edgeSlope
+#print PolynomialEigenfunctionZeros.edgeSlope
+#print axioms PolynomialEigenfunctionZeros.edgeSlope
+
+#check PolynomialEigenfunctionZeros.edgeRatio
+#print PolynomialEigenfunctionZeros.edgeRatio
+#print axioms PolynomialEigenfunctionZeros.edgeRatio
+
+#check PolynomialEigenfunctionZeros.edgeWidth
+#print PolynomialEigenfunctionZeros.edgeWidth
+#print axioms PolynomialEigenfunctionZeros.edgeWidth
+
+#check PolynomialEigenfunctionZeros.link_amp
+#print PolynomialEigenfunctionZeros.link_amp
+#print axioms PolynomialEigenfunctionZeros.link_amp
+
+#check PolynomialEigenfunctionZeros.edgeSlope_bounds
+#print PolynomialEigenfunctionZeros.edgeSlope_bounds
+#print axioms PolynomialEigenfunctionZeros.edgeSlope_bounds
+
+#check PolynomialEigenfunctionZeros.edgeAmp_bounds
+#print PolynomialEigenfunctionZeros.edgeAmp_bounds
+#print axioms PolynomialEigenfunctionZeros.edgeAmp_bounds
+
+#check PolynomialEigenfunctionZeros.edgeAmp_lower
+#print PolynomialEigenfunctionZeros.edgeAmp_lower
+#print axioms PolynomialEigenfunctionZeros.edgeAmp_lower
+
+#check PolynomialEigenfunctionZeros.edgeRatio_bounds
+#print PolynomialEigenfunctionZeros.edgeRatio_bounds
+#print axioms PolynomialEigenfunctionZeros.edgeRatio_bounds
+
+#check PolynomialEigenfunctionZeros.edgeSlope_identity
+#print PolynomialEigenfunctionZeros.edgeSlope_identity
+#print axioms PolynomialEigenfunctionZeros.edgeSlope_identity
+
+#check PolynomialEigenfunctionZeros.bandAngle_scale
+#print PolynomialEigenfunctionZeros.bandAngle_scale
+#print axioms PolynomialEigenfunctionZeros.bandAngle_scale
+
+#check PolynomialEigenfunctionZeros.bandAngle_cutoff
+#print PolynomialEigenfunctionZeros.bandAngle_cutoff
+#print axioms PolynomialEigenfunctionZeros.bandAngle_cutoff
+
+#check PolynomialEigenfunctionZeros.edgeWidth_limit
+#print PolynomialEigenfunctionZeros.edgeWidth_limit
+#print axioms PolynomialEigenfunctionZeros.edgeWidth_limit
+
+#check PolynomialEigenfunctionZeros.criticalProfile
+#print PolynomialEigenfunctionZeros.criticalProfile
+#print axioms PolynomialEigenfunctionZeros.criticalProfile
+
+#check PolynomialEigenfunctionZeros.bandAngle_limit
+#print PolynomialEigenfunctionZeros.bandAngle_limit
+#print axioms PolynomialEigenfunctionZeros.bandAngle_limit
+
+#check PolynomialEigenfunctionZeros.pairTest
+#print PolynomialEigenfunctionZeros.pairTest
+#print axioms PolynomialEigenfunctionZeros.pairTest
+
+#check PolynomialEigenfunctionZeros.pair_alternative
+#print PolynomialEigenfunctionZeros.pair_alternative
+#print axioms PolynomialEigenfunctionZeros.pair_alternative
+
+#check PolynomialEigenfunctionZeros.pair_coefficients
+#print PolynomialEigenfunctionZeros.pair_coefficients
+#print axioms PolynomialEigenfunctionZeros.pair_coefficients
+
+#check PolynomialEigenfunctionZeros.pair_discriminant
+#print PolynomialEigenfunctionZeros.pair_discriminant
+#print axioms PolynomialEigenfunctionZeros.pair_discriminant
+
+#check PolynomialEigenfunctionZeros.pair_factor
+#print PolynomialEigenfunctionZeros.pair_factor
+#print axioms PolynomialEigenfunctionZeros.pair_factor
+
+#check PolynomialEigenfunctionZeros.zeroCubic_monic
+#print PolynomialEigenfunctionZeros.zeroCubic_monic
+#print axioms PolynomialEigenfunctionZeros.zeroCubic_monic
+
+#check PolynomialEigenfunctionZeros.boundaryTest
+#print PolynomialEigenfunctionZeros.boundaryTest
+#print axioms PolynomialEigenfunctionZeros.boundaryTest
+
+#check PolynomialEigenfunctionZeros.boundary_discr
+#print PolynomialEigenfunctionZeros.boundary_discr
+#print axioms PolynomialEigenfunctionZeros.boundary_discr
+
+#check PolynomialEigenfunctionZeros.density_discr_negative
+#print PolynomialEigenfunctionZeros.density_discr_negative
+#print axioms PolynomialEigenfunctionZeros.density_discr_negative
+
+#check PolynomialEigenfunctionZeros.density_pair_formula
+#print PolynomialEigenfunctionZeros.density_pair_formula
+#print axioms PolynomialEigenfunctionZeros.density_pair_formula
+
+#check PolynomialEigenfunctionZeros.density_component
+#print PolynomialEigenfunctionZeros.density_component
+#print axioms PolynomialEigenfunctionZeros.density_component
+
+#check PolynomialEigenfunctionZeros.bandKernel
+#print PolynomialEigenfunctionZeros.bandKernel
+#print axioms PolynomialEigenfunctionZeros.bandKernel
+
+#check PolynomialEigenfunctionZeros.spectralDensity
+#print PolynomialEigenfunctionZeros.spectralDensity
+#print axioms PolynomialEigenfunctionZeros.spectralDensity
+
+#check PolynomialEigenfunctionZeros.bandKernel_zero
+#print PolynomialEigenfunctionZeros.bandKernel_zero
+#print axioms PolynomialEigenfunctionZeros.bandKernel_zero
+
+#check PolynomialEigenfunctionZeros.band_symbol_image
+#print PolynomialEigenfunctionZeros.band_symbol_image
+#print axioms PolynomialEigenfunctionZeros.band_symbol_image
+
+#check PolynomialEigenfunctionZeros.band_jacobian
+#print PolynomialEigenfunctionZeros.band_jacobian
+#print axioms PolynomialEigenfunctionZeros.band_jacobian
+
+#check PolynomialEigenfunctionZeros.bandKernel_change
+#print PolynomialEigenfunctionZeros.bandKernel_change
+#print axioms PolynomialEigenfunctionZeros.bandKernel_change
+
+#check PolynomialEigenfunctionZeros.bandKernel_total
+#print PolynomialEigenfunctionZeros.bandKernel_total
+#print axioms PolynomialEigenfunctionZeros.bandKernel_total
+
+#check PolynomialEigenfunctionZeros.bandKernel_width
+#print PolynomialEigenfunctionZeros.bandKernel_width
+#print axioms PolynomialEigenfunctionZeros.bandKernel_width
+
+#check PolynomialEigenfunctionZeros.bandKernel_integrable
+#print PolynomialEigenfunctionZeros.bandKernel_integrable
+#print axioms PolynomialEigenfunctionZeros.bandKernel_integrable
+
+#check PolynomialEigenfunctionZeros.lawCDF_density_integral
+#print PolynomialEigenfunctionZeros.lawCDF_density_integral
+#print axioms PolynomialEigenfunctionZeros.lawCDF_density_integral
+
+#check PolynomialEigenfunctionZeros.spectralDensity_eq
+#print PolynomialEigenfunctionZeros.spectralDensity_eq
+#print axioms PolynomialEigenfunctionZeros.spectralDensity_eq
+
+#check PolynomialEigenfunctionZeros.lawCDF_density
+#print PolynomialEigenfunctionZeros.lawCDF_density
+#print axioms PolynomialEigenfunctionZeros.lawCDF_density
+
+#check PolynomialEigenfunctionZeros.cubic_below_lower
+#print PolynomialEigenfunctionZeros.cubic_below_lower
+#print axioms PolynomialEigenfunctionZeros.cubic_below_lower
+
+#check PolynomialEigenfunctionZeros.lawCDF_band_integral_ae
+#print PolynomialEigenfunctionZeros.lawCDF_band_integral_ae
+#print axioms PolynomialEigenfunctionZeros.lawCDF_band_integral_ae
+
+#check PolynomialEigenfunctionZeros.RankedLaw
+#print PolynomialEigenfunctionZeros.RankedLaw
+#print axioms PolynomialEigenfunctionZeros.RankedLaw
+
+#check PolynomialEigenfunctionZeros.ranked_zero_limit
+#print PolynomialEigenfunctionZeros.ranked_zero_limit
+#print axioms PolynomialEigenfunctionZeros.ranked_zero_limit
+
+#check PolynomialEigenfunctionZeros.cuts_preconnected
+#print PolynomialEigenfunctionZeros.cuts_preconnected
+#print axioms PolynomialEigenfunctionZeros.cuts_preconnected
+
+#check PolynomialEigenfunctionZeros.zeroDensity_mem_support
+#print PolynomialEigenfunctionZeros.zeroDensity_mem_support
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_mem_support
+
+#check PolynomialEigenfunctionZeros.zeroDensity_positive_ae
+#print PolynomialEigenfunctionZeros.zeroDensity_positive_ae
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_positive_ae
+
+#check PolynomialEigenfunctionZeros.zeroDensity_positive_left
+#print PolynomialEigenfunctionZeros.zeroDensity_positive_left
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_positive_left
+
+#check PolynomialEigenfunctionZeros.zeroXLaw_masses
+#print PolynomialEigenfunctionZeros.zeroXLaw_masses
+#print axioms PolynomialEigenfunctionZeros.zeroXLaw_masses
+
+#check PolynomialEigenfunctionZeros.zeroDensity_positive_on
+#print PolynomialEigenfunctionZeros.zeroDensity_positive_on
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_positive_on
+
+#check PolynomialEigenfunctionZeros.zeroDensity_iff_cut
+#print PolynomialEigenfunctionZeros.zeroDensity_iff_cut
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_iff_cut
+
+#check PolynomialEigenfunctionZeros.zeroDensity_iff_discr
+#print PolynomialEigenfunctionZeros.zeroDensity_iff_discr
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_iff_discr
+
+#check PolynomialEigenfunctionZeros.zeroXLaw_support
+#print PolynomialEigenfunctionZeros.zeroXLaw_support
+#print axioms PolynomialEigenfunctionZeros.zeroXLaw_support
+
+#check PolynomialEigenfunctionZeros.quantile_below_upper
+#print PolynomialEigenfunctionZeros.quantile_below_upper
+#print axioms PolynomialEigenfunctionZeros.quantile_below_upper
+
+#check PolynomialEigenfunctionZeros.rightCut_eventual
+#print PolynomialEigenfunctionZeros.rightCut_eventual
+#print axioms PolynomialEigenfunctionZeros.rightCut_eventual
+
+#check PolynomialEigenfunctionZeros.zeroDensity_eventual
+#print PolynomialEigenfunctionZeros.zeroDensity_eventual
+#print axioms PolynomialEigenfunctionZeros.zeroDensity_eventual
+
+#check PolynomialEigenfunctionZeros.tailCoeffA
+#print PolynomialEigenfunctionZeros.tailCoeffA
+#print axioms PolynomialEigenfunctionZeros.tailCoeffA
+
+#check PolynomialEigenfunctionZeros.tailCoeffB
+#print PolynomialEigenfunctionZeros.tailCoeffB
+#print axioms PolynomialEigenfunctionZeros.tailCoeffB
+
+#check PolynomialEigenfunctionZeros.tailCoeffC
+#print PolynomialEigenfunctionZeros.tailCoeffC
+#print axioms PolynomialEigenfunctionZeros.tailCoeffC
+
+#check PolynomialEigenfunctionZeros.tailBranch
+#print PolynomialEigenfunctionZeros.tailBranch
+#print axioms PolynomialEigenfunctionZeros.tailBranch
+
+#check PolynomialEigenfunctionZeros.tailBranch_equation
+#print PolynomialEigenfunctionZeros.tailBranch_equation
+#print axioms PolynomialEigenfunctionZeros.tailBranch_equation
+
+#check PolynomialEigenfunctionZeros.tailBranch_nonreal
+#print PolynomialEigenfunctionZeros.tailBranch_nonreal
+#print axioms PolynomialEigenfunctionZeros.tailBranch_nonreal
+
+#check PolynomialEigenfunctionZeros.pair_limit_value
+#print PolynomialEigenfunctionZeros.pair_limit_value
+#print axioms PolynomialEigenfunctionZeros.pair_limit_value
+
+#check PolynomialEigenfunctionZeros.tail_pair_limit
+#print PolynomialEigenfunctionZeros.tail_pair_limit
+#print axioms PolynomialEigenfunctionZeros.tail_pair_limit
+
+#check PolynomialEigenfunctionZeros.zeroTailConstant
+#print PolynomialEigenfunctionZeros.zeroTailConstant
+#print axioms PolynomialEigenfunctionZeros.zeroTailConstant
+
+#check PolynomialEigenfunctionZeros.tail_density_limit
+#print PolynomialEigenfunctionZeros.tail_density_limit
+#print axioms PolynomialEigenfunctionZeros.tail_density_limit
+
+#check PolynomialEigenfunctionZeros.criticalLaw_positive
+#print PolynomialEigenfunctionZeros.criticalLaw_positive
+#print axioms PolynomialEigenfunctionZeros.criticalLaw_positive
+
+#check PolynomialEigenfunctionZeros.criticalBetaKernel
+#print PolynomialEigenfunctionZeros.criticalBetaKernel
+#print axioms PolynomialEigenfunctionZeros.criticalBetaKernel
+
+#check PolynomialEigenfunctionZeros.criticalLaw_beta
+#print PolynomialEigenfunctionZeros.criticalLaw_beta
+#print axioms PolynomialEigenfunctionZeros.criticalLaw_beta
+
+#check PolynomialEigenfunctionZeros.three_quarter_law
+#print PolynomialEigenfunctionZeros.three_quarter_law
+#print axioms PolynomialEigenfunctionZeros.three_quarter_law
+
+#check PolynomialEigenfunctionZeros.critical_quantile_tendsto
+#print PolynomialEigenfunctionZeros.critical_quantile_tendsto
+#print axioms PolynomialEigenfunctionZeros.critical_quantile_tendsto
+
+#check PolynomialEigenfunctionZeros.four_thirds_quantile
+#print PolynomialEigenfunctionZeros.four_thirds_quantile
+#print axioms PolynomialEigenfunctionZeros.four_thirds_quantile
+
+#check PolynomialEigenfunctionZeros.angleMean
+#print PolynomialEigenfunctionZeros.angleMean
+#print axioms PolynomialEigenfunctionZeros.angleMean
+
+#check PolynomialEigenfunctionZeros.angle_limit
+#print PolynomialEigenfunctionZeros.angle_limit
+#print axioms PolynomialEigenfunctionZeros.angle_limit
+
+#check PolynomialEigenfunctionZeros.angle_wave
+#print PolynomialEigenfunctionZeros.angle_wave
+#print axioms PolynomialEigenfunctionZeros.angle_wave
+
+#check PolynomialEigenfunctionZeros.angle_matrix
+#print PolynomialEigenfunctionZeros.angle_matrix
+#print axioms PolynomialEigenfunctionZeros.angle_matrix
+
+#check PolynomialEigenfunctionZeros.siteMoment
+#print PolynomialEigenfunctionZeros.siteMoment
+#print axioms PolynomialEigenfunctionZeros.siteMoment
+
+#check PolynomialEigenfunctionZeros.continuous_symbol_power
+#print PolynomialEigenfunctionZeros.continuous_symbol_power
+#print axioms PolynomialEigenfunctionZeros.continuous_symbol_power
+
+#check PolynomialEigenfunctionZeros.siteMoment_continuous
+#print PolynomialEigenfunctionZeros.siteMoment_continuous
+#print axioms PolynomialEigenfunctionZeros.siteMoment_continuous
+
+#check PolynomialEigenfunctionZeros.diagonal_limit
+#print PolynomialEigenfunctionZeros.diagonal_limit
+#print axioms PolynomialEigenfunctionZeros.diagonal_limit
+
+#check PolynomialEigenfunctionZeros.below
+#print PolynomialEigenfunctionZeros.below
+#print axioms PolynomialEigenfunctionZeros.below
+
+#check PolynomialEigenfunctionZeros.lawCDF
+#print PolynomialEigenfunctionZeros.lawCDF
+#print axioms PolynomialEigenfunctionZeros.lawCDF
+
+#check PolynomialEigenfunctionZeros.measurable_below
+#print PolynomialEigenfunctionZeros.measurable_below
+#print axioms PolynomialEigenfunctionZeros.measurable_below
+
+#check PolynomialEigenfunctionZeros.chart_ae_mem
+#print PolynomialEigenfunctionZeros.chart_ae_mem
+#print axioms PolynomialEigenfunctionZeros.chart_ae_mem
+
+#check PolynomialEigenfunctionZeros.chart_ae_ne
+#print PolynomialEigenfunctionZeros.chart_ae_ne
+#print axioms PolynomialEigenfunctionZeros.chart_ae_ne
+
+#check PolynomialEigenfunctionZeros.lawCDF_lower
+#print PolynomialEigenfunctionZeros.lawCDF_lower
+#print axioms PolynomialEigenfunctionZeros.lawCDF_lower
+
+#check PolynomialEigenfunctionZeros.lawCDF_upper
+#print PolynomialEigenfunctionZeros.lawCDF_upper
+#print axioms PolynomialEigenfunctionZeros.lawCDF_upper
+
+#check PolynomialEigenfunctionZeros.lawCDF_strict
+#print PolynomialEigenfunctionZeros.lawCDF_strict
+#print axioms PolynomialEigenfunctionZeros.lawCDF_strict
+
+#check PolynomialEigenfunctionZeros.oneBelow
+#print PolynomialEigenfunctionZeros.oneBelow
+#print axioms PolynomialEigenfunctionZeros.oneBelow
+
+#check PolynomialEigenfunctionZeros.oneBelow_measurable
+#print PolynomialEigenfunctionZeros.oneBelow_measurable
+#print axioms PolynomialEigenfunctionZeros.oneBelow_measurable
+
+#check PolynomialEigenfunctionZeros.oneBelow_norm
+#print PolynomialEigenfunctionZeros.oneBelow_norm
+#print axioms PolynomialEigenfunctionZeros.oneBelow_norm
+
+#check PolynomialEigenfunctionZeros.oneBelow_integrable
+#print PolynomialEigenfunctionZeros.oneBelow_integrable
+#print axioms PolynomialEigenfunctionZeros.oneBelow_integrable
+
+#check PolynomialEigenfunctionZeros.lawCDF_integral
+#print PolynomialEigenfunctionZeros.lawCDF_integral
+#print axioms PolynomialEigenfunctionZeros.lawCDF_integral
+
+#check PolynomialEigenfunctionZeros.lawCDF_continuous
+#print PolynomialEigenfunctionZeros.lawCDF_continuous
+#print axioms PolynomialEigenfunctionZeros.lawCDF_continuous
+
+#check PolynomialEigenfunctionZeros.lower_lt_upper
+#print PolynomialEigenfunctionZeros.lower_lt_upper
+#print axioms PolynomialEigenfunctionZeros.lower_lt_upper
+
+#check PolynomialEigenfunctionZeros.quantile_unique
+#print PolynomialEigenfunctionZeros.quantile_unique
+#print axioms PolynomialEigenfunctionZeros.quantile_unique
+
+#check PolynomialEigenfunctionZeros.effectiveShift
+#print PolynomialEigenfunctionZeros.effectiveShift
+#print axioms PolynomialEigenfunctionZeros.effectiveShift
+
+#check PolynomialEigenfunctionZeros.op_effective
+#print PolynomialEigenfunctionZeros.op_effective
+#print axioms PolynomialEigenfunctionZeros.op_effective
+
+#check PolynomialEigenfunctionZeros.fiveShift_effective
+#print PolynomialEigenfunctionZeros.fiveShift_effective
+#print axioms PolynomialEigenfunctionZeros.fiveShift_effective
+
+#check PolynomialEigenfunctionZeros.effective_growth
+#print PolynomialEigenfunctionZeros.effective_growth
+#print axioms PolynomialEigenfunctionZeros.effective_growth
+
+#check PolynomialEigenfunctionZeros.effective_small
+#print PolynomialEigenfunctionZeros.effective_small
+#print axioms PolynomialEigenfunctionZeros.effective_small
+
+#check PolynomialEigenfunctionZeros.Growth
+#print PolynomialEigenfunctionZeros.Growth
+#print axioms PolynomialEigenfunctionZeros.Growth
+
+#check PolynomialEigenfunctionZeros.site
+#print PolynomialEigenfunctionZeros.site
+#print axioms PolynomialEigenfunctionZeros.site
+
+#check PolynomialEigenfunctionZeros.unshifted_growth
+#print PolynomialEigenfunctionZeros.unshifted_growth
+#print axioms PolynomialEigenfunctionZeros.unshifted_growth
+
+#check PolynomialEigenfunctionZeros.growth_subsequence
+#print PolynomialEigenfunctionZeros.growth_subsequence
+#print axioms PolynomialEigenfunctionZeros.growth_subsequence
+
+#check PolynomialEigenfunctionZeros.ratio_nonnegative
+#print PolynomialEigenfunctionZeros.ratio_nonnegative
+#print axioms PolynomialEigenfunctionZeros.ratio_nonnegative
+
+#check PolynomialEigenfunctionZeros.site_mem
+#print PolynomialEigenfunctionZeros.site_mem
+#print axioms PolynomialEigenfunctionZeros.site_mem
+
+#check PolynomialEigenfunctionZeros.moving_row
+#print PolynomialEigenfunctionZeros.moving_row
+#print axioms PolynomialEigenfunctionZeros.moving_row
+
+#check PolynomialEigenfunctionZeros.compact_sites
+#print PolynomialEigenfunctionZeros.compact_sites
+#print axioms PolynomialEigenfunctionZeros.compact_sites
+
+#check PolynomialEigenfunctionZeros.row_enclosure
+#print PolynomialEigenfunctionZeros.row_enclosure
+#print axioms PolynomialEigenfunctionZeros.row_enclosure
+
+#check PolynomialEigenfunctionZeros.no_outliers
+#print PolynomialEigenfunctionZeros.no_outliers
+#print axioms PolynomialEigenfunctionZeros.no_outliers
+
+#check PolynomialEigenfunctionZeros.euler
+#print PolynomialEigenfunctionZeros.euler
+#print axioms PolynomialEigenfunctionZeros.euler
+
+#check PolynomialEigenfunctionZeros.eulerShift
+#print PolynomialEigenfunctionZeros.eulerShift
+#print axioms PolynomialEigenfunctionZeros.eulerShift
+
+#check PolynomialEigenfunctionZeros.eulerComplement
+#print PolynomialEigenfunctionZeros.eulerComplement
+#print axioms PolynomialEigenfunctionZeros.eulerComplement
+
+#check PolynomialEigenfunctionZeros.betaEuler
+#print PolynomialEigenfunctionZeros.betaEuler
+#print axioms PolynomialEigenfunctionZeros.betaEuler
+
+#check PolynomialEigenfunctionZeros.eulerDescent
+#print PolynomialEigenfunctionZeros.eulerDescent
+#print axioms PolynomialEigenfunctionZeros.eulerDescent
+
+#check PolynomialEigenfunctionZeros.euler_pow
+#print PolynomialEigenfunctionZeros.euler_pow
+#print axioms PolynomialEigenfunctionZeros.euler_pow
+
+#check PolynomialEigenfunctionZeros.betaEuler_pow
+#print PolynomialEigenfunctionZeros.betaEuler_pow
+#print axioms PolynomialEigenfunctionZeros.betaEuler_pow
+
+#check PolynomialEigenfunctionZeros.euler_dvd
+#print PolynomialEigenfunctionZeros.euler_dvd
+#print axioms PolynomialEigenfunctionZeros.euler_dvd
+
+#check PolynomialEigenfunctionZeros.euler_drops_constants
+#print PolynomialEigenfunctionZeros.euler_drops_constants
+#print axioms PolynomialEigenfunctionZeros.euler_drops_constants
+
+#check PolynomialEigenfunctionZeros.euler_factorization
+#print PolynomialEigenfunctionZeros.euler_factorization
+#print axioms PolynomialEigenfunctionZeros.euler_factorization
+
+#check PolynomialEigenfunctionZeros.opposite_coefficients
+#print PolynomialEigenfunctionZeros.opposite_coefficients
+#print axioms PolynomialEigenfunctionZeros.opposite_coefficients
+
+#check PolynomialEigenfunctionZeros.comparisonInterval
+#print PolynomialEigenfunctionZeros.comparisonInterval
+#print axioms PolynomialEigenfunctionZeros.comparisonInterval
+
+#check PolynomialEigenfunctionZeros.op_sum
+#print PolynomialEigenfunctionZeros.op_sum
+#print axioms PolynomialEigenfunctionZeros.op_sum
+
+#check PolynomialEigenfunctionZeros.op_raising
+#print PolynomialEigenfunctionZeros.op_raising
+#print axioms PolynomialEigenfunctionZeros.op_raising
+
+#check PolynomialEigenfunctionZeros.eigen_degree
+#print PolynomialEigenfunctionZeros.eigen_degree
+#print axioms PolynomialEigenfunctionZeros.eigen_degree
+
+#check PolynomialEigenfunctionZeros.monic_unique
+#print PolynomialEigenfunctionZeros.monic_unique
+#print axioms PolynomialEigenfunctionZeros.monic_unique
+
+#check PolynomialEigenfunctionZeros.yMatrix
+#print PolynomialEigenfunctionZeros.yMatrix
+#print axioms PolynomialEigenfunctionZeros.yMatrix
+
+#check PolynomialEigenfunctionZeros.synth
+#print PolynomialEigenfunctionZeros.synth
+#print axioms PolynomialEigenfunctionZeros.synth
+
+#check PolynomialEigenfunctionZeros.synth_matrix
+#print PolynomialEigenfunctionZeros.synth_matrix
+#print axioms PolynomialEigenfunctionZeros.synth_matrix
+
+#check PolynomialEigenfunctionZeros.synth_ne_zero
+#print PolynomialEigenfunctionZeros.synth_ne_zero
+#print axioms PolynomialEigenfunctionZeros.synth_ne_zero
+
+#check PolynomialEigenfunctionZeros.finite_spectrum
+#print PolynomialEigenfunctionZeros.finite_spectrum
+#print axioms PolynomialEigenfunctionZeros.finite_spectrum
+
+#check PolynomialEigenfunctionZeros.arbitrary_descent
+#print PolynomialEigenfunctionZeros.arbitrary_descent
+#print axioms PolynomialEigenfunctionZeros.arbitrary_descent
+
+#check PolynomialEigenfunctionZeros.alpha_descent
+#print PolynomialEigenfunctionZeros.alpha_descent
+#print axioms PolynomialEigenfunctionZeros.alpha_descent
+
+#check PolynomialEigenfunctionZeros.arbitrary_diagonal
+#print PolynomialEigenfunctionZeros.arbitrary_diagonal
+#print axioms PolynomialEigenfunctionZeros.arbitrary_diagonal
+
+#check PolynomialEigenfunctionZeros.fiveSecondDx
+#print PolynomialEigenfunctionZeros.fiveSecondDx
+#print axioms PolynomialEigenfunctionZeros.fiveSecondDx
+
+#check PolynomialEigenfunctionZeros.fiveW
+#print PolynomialEigenfunctionZeros.fiveW
+#print axioms PolynomialEigenfunctionZeros.fiveW
+
+#check PolynomialEigenfunctionZeros.fiveObstruction
+#print PolynomialEigenfunctionZeros.fiveObstruction
+#print axioms PolynomialEigenfunctionZeros.fiveObstruction
+
+#check PolynomialEigenfunctionZeros.fiveObstruction_pos
+#print PolynomialEigenfunctionZeros.fiveObstruction_pos
+#print axioms PolynomialEigenfunctionZeros.fiveObstruction_pos
+
+#check PolynomialEigenfunctionZeros.fiveObstruction_identity
+#print PolynomialEigenfunctionZeros.fiveObstruction_identity
+#print axioms PolynomialEigenfunctionZeros.fiveObstruction_identity
+
+#check PolynomialEigenfunctionZeros.fiveDouble_jets
+#print PolynomialEigenfunctionZeros.fiveDouble_jets
+#print axioms PolynomialEigenfunctionZeros.fiveDouble_jets
+
+#check PolynomialEigenfunctionZeros.fiveNo_double
+#print PolynomialEigenfunctionZeros.fiveNo_double
+#print axioms PolynomialEigenfunctionZeros.fiveNo_double
+
+#check PolynomialEigenfunctionZeros.fiveNo_collision
+#print PolynomialEigenfunctionZeros.fiveNo_collision
+#print axioms PolynomialEigenfunctionZeros.fiveNo_collision
+
+#check PolynomialEigenfunctionZeros.fiveBranch_continuous
+#print PolynomialEigenfunctionZeros.fiveBranch_continuous
+#print axioms PolynomialEigenfunctionZeros.fiveBranch_continuous
+
+#check PolynomialEigenfunctionZeros.fiveCoefficients_continuous
+#print PolynomialEigenfunctionZeros.fiveCoefficients_continuous
+#print axioms PolynomialEigenfunctionZeros.fiveCoefficients_continuous
+
+#check PolynomialEigenfunctionZeros.fivePointwise_continuous
+#print PolynomialEigenfunctionZeros.fivePointwise_continuous
+#print axioms PolynomialEigenfunctionZeros.fivePointwise_continuous
+
+#check PolynomialEigenfunctionZeros.fiveFactors_injective
+#print PolynomialEigenfunctionZeros.fiveFactors_injective
+#print axioms PolynomialEigenfunctionZeros.fiveFactors_injective
+
+#check PolynomialEigenfunctionZeros.fiveLocation_closed
+#print PolynomialEigenfunctionZeros.fiveLocation_closed
+#print axioms PolynomialEigenfunctionZeros.fiveLocation_closed
+
+#check PolynomialEigenfunctionZeros.fiveLocation_all
+#print PolynomialEigenfunctionZeros.fiveLocation_all
+#print axioms PolynomialEigenfunctionZeros.fiveLocation_all
+
+#check PolynomialEigenfunctionZeros.fiveOrdered_locations
+#print PolynomialEigenfunctionZeros.fiveOrdered_locations
+#print axioms PolynomialEigenfunctionZeros.fiveOrdered_locations
+
+#check PolynomialEigenfunctionZeros.distancePairs
+#print PolynomialEigenfunctionZeros.distancePairs
+#print axioms PolynomialEigenfunctionZeros.distancePairs
+
+#check PolynomialEigenfunctionZeros.distancePairs_nonneg
+#print PolynomialEigenfunctionZeros.distancePairs_nonneg
+#print axioms PolynomialEigenfunctionZeros.distancePairs_nonneg
+
+#check PolynomialEigenfunctionZeros.distancePairs_eq
+#print PolynomialEigenfunctionZeros.distancePairs_eq
+#print axioms PolynomialEigenfunctionZeros.distancePairs_eq
+
+#check PolynomialEigenfunctionZeros.laguerre_squares
+#print PolynomialEigenfunctionZeros.laguerre_squares
+#print axioms PolynomialEigenfunctionZeros.laguerre_squares
+
+#check PolynomialEigenfunctionZeros.double_root_criterion_splits
+#print PolynomialEigenfunctionZeros.double_root_criterion_splits
+#print axioms PolynomialEigenfunctionZeros.double_root_criterion_splits
+
+#check PolynomialEigenfunctionZeros.double_root_criterion
+#print PolynomialEigenfunctionZeros.double_root_criterion
+#print axioms PolynomialEigenfunctionZeros.double_root_criterion
+
+#check PolynomialEigenfunctionZeros.one_zero_formula
+#print PolynomialEigenfunctionZeros.one_zero_formula
+#print axioms PolynomialEigenfunctionZeros.one_zero_formula
+
+#check PolynomialEigenfunctionZeros.oneZeroQuadratic
+#print PolynomialEigenfunctionZeros.oneZeroQuadratic
+#print axioms PolynomialEigenfunctionZeros.oneZeroQuadratic
+
+#check PolynomialEigenfunctionZeros.one_zero_threshold
+#print PolynomialEigenfunctionZeros.one_zero_threshold
+#print axioms PolynomialEigenfunctionZeros.one_zero_threshold
+
+#check PolynomialEigenfunctionZeros.one_zero_eigenvalue
+#print PolynomialEigenfunctionZeros.one_zero_eigenvalue
+#print axioms PolynomialEigenfunctionZeros.one_zero_eigenvalue
+
+#check PolynomialEigenfunctionZeros.fiveOp_sum
+#print PolynomialEigenfunctionZeros.fiveOp_sum
+#print axioms PolynomialEigenfunctionZeros.fiveOp_sum
+
+#check PolynomialEigenfunctionZeros.fiveOp_raising
+#print PolynomialEigenfunctionZeros.fiveOp_raising
+#print axioms PolynomialEigenfunctionZeros.fiveOp_raising
+
+#check PolynomialEigenfunctionZeros.fiveEigen_degree
+#print PolynomialEigenfunctionZeros.fiveEigen_degree
+#print axioms PolynomialEigenfunctionZeros.fiveEigen_degree
+
+#check PolynomialEigenfunctionZeros.fiveMonic_unique
+#print PolynomialEigenfunctionZeros.fiveMonic_unique
+#print axioms PolynomialEigenfunctionZeros.fiveMonic_unique
+
+#check PolynomialEigenfunctionZeros.fiveYMatrix
+#print PolynomialEigenfunctionZeros.fiveYMatrix
+#print axioms PolynomialEigenfunctionZeros.fiveYMatrix
+
+#check PolynomialEigenfunctionZeros.fiveSynth_matrix
+#print PolynomialEigenfunctionZeros.fiveSynth_matrix
+#print axioms PolynomialEigenfunctionZeros.fiveSynth_matrix
+
+#check PolynomialEigenfunctionZeros.synth_degree_bound
+#print PolynomialEigenfunctionZeros.synth_degree_bound
+#print axioms PolynomialEigenfunctionZeros.synth_degree_bound
+
+#check PolynomialEigenfunctionZeros.fiveFinite_spectrum
+#print PolynomialEigenfunctionZeros.fiveFinite_spectrum
+#print axioms PolynomialEigenfunctionZeros.fiveFinite_spectrum
+
+#check PolynomialEigenfunctionZeros.fivePreserves_degree_bound
+#print PolynomialEigenfunctionZeros.fivePreserves_degree_bound
+#print axioms PolynomialEigenfunctionZeros.fivePreserves_degree_bound
+
+#check PolynomialEigenfunctionZeros.fiveY_affine
+#print PolynomialEigenfunctionZeros.fiveY_affine
+#print axioms PolynomialEigenfunctionZeros.fiveY_affine
+
+#check PolynomialEigenfunctionZeros.fiveOrdered
+#print PolynomialEigenfunctionZeros.fiveOrdered
+#print axioms PolynomialEigenfunctionZeros.fiveOrdered
+
+#check PolynomialEigenfunctionZeros.fiveFinite_continuation
+#print PolynomialEigenfunctionZeros.fiveFinite_continuation
+#print axioms PolynomialEigenfunctionZeros.fiveFinite_continuation
+
+#check PolynomialEigenfunctionZeros.fiveInfinite_continuation
+#print PolynomialEigenfunctionZeros.fiveInfinite_continuation
+#print axioms PolynomialEigenfunctionZeros.fiveInfinite_continuation
+
+#check PolynomialEigenfunctionZeros.fiveBoth_limits
+#print PolynomialEigenfunctionZeros.fiveBoth_limits
+#print axioms PolynomialEigenfunctionZeros.fiveBoth_limits
+
+#check PolynomialEigenfunctionZeros.fiveLarge_location
+#print PolynomialEigenfunctionZeros.fiveLarge_location
+#print axioms PolynomialEigenfunctionZeros.fiveLarge_location
+
+#check PolynomialEigenfunctionZeros.fiveIndicial
+#print PolynomialEigenfunctionZeros.fiveIndicial
+#print axioms PolynomialEigenfunctionZeros.fiveIndicial
+
+#check PolynomialEigenfunctionZeros.fiveNo_triple
+#print PolynomialEigenfunctionZeros.fiveNo_triple
+#print axioms PolynomialEigenfunctionZeros.fiveNo_triple
+
+#check PolynomialEigenfunctionZeros.fiveEval_zero_ne
+#print PolynomialEigenfunctionZeros.fiveEval_zero_ne
+#print axioms PolynomialEigenfunctionZeros.fiveEval_zero_ne
+
+#check PolynomialEigenfunctionZeros.fiveEval_four_ne
+#print PolynomialEigenfunctionZeros.fiveEval_four_ne
+#print axioms PolynomialEigenfunctionZeros.fiveEval_four_ne
+
+#check PolynomialEigenfunctionZeros.fiveUp
+#print PolynomialEigenfunctionZeros.fiveUp
+#print axioms PolynomialEigenfunctionZeros.fiveUp
+
+#check PolynomialEigenfunctionZeros.fiveDownX
+#print PolynomialEigenfunctionZeros.fiveDownX
+#print axioms PolynomialEigenfunctionZeros.fiveDownX
+
+#check PolynomialEigenfunctionZeros.fiveDownY
+#print PolynomialEigenfunctionZeros.fiveDownY
+#print axioms PolynomialEigenfunctionZeros.fiveDownY
+
+#check PolynomialEigenfunctionZeros.fiveDiagX
+#print PolynomialEigenfunctionZeros.fiveDiagX
+#print axioms PolynomialEigenfunctionZeros.fiveDiagX
+
+#check PolynomialEigenfunctionZeros.fiveDiagY
+#print PolynomialEigenfunctionZeros.fiveDiagY
+#print axioms PolynomialEigenfunctionZeros.fiveDiagY
+
+#check PolynomialEigenfunctionZeros.fiveUp_pos
+#print PolynomialEigenfunctionZeros.fiveUp_pos
+#print axioms PolynomialEigenfunctionZeros.fiveUp_pos
+
+#check PolynomialEigenfunctionZeros.fiveDownX_neg
+#print PolynomialEigenfunctionZeros.fiveDownX_neg
+#print axioms PolynomialEigenfunctionZeros.fiveDownX_neg
+
+#check PolynomialEigenfunctionZeros.fiveDownY_pos
+#print PolynomialEigenfunctionZeros.fiveDownY_pos
+#print axioms PolynomialEigenfunctionZeros.fiveDownY_pos
+
+#check PolynomialEigenfunctionZeros.fiveSecond
+#print PolynomialEigenfunctionZeros.fiveSecond
+#print axioms PolynomialEigenfunctionZeros.fiveSecond
+
+#check PolynomialEigenfunctionZeros.fiveFirst
+#print PolynomialEigenfunctionZeros.fiveFirst
+#print axioms PolynomialEigenfunctionZeros.fiveFirst
+
+#check PolynomialEigenfunctionZeros.fiveOp
+#print PolynomialEigenfunctionZeros.fiveOp
+#print axioms PolynomialEigenfunctionZeros.fiveOp
+
+#check PolynomialEigenfunctionZeros.fiveOp_add
+#print PolynomialEigenfunctionZeros.fiveOp_add
+#print axioms PolynomialEigenfunctionZeros.fiveOp_add
+
+#check PolynomialEigenfunctionZeros.fiveOp_C_mul
+#print PolynomialEigenfunctionZeros.fiveOp_C_mul
+#print axioms PolynomialEigenfunctionZeros.fiveOp_C_mul
+
+#check PolynomialEigenfunctionZeros.fiveOp_X_pow
+#print PolynomialEigenfunctionZeros.fiveOp_X_pow
+#print axioms PolynomialEigenfunctionZeros.fiveOp_X_pow
+
+#check PolynomialEigenfunctionZeros.fiveOp_y_pow
+#print PolynomialEigenfunctionZeros.fiveOp_y_pow
+#print axioms PolynomialEigenfunctionZeros.fiveOp_y_pow
+
+#check PolynomialEigenfunctionZeros.splits_top_three_eq
+#print PolynomialEigenfunctionZeros.splits_top_three_eq
+#print axioms PolynomialEigenfunctionZeros.splits_top_three_eq
+
+#check PolynomialEigenfunctionZeros.splits_top_three
+#print PolynomialEigenfunctionZeros.splits_top_three
+#print axioms PolynomialEigenfunctionZeros.splits_top_three
+
+#check PolynomialEigenfunctionZeros.fails_on_quadratics
+#print PolynomialEigenfunctionZeros.fails_on_quadratics
+#print axioms PolynomialEigenfunctionZeros.fails_on_quadratics
+
+#check PolynomialEigenfunctionZeros.fails_preservation
+#print PolynomialEigenfunctionZeros.fails_preservation
+#print axioms PolynomialEigenfunctionZeros.fails_preservation
+
+#check PolynomialEigenfunctionZeros.fiveXMatrix
+#print PolynomialEigenfunctionZeros.fiveXMatrix
+#print axioms PolynomialEigenfunctionZeros.fiveXMatrix
+
+#check PolynomialEigenfunctionZeros.fiveCoeff_op
+#print PolynomialEigenfunctionZeros.fiveCoeff_op
+#print axioms PolynomialEigenfunctionZeros.fiveCoeff_op
+
+#check PolynomialEigenfunctionZeros.fiveLowerBack
+#print PolynomialEigenfunctionZeros.fiveLowerBack
+#print axioms PolynomialEigenfunctionZeros.fiveLowerBack
+
+#check PolynomialEigenfunctionZeros.fiveUpperBack
+#print PolynomialEigenfunctionZeros.fiveUpperBack
+#print axioms PolynomialEigenfunctionZeros.fiveUpperBack
+
+#check PolynomialEigenfunctionZeros.fiveRow_eq
+#print PolynomialEigenfunctionZeros.fiveRow_eq
+#print axioms PolynomialEigenfunctionZeros.fiveRow_eq
+
+#check PolynomialEigenfunctionZeros.fiveReverse_row_eq
+#print PolynomialEigenfunctionZeros.fiveReverse_row_eq
+#print axioms PolynomialEigenfunctionZeros.fiveReverse_row_eq
+
+#check PolynomialEigenfunctionZeros.fiveProfile_rec_all
+#print PolynomialEigenfunctionZeros.fiveProfile_rec_all
+#print axioms PolynomialEigenfunctionZeros.fiveProfile_rec_all
+
+#check PolynomialEigenfunctionZeros.fiveAt_four
+#print PolynomialEigenfunctionZeros.fiveAt_four
+#print axioms PolynomialEigenfunctionZeros.fiveAt_four
+
+#check PolynomialEigenfunctionZeros.fiveAt_zero
+#print PolynomialEigenfunctionZeros.fiveAt_zero
+#print axioms PolynomialEigenfunctionZeros.fiveAt_zero
+
+#check PolynomialEigenfunctionZeros.fiveAt_infinity
+#print PolynomialEigenfunctionZeros.fiveAt_infinity
+#print axioms PolynomialEigenfunctionZeros.fiveAt_infinity
+
+#check PolynomialEigenfunctionZeros.fiveBounds
+#print PolynomialEigenfunctionZeros.fiveBounds
+#print axioms PolynomialEigenfunctionZeros.fiveBounds
+
+#check PolynomialEigenfunctionZeros.fiveFull_spectrum
+#print PolynomialEigenfunctionZeros.fiveFull_spectrum
+#print axioms PolynomialEigenfunctionZeros.fiveFull_spectrum
+
+#check PolynomialEigenfunctionZeros.fivePattern
+#print PolynomialEigenfunctionZeros.fivePattern
+#print axioms PolynomialEigenfunctionZeros.fivePattern
+
+#check PolynomialEigenfunctionZeros.fiveNecessary
+#print PolynomialEigenfunctionZeros.fiveNecessary
+#print axioms PolynomialEigenfunctionZeros.fiveNecessary
+
+#check PolynomialEigenfunctionZeros.fiveSharp
+#print PolynomialEigenfunctionZeros.fiveSharp
+#print axioms PolynomialEigenfunctionZeros.fiveSharp
+
+#check PolynomialEigenfunctionZeros.fiveAlphaShift
+#print PolynomialEigenfunctionZeros.fiveAlphaShift
+#print axioms PolynomialEigenfunctionZeros.fiveAlphaShift
+
+#check PolynomialEigenfunctionZeros.fiveShift
+#print PolynomialEigenfunctionZeros.fiveShift
+#print axioms PolynomialEigenfunctionZeros.fiveShift
+
+#check PolynomialEigenfunctionZeros.fiveShift_alpha
+#print PolynomialEigenfunctionZeros.fiveShift_alpha
+#print axioms PolynomialEigenfunctionZeros.fiveShift_alpha
+
+#check PolynomialEigenfunctionZeros.fiveAlphaShift_pos
+#print PolynomialEigenfunctionZeros.fiveAlphaShift_pos
+#print axioms PolynomialEigenfunctionZeros.fiveAlphaShift_pos
+
+#check PolynomialEigenfunctionZeros.fiveSpecialize
+#print PolynomialEigenfunctionZeros.fiveSpecialize
+#print axioms PolynomialEigenfunctionZeros.fiveSpecialize
+
+#check PolynomialEigenfunctionZeros.fiveDiagonal_specialize
+#print PolynomialEigenfunctionZeros.fiveDiagonal_specialize
+#print axioms PolynomialEigenfunctionZeros.fiveDiagonal_specialize
+
+#check PolynomialEigenfunctionZeros.deformation_sharp
+#print PolynomialEigenfunctionZeros.deformation_sharp
+#print axioms PolynomialEigenfunctionZeros.deformation_sharp
+
+#check PolynomialEigenfunctionZeros.extended_spectrum
+#print PolynomialEigenfunctionZeros.extended_spectrum
+#print axioms PolynomialEigenfunctionZeros.extended_spectrum
+
+#check PolynomialEigenfunctionZeros.finite_diagonal_correction
+#print PolynomialEigenfunctionZeros.finite_diagonal_correction
+#print axioms PolynomialEigenfunctionZeros.finite_diagonal_correction
+
+#check PolynomialEigenfunctionZeros.interior_off
+#print PolynomialEigenfunctionZeros.interior_off
+#print axioms PolynomialEigenfunctionZeros.interior_off
+
+#check PolynomialEigenfunctionZeros.recovery_steps
+#print PolynomialEigenfunctionZeros.recovery_steps
+#print axioms PolynomialEigenfunctionZeros.recovery_steps
+
+#check PolynomialEigenfunctionZeros.linearCoefficient
+#print PolynomialEigenfunctionZeros.linearCoefficient
+#print axioms PolynomialEigenfunctionZeros.linearCoefficient
+
+#check PolynomialEigenfunctionZeros.derivativeCoefficients
+#print PolynomialEigenfunctionZeros.derivativeCoefficients
+#print axioms PolynomialEigenfunctionZeros.derivativeCoefficients
+
+#check PolynomialEigenfunctionZeros.Idx
+#print PolynomialEigenfunctionZeros.Idx
+#print axioms PolynomialEigenfunctionZeros.Idx
+
+#check PolynomialEigenfunctionZeros.tri
+#print PolynomialEigenfunctionZeros.tri
+#print axioms PolynomialEigenfunctionZeros.tri
+
+#check PolynomialEigenfunctionZeros.coupling
+#print PolynomialEigenfunctionZeros.coupling
+#print axioms PolynomialEigenfunctionZeros.coupling
+
+#check PolynomialEigenfunctionZeros.jacobi
+#print PolynomialEigenfunctionZeros.jacobi
+#print axioms PolynomialEigenfunctionZeros.jacobi
+
+#check PolynomialEigenfunctionZeros.weight
+#print PolynomialEigenfunctionZeros.weight
+#print axioms PolynomialEigenfunctionZeros.weight
+
+#check PolynomialEigenfunctionZeros.jacobi_hermitian
+#print PolynomialEigenfunctionZeros.jacobi_hermitian
+#print axioms PolynomialEigenfunctionZeros.jacobi_hermitian
+
+#check PolynomialEigenfunctionZeros.coupling_pos
+#print PolynomialEigenfunctionZeros.coupling_pos
+#print axioms PolynomialEigenfunctionZeros.coupling_pos
+
+#check PolynomialEigenfunctionZeros.weight_pos
+#print PolynomialEigenfunctionZeros.weight_pos
+#print axioms PolynomialEigenfunctionZeros.weight_pos
+
+#check PolynomialEigenfunctionZeros.intertwine
+#print PolynomialEigenfunctionZeros.intertwine
+#print axioms PolynomialEigenfunctionZeros.intertwine
+
+#check PolynomialEigenfunctionZeros.similar_charpoly
+#print PolynomialEigenfunctionZeros.similar_charpoly
+#print axioms PolynomialEigenfunctionZeros.similar_charpoly
+
+#check PolynomialEigenfunctionZeros.first_determines
+#print PolynomialEigenfunctionZeros.first_determines
+#print axioms PolynomialEigenfunctionZeros.first_determines
+
+#check PolynomialEigenfunctionZeros.jacobi_simple
+#print PolynomialEigenfunctionZeros.jacobi_simple
+#print axioms PolynomialEigenfunctionZeros.jacobi_simple
+
+#check PolynomialEigenfunctionZeros.simple_spectrum
+#print PolynomialEigenfunctionZeros.simple_spectrum
+#print axioms PolynomialEigenfunctionZeros.simple_spectrum
+
+#check PolynomialEigenfunctionZeros.arrayB
+#print PolynomialEigenfunctionZeros.arrayB
+#print axioms PolynomialEigenfunctionZeros.arrayB
+
+#check PolynomialEigenfunctionZeros.arrayA
+#print PolynomialEigenfunctionZeros.arrayA
+#print axioms PolynomialEigenfunctionZeros.arrayA
+
+#check PolynomialEigenfunctionZeros.array_cut
+#print PolynomialEigenfunctionZeros.array_cut
+#print axioms PolynomialEigenfunctionZeros.array_cut
+
+#check PolynomialEigenfunctionZeros.array_positive
+#print PolynomialEigenfunctionZeros.array_positive
+#print axioms PolynomialEigenfunctionZeros.array_positive
+
+#check PolynomialEigenfunctionZeros.arrayNorm
+#print PolynomialEigenfunctionZeros.arrayNorm
+#print axioms PolynomialEigenfunctionZeros.arrayNorm
+
+#check PolynomialEigenfunctionZeros.arrayPoly
+#print PolynomialEigenfunctionZeros.arrayPoly
+#print axioms PolynomialEigenfunctionZeros.arrayPoly
+
+#check PolynomialEigenfunctionZeros.norm_positive
+#print PolynomialEigenfunctionZeros.norm_positive
+#print axioms PolynomialEigenfunctionZeros.norm_positive
+
+#check PolynomialEigenfunctionZeros.cut_normalized
+#print PolynomialEigenfunctionZeros.cut_normalized
+#print axioms PolynomialEigenfunctionZeros.cut_normalized
+
+#check PolynomialEigenfunctionZeros.array_recurrence
+#print PolynomialEigenfunctionZeros.array_recurrence
+#print axioms PolynomialEigenfunctionZeros.array_recurrence
+
+#check PolynomialEigenfunctionZeros.array_roots
+#print PolynomialEigenfunctionZeros.array_roots
+#print axioms PolynomialEigenfunctionZeros.array_roots
+
+#check PolynomialEigenfunctionZeros.jacobiCut
+#print PolynomialEigenfunctionZeros.jacobiCut
+#print axioms PolynomialEigenfunctionZeros.jacobiCut
+
+#check PolynomialEigenfunctionZeros.cutPolynomial
+#print PolynomialEigenfunctionZeros.cutPolynomial
+#print axioms PolynomialEigenfunctionZeros.cutPolynomial
+
+#check PolynomialEigenfunctionZeros.cut_submatrix
+#print PolynomialEigenfunctionZeros.cut_submatrix
+#print axioms PolynomialEigenfunctionZeros.cut_submatrix
+
+#check PolynomialEigenfunctionZeros.scaledJac_cut
+#print PolynomialEigenfunctionZeros.scaledJac_cut
+#print axioms PolynomialEigenfunctionZeros.scaledJac_cut
+
+#check PolynomialEigenfunctionZeros.cut_start
+#print PolynomialEigenfunctionZeros.cut_start
+#print axioms PolynomialEigenfunctionZeros.cut_start
+
+#check PolynomialEigenfunctionZeros.cut_monic
+#print PolynomialEigenfunctionZeros.cut_monic
+#print axioms PolynomialEigenfunctionZeros.cut_monic
+
+#check PolynomialEigenfunctionZeros.cut_degree
+#print PolynomialEigenfunctionZeros.cut_degree
+#print axioms PolynomialEigenfunctionZeros.cut_degree
+
+#check PolynomialEigenfunctionZeros.cut_entries
+#print PolynomialEigenfunctionZeros.cut_entries
+#print axioms PolynomialEigenfunctionZeros.cut_entries
+
+#check PolynomialEigenfunctionZeros.cut_tail
+#print PolynomialEigenfunctionZeros.cut_tail
+#print axioms PolynomialEigenfunctionZeros.cut_tail
+
+#check PolynomialEigenfunctionZeros.cut_minor
+#print PolynomialEigenfunctionZeros.cut_minor
+#print axioms PolynomialEigenfunctionZeros.cut_minor
+
+#check PolynomialEigenfunctionZeros.cut_recurrence
+#print PolynomialEigenfunctionZeros.cut_recurrence
+#print axioms PolynomialEigenfunctionZeros.cut_recurrence
+
+#check PolynomialEigenfunctionZeros.cut_spectrum
+#print PolynomialEigenfunctionZeros.cut_spectrum
+#print axioms PolynomialEigenfunctionZeros.cut_spectrum
+
+#check PolynomialEigenfunctionZeros.normalized
+#print PolynomialEigenfunctionZeros.normalized
+#print axioms PolynomialEigenfunctionZeros.normalized
+
+#check PolynomialEigenfunctionZeros.normalized_limit
+#print PolynomialEigenfunctionZeros.normalized_limit
+#print axioms PolynomialEigenfunctionZeros.normalized_limit
+
+#check PolynomialEigenfunctionZeros.both_limits
+#print PolynomialEigenfunctionZeros.both_limits
+#print axioms PolynomialEigenfunctionZeros.both_limits
+
+#check PolynomialEigenfunctionZeros.indicial
+#print PolynomialEigenfunctionZeros.indicial
+#print axioms PolynomialEigenfunctionZeros.indicial
+
+#check PolynomialEigenfunctionZeros.no_triple
+#print PolynomialEigenfunctionZeros.no_triple
+#print axioms PolynomialEigenfunctionZeros.no_triple
+
+#check PolynomialEigenfunctionZeros.eval_zero_ne
+#print PolynomialEigenfunctionZeros.eval_zero_ne
+#print axioms PolynomialEigenfunctionZeros.eval_zero_ne
+
+#check PolynomialEigenfunctionZeros.eval_four_ne
+#print PolynomialEigenfunctionZeros.eval_four_ne
+#print axioms PolynomialEigenfunctionZeros.eval_four_ne
+
+#check PolynomialEigenfunctionZeros.Slots
+#print PolynomialEigenfunctionZeros.Slots
+#print axioms PolynomialEigenfunctionZeros.Slots
+
+#check PolynomialEigenfunctionZeros.interval
+#print PolynomialEigenfunctionZeros.interval
+#print axioms PolynomialEigenfunctionZeros.interval
+
+#check PolynomialEigenfunctionZeros.located
+#print PolynomialEigenfunctionZeros.located
+#print axioms PolynomialEigenfunctionZeros.located
+
+#check PolynomialEigenfunctionZeros.series
+#print PolynomialEigenfunctionZeros.series
+#print axioms PolynomialEigenfunctionZeros.series
+
+#check PolynomialEigenfunctionZeros.series_limit
+#print PolynomialEigenfunctionZeros.series_limit
+#print axioms PolynomialEigenfunctionZeros.series_limit
+
+#check PolynomialEigenfunctionZeros.profile_zeros
+#print PolynomialEigenfunctionZeros.profile_zeros
+#print axioms PolynomialEigenfunctionZeros.profile_zeros
+
+#check PolynomialEigenfunctionZeros.inner_eval
+#print PolynomialEigenfunctionZeros.inner_eval
+#print axioms PolynomialEigenfunctionZeros.inner_eval
+
+#check PolynomialEigenfunctionZeros.outer_eval
+#print PolynomialEigenfunctionZeros.outer_eval
+#print axioms PolynomialEigenfunctionZeros.outer_eval
+
+#check PolynomialEigenfunctionZeros.large_location
+#print PolynomialEigenfunctionZeros.large_location
+#print axioms PolynomialEigenfunctionZeros.large_location
+
+#check PolynomialEigenfunctionZeros.real_to_complex
+#print PolynomialEigenfunctionZeros.real_to_complex
+#print axioms PolynomialEigenfunctionZeros.real_to_complex
+
+#check PolynomialEigenfunctionZeros.away
+#print PolynomialEigenfunctionZeros.away
+#print axioms PolynomialEigenfunctionZeros.away
+
+#check PolynomialEigenfunctionZeros.kernelSum
+#print PolynomialEigenfunctionZeros.kernelSum
+#print axioms PolynomialEigenfunctionZeros.kernelSum
+
+#check PolynomialEigenfunctionZeros.logarithmic_jets
+#print PolynomialEigenfunctionZeros.logarithmic_jets
+#print axioms PolynomialEigenfunctionZeros.logarithmic_jets
+
+#check PolynomialEigenfunctionZeros.scaledEquation
+#print PolynomialEigenfunctionZeros.scaledEquation
+#print axioms PolynomialEigenfunctionZeros.scaledEquation
+
+#check PolynomialEigenfunctionZeros.cubicEquation
+#print PolynomialEigenfunctionZeros.cubicEquation
+#print axioms PolynomialEigenfunctionZeros.cubicEquation
+
+#check PolynomialEigenfunctionZeros.equation_limit
+#print PolynomialEigenfunctionZeros.equation_limit
+#print axioms PolynomialEigenfunctionZeros.equation_limit
+
+#check PolynomialEigenfunctionZeros.equation_scale
+#print PolynomialEigenfunctionZeros.equation_scale
+#print axioms PolynomialEigenfunctionZeros.equation_scale
+
+#check PolynomialEigenfunctionZeros.equation_exact
+#print PolynomialEigenfunctionZeros.equation_exact
+#print axioms PolynomialEigenfunctionZeros.equation_exact
+
+#check PolynomialEigenfunctionZeros.SimpleLogMesh
+#print PolynomialEigenfunctionZeros.SimpleLogMesh
+#print axioms PolynomialEigenfunctionZeros.SimpleLogMesh
+
+#check PolynomialEigenfunctionZeros.simpleLogMesh_exists
+#print PolynomialEigenfunctionZeros.simpleLogMesh_exists
+#print axioms PolynomialEigenfunctionZeros.simpleLogMesh_exists
+
+#check PolynomialEigenfunctionZeros.simpleLogMesh_reflect
+#print PolynomialEigenfunctionZeros.simpleLogMesh_reflect
+#print axioms PolynomialEigenfunctionZeros.simpleLogMesh_reflect
+
+#check PolynomialEigenfunctionZeros.schurSzego_mesh
+#print PolynomialEigenfunctionZeros.schurSzego_mesh
+#print axioms PolynomialEigenfunctionZeros.schurSzego_mesh
+
+#check PolynomialEigenfunctionZeros.multiplier_mesh
+#print PolynomialEigenfunctionZeros.multiplier_mesh
+#print axioms PolynomialEigenfunctionZeros.multiplier_mesh
+
+#check PolynomialEigenfunctionZeros.LogMesh
+#print PolynomialEigenfunctionZeros.LogMesh
+#print axioms PolynomialEigenfunctionZeros.LogMesh
+
+#check PolynomialEigenfunctionZeros.LaguerreZeroTheorem
+#print PolynomialEigenfunctionZeros.LaguerreZeroTheorem
+#print axioms PolynomialEigenfunctionZeros.LaguerreZeroTheorem
+
+#check PolynomialEigenfunctionZeros.KSVNegative
+#print PolynomialEigenfunctionZeros.KSVNegative
+#print axioms PolynomialEigenfunctionZeros.KSVNegative
+
+#check PolynomialEigenfunctionZeros.mesh_laguerre_zero
+#print PolynomialEigenfunctionZeros.mesh_laguerre_zero
+#print axioms PolynomialEigenfunctionZeros.mesh_laguerre_zero
+
+#check PolynomialEigenfunctionZeros.laguerre_from_classical
+#print PolynomialEigenfunctionZeros.laguerre_from_classical
+#print axioms PolynomialEigenfunctionZeros.laguerre_from_classical
+
+#check PolynomialEigenfunctionZeros.logMesh_exists
+#print PolynomialEigenfunctionZeros.logMesh_exists
+#print axioms PolynomialEigenfunctionZeros.logMesh_exists
+
+#check PolynomialEigenfunctionZeros.mesh_signed_coeff
+#print PolynomialEigenfunctionZeros.mesh_signed_coeff
+#print axioms PolynomialEigenfunctionZeros.mesh_signed_coeff
+
+#check PolynomialEigenfunctionZeros.mesh_multiplier_negative
+#print PolynomialEigenfunctionZeros.mesh_multiplier_negative
+#print axioms PolynomialEigenfunctionZeros.mesh_multiplier_negative
+
+#check PolynomialEigenfunctionZeros.multiplier_mesh_from_citations
+#print PolynomialEigenfunctionZeros.multiplier_mesh_from_citations
+#print axioms PolynomialEigenfunctionZeros.multiplier_mesh_from_citations
+
+#check PolynomialEigenfunctionZeros.generalizedLaguerre
+#print PolynomialEigenfunctionZeros.generalizedLaguerre
+#print axioms PolynomialEigenfunctionZeros.generalizedLaguerre
+
+#check PolynomialEigenfunctionZeros.normalizedLaguerre
+#print PolynomialEigenfunctionZeros.normalizedLaguerre
+#print axioms PolynomialEigenfunctionZeros.normalizedLaguerre
+
+#check PolynomialEigenfunctionZeros.schurSzego
+#print PolynomialEigenfunctionZeros.schurSzego
+#print axioms PolynomialEigenfunctionZeros.schurSzego
+
+#check PolynomialEigenfunctionZeros.rising_split_mesh
+#print PolynomialEigenfunctionZeros.rising_split_mesh
+#print axioms PolynomialEigenfunctionZeros.rising_split_mesh
+
+#check PolynomialEigenfunctionZeros.normalizedLaguerre_coeff
+#print PolynomialEigenfunctionZeros.normalizedLaguerre_coeff
+#print axioms PolynomialEigenfunctionZeros.normalizedLaguerre_coeff
+
+#check PolynomialEigenfunctionZeros.schurSzego_coeff
+#print PolynomialEigenfunctionZeros.schurSzego_coeff
+#print axioms PolynomialEigenfunctionZeros.schurSzego_coeff
+
+#check PolynomialEigenfunctionZeros.schurSzego_multiplier
+#print PolynomialEigenfunctionZeros.schurSzego_multiplier
+#print axioms PolynomialEigenfunctionZeros.schurSzego_multiplier
+
+#check PolynomialEigenfunctionZeros.multiplier_reflect
+#print PolynomialEigenfunctionZeros.multiplier_reflect
+#print axioms PolynomialEigenfunctionZeros.multiplier_reflect
+
+#check PolynomialEigenfunctionZeros.normalizedLaguerre_eq
+#print PolynomialEigenfunctionZeros.normalizedLaguerre_eq
+#print axioms PolynomialEigenfunctionZeros.normalizedLaguerre_eq
+
+#check PolynomialEigenfunctionZeros.negative_reflection
+#print PolynomialEigenfunctionZeros.negative_reflection
+#print axioms PolynomialEigenfunctionZeros.negative_reflection
+
+#check PolynomialEigenfunctionZeros.normalizedLaguerre_negative
+#print PolynomialEigenfunctionZeros.normalizedLaguerre_negative
+#print axioms PolynomialEigenfunctionZeros.normalizedLaguerre_negative
+
+#check PolynomialEigenfunctionZeros.mesh_fraction_merge
+#print PolynomialEigenfunctionZeros.mesh_fraction_merge
+#print axioms PolynomialEigenfunctionZeros.mesh_fraction_merge
+
+#check PolynomialEigenfunctionZeros.mesh_fraction_im
+#print PolynomialEigenfunctionZeros.mesh_fraction_im
+#print axioms PolynomialEigenfunctionZeros.mesh_fraction_im
+
+#check PolynomialEigenfunctionZeros.mesh_eval_roots
+#print PolynomialEigenfunctionZeros.mesh_eval_roots
+#print axioms PolynomialEigenfunctionZeros.mesh_eval_roots
+
+#check PolynomialEigenfunctionZeros.mesh_dilate_im
+#print PolynomialEigenfunctionZeros.mesh_dilate_im
+#print axioms PolynomialEigenfunctionZeros.mesh_dilate_im
+
+#check PolynomialEigenfunctionZeros.meshPair
+#print PolynomialEigenfunctionZeros.meshPair
+#print axioms PolynomialEigenfunctionZeros.meshPair
+
+#check PolynomialEigenfunctionZeros.meshPair_step
+#print PolynomialEigenfunctionZeros.meshPair_step
+#print axioms PolynomialEigenfunctionZeros.meshPair_step
+
+#check PolynomialEigenfunctionZeros.meshPair_nonzero
+#print PolynomialEigenfunctionZeros.meshPair_nonzero
+#print axioms PolynomialEigenfunctionZeros.meshPair_nonzero
+
+#check PolynomialEigenfunctionZeros.meshPencil
+#print PolynomialEigenfunctionZeros.meshPencil
+#print axioms PolynomialEigenfunctionZeros.meshPencil
+
+#check PolynomialEigenfunctionZeros.meshPencil_coeff
+#print PolynomialEigenfunctionZeros.meshPencil_coeff
+#print axioms PolynomialEigenfunctionZeros.meshPencil_coeff
+
+#check PolynomialEigenfunctionZeros.meshPencil_degree
+#print PolynomialEigenfunctionZeros.meshPencil_degree
+#print axioms PolynomialEigenfunctionZeros.meshPencil_degree
+
+#check PolynomialEigenfunctionZeros.meshPencil_upperFree
+#print PolynomialEigenfunctionZeros.meshPencil_upperFree
+#print axioms PolynomialEigenfunctionZeros.meshPencil_upperFree
+
+#check PolynomialEigenfunctionZeros.meshPair_pencil
+#print PolynomialEigenfunctionZeros.meshPair_pencil
+#print axioms PolynomialEigenfunctionZeros.meshPair_pencil
+
+#check PolynomialEigenfunctionZeros.schurSzego_separation
+#print PolynomialEigenfunctionZeros.schurSzego_separation
+#print axioms PolynomialEigenfunctionZeros.schurSzego_separation
+
+#check PolynomialEigenfunctionZeros.upperFree
+#print PolynomialEigenfunctionZeros.upperFree
+#print axioms PolynomialEigenfunctionZeros.upperFree
+
+#check PolynomialEigenfunctionZeros.meshPolar
+#print PolynomialEigenfunctionZeros.meshPolar
+#print axioms PolynomialEigenfunctionZeros.meshPolar
+
+#check PolynomialEigenfunctionZeros.meshPolar_coeff
+#print PolynomialEigenfunctionZeros.meshPolar_coeff
+#print axioms PolynomialEigenfunctionZeros.meshPolar_coeff
+
+#check PolynomialEigenfunctionZeros.mesh_sum_im_pos
+#print PolynomialEigenfunctionZeros.mesh_sum_im_pos
+#print axioms PolynomialEigenfunctionZeros.mesh_sum_im_pos
+
+#check PolynomialEigenfunctionZeros.mesh_lower_roots
+#print PolynomialEigenfunctionZeros.mesh_lower_roots
+#print axioms PolynomialEigenfunctionZeros.mesh_lower_roots
+
+#check PolynomialEigenfunctionZeros.meshPolar_degree
+#print PolynomialEigenfunctionZeros.meshPolar_degree
+#print axioms PolynomialEigenfunctionZeros.meshPolar_degree
+
+#check PolynomialEigenfunctionZeros.meshPolar_term
+#print PolynomialEigenfunctionZeros.meshPolar_term
+#print axioms PolynomialEigenfunctionZeros.meshPolar_term
+
+#check PolynomialEigenfunctionZeros.meshPolar_upperFree
+#print PolynomialEigenfunctionZeros.meshPolar_upperFree
+#print axioms PolynomialEigenfunctionZeros.meshPolar_upperFree
+
+#check PolynomialEigenfunctionZeros.mesh_strict_coeff
+#print PolynomialEigenfunctionZeros.mesh_strict_coeff
+#print axioms PolynomialEigenfunctionZeros.mesh_strict_coeff
+
+#check PolynomialEigenfunctionZeros.schurSzego_strict_coeff
+#print PolynomialEigenfunctionZeros.schurSzego_strict_coeff
+#print axioms PolynomialEigenfunctionZeros.schurSzego_strict_coeff
+
+#check PolynomialEigenfunctionZeros.scaledValue
+#print PolynomialEigenfunctionZeros.scaledValue
+#print axioms PolynomialEigenfunctionZeros.scaledValue
+
+#check PolynomialEigenfunctionZeros.factored_roots
+#print PolynomialEigenfunctionZeros.factored_roots
+#print axioms PolynomialEigenfunctionZeros.factored_roots
+
+#check PolynomialEigenfunctionZeros.trace_power
+#print PolynomialEigenfunctionZeros.trace_power
+#print axioms PolynomialEigenfunctionZeros.trace_power
+
+#check PolynomialEigenfunctionZeros.scaled_trace
+#print PolynomialEigenfunctionZeros.scaled_trace
+#print axioms PolynomialEigenfunctionZeros.scaled_trace
+
+#check PolynomialEigenfunctionZeros.mixture
+#print PolynomialEigenfunctionZeros.mixture
+#print axioms PolynomialEigenfunctionZeros.mixture
+
+#check PolynomialEigenfunctionZeros.empirical
+#print PolynomialEigenfunctionZeros.empirical
+#print axioms PolynomialEigenfunctionZeros.empirical
+
+#check PolynomialEigenfunctionZeros.moments
+#print PolynomialEigenfunctionZeros.moments
+#print axioms PolynomialEigenfunctionZeros.moments
+
+#check PolynomialEigenfunctionZeros.rising
+#print PolynomialEigenfunctionZeros.rising
+#print axioms PolynomialEigenfunctionZeros.rising
+
+#check PolynomialEigenfunctionZeros.rising_pos
+#print PolynomialEigenfunctionZeros.rising_pos
+#print axioms PolynomialEigenfunctionZeros.rising_pos
+
+#check PolynomialEigenfunctionZeros.rising_shift
+#print PolynomialEigenfunctionZeros.rising_shift
+#print axioms PolynomialEigenfunctionZeros.rising_shift
+
+#check PolynomialEigenfunctionZeros.multiplier
+#print PolynomialEigenfunctionZeros.multiplier
+#print axioms PolynomialEigenfunctionZeros.multiplier
+
+#check PolynomialEigenfunctionZeros.multiplier_coeff
+#print PolynomialEigenfunctionZeros.multiplier_coeff
+#print axioms PolynomialEigenfunctionZeros.multiplier_coeff
+
+#check PolynomialEigenfunctionZeros.multiplier_top
+#print PolynomialEigenfunctionZeros.multiplier_top
+#print axioms PolynomialEigenfunctionZeros.multiplier_top
+
+#check PolynomialEigenfunctionZeros.multiplier_ne_zero
+#print PolynomialEigenfunctionZeros.multiplier_ne_zero
+#print axioms PolynomialEigenfunctionZeros.multiplier_ne_zero
+
+#check PolynomialEigenfunctionZeros.multiplier_degree
+#print PolynomialEigenfunctionZeros.multiplier_degree
+#print axioms PolynomialEigenfunctionZeros.multiplier_degree
+
+#check PolynomialEigenfunctionZeros.multiplier_step
+#print PolynomialEigenfunctionZeros.multiplier_step
+#print axioms PolynomialEigenfunctionZeros.multiplier_step
+
+#check PolynomialEigenfunctionZeros.multiplier_count_step
+#print PolynomialEigenfunctionZeros.multiplier_count_step
+#print axioms PolynomialEigenfunctionZeros.multiplier_count_step
+
+#check PolynomialEigenfunctionZeros.multiplier_simple
+#print PolynomialEigenfunctionZeros.multiplier_simple
+#print axioms PolynomialEigenfunctionZeros.multiplier_simple
+
+#check PolynomialEigenfunctionZeros.fraction
+#print PolynomialEigenfunctionZeros.fraction
+#print axioms PolynomialEigenfunctionZeros.fraction
+
+#check PolynomialEigenfunctionZeros.branch
+#print PolynomialEigenfunctionZeros.branch
+#print axioms PolynomialEigenfunctionZeros.branch
+
+#check PolynomialEigenfunctionZeros.residual
+#print PolynomialEigenfunctionZeros.residual
+#print axioms PolynomialEigenfunctionZeros.residual
+
+#check PolynomialEigenfunctionZeros.fraction_pos
+#print PolynomialEigenfunctionZeros.fraction_pos
+#print axioms PolynomialEigenfunctionZeros.fraction_pos
+
+#check PolynomialEigenfunctionZeros.fraction_mem
+#print PolynomialEigenfunctionZeros.fraction_mem
+#print axioms PolynomialEigenfunctionZeros.fraction_mem
+
+#check PolynomialEigenfunctionZeros.fraction_continuous
+#print PolynomialEigenfunctionZeros.fraction_continuous
+#print axioms PolynomialEigenfunctionZeros.fraction_continuous
+
+#check PolynomialEigenfunctionZeros.segment_integrable
+#print PolynomialEigenfunctionZeros.segment_integrable
+#print axioms PolynomialEigenfunctionZeros.segment_integrable
+
+#check PolynomialEigenfunctionZeros.branch_mem
+#print PolynomialEigenfunctionZeros.branch_mem
+#print axioms PolynomialEigenfunctionZeros.branch_mem
+
+#check PolynomialEigenfunctionZeros.branch_formula
+#print PolynomialEigenfunctionZeros.branch_formula
+#print axioms PolynomialEigenfunctionZeros.branch_formula
+
+#check PolynomialEigenfunctionZeros.satisfies_residual
+#print PolynomialEigenfunctionZeros.satisfies_residual
+#print axioms PolynomialEigenfunctionZeros.satisfies_residual
+
+#check PolynomialEigenfunctionZeros.differenceFactor
+#print PolynomialEigenfunctionZeros.differenceFactor
+#print axioms PolynomialEigenfunctionZeros.differenceFactor
+
+#check PolynomialEigenfunctionZeros.residual_difference
+#print PolynomialEigenfunctionZeros.residual_difference
+#print axioms PolynomialEigenfunctionZeros.residual_difference
+
+#check PolynomialEigenfunctionZeros.difference_positive
+#print PolynomialEigenfunctionZeros.difference_positive
+#print axioms PolynomialEigenfunctionZeros.difference_positive
+
+#check PolynomialEigenfunctionZeros.branch_unique
+#print PolynomialEigenfunctionZeros.branch_unique
+#print axioms PolynomialEigenfunctionZeros.branch_unique
+
+#check PolynomialEigenfunctionZeros.step
+#print PolynomialEigenfunctionZeros.step
+#print axioms PolynomialEigenfunctionZeros.step
+
+#check PolynomialEigenfunctionZeros.step_pos
+#print PolynomialEigenfunctionZeros.step_pos
+#print axioms PolynomialEigenfunctionZeros.step_pos
+
+#check PolynomialEigenfunctionZeros.step_le
+#print PolynomialEigenfunctionZeros.step_le
+#print axioms PolynomialEigenfunctionZeros.step_le
+
+#check PolynomialEigenfunctionZeros.step_limit
+#print PolynomialEigenfunctionZeros.step_limit
+#print axioms PolynomialEigenfunctionZeros.step_limit
+
+#check PolynomialEigenfunctionZeros.branch_limit
+#print PolynomialEigenfunctionZeros.branch_limit
+#print axioms PolynomialEigenfunctionZeros.branch_limit
+
+#check PolynomialEigenfunctionZeros.no_escape
+#print PolynomialEigenfunctionZeros.no_escape
+#print axioms PolynomialEigenfunctionZeros.no_escape
+
+#check PolynomialEigenfunctionZeros.up
+#print PolynomialEigenfunctionZeros.up
+#print axioms PolynomialEigenfunctionZeros.up
+
+#check PolynomialEigenfunctionZeros.beta
+#print PolynomialEigenfunctionZeros.beta
+#print axioms PolynomialEigenfunctionZeros.beta
+
+#check PolynomialEigenfunctionZeros.downX
+#print PolynomialEigenfunctionZeros.downX
+#print axioms PolynomialEigenfunctionZeros.downX
+
+#check PolynomialEigenfunctionZeros.downY
+#print PolynomialEigenfunctionZeros.downY
+#print axioms PolynomialEigenfunctionZeros.downY
+
+#check PolynomialEigenfunctionZeros.diagY
+#print PolynomialEigenfunctionZeros.diagY
+#print axioms PolynomialEigenfunctionZeros.diagY
+
+#check PolynomialEigenfunctionZeros.up_pos
+#print PolynomialEigenfunctionZeros.up_pos
+#print axioms PolynomialEigenfunctionZeros.up_pos
+
+#check PolynomialEigenfunctionZeros.downX_neg
+#print PolynomialEigenfunctionZeros.downX_neg
+#print axioms PolynomialEigenfunctionZeros.downX_neg
+
+#check PolynomialEigenfunctionZeros.downY_pos
+#print PolynomialEigenfunctionZeros.downY_pos
+#print axioms PolynomialEigenfunctionZeros.downY_pos
+
+#check PolynomialEigenfunctionZeros.boundary
+#print PolynomialEigenfunctionZeros.boundary
+#print axioms PolynomialEigenfunctionZeros.boundary
+
+#check PolynomialEigenfunctionZeros.third
+#print PolynomialEigenfunctionZeros.third
+#print axioms PolynomialEigenfunctionZeros.third
+
+#check PolynomialEigenfunctionZeros.second
+#print PolynomialEigenfunctionZeros.second
+#print axioms PolynomialEigenfunctionZeros.second
+
+#check PolynomialEigenfunctionZeros.first
+#print PolynomialEigenfunctionZeros.first
+#print axioms PolynomialEigenfunctionZeros.first
+
+#check PolynomialEigenfunctionZeros.op
+#print PolynomialEigenfunctionZeros.op
+#print axioms PolynomialEigenfunctionZeros.op
+
+#check PolynomialEigenfunctionZeros.op_add
+#print PolynomialEigenfunctionZeros.op_add
+#print axioms PolynomialEigenfunctionZeros.op_add
+
+#check PolynomialEigenfunctionZeros.op_C_mul
+#print PolynomialEigenfunctionZeros.op_C_mul
+#print axioms PolynomialEigenfunctionZeros.op_C_mul
+
+#check PolynomialEigenfunctionZeros.op_X_pow
+#print PolynomialEigenfunctionZeros.op_X_pow
+#print axioms PolynomialEigenfunctionZeros.op_X_pow
+
+#check PolynomialEigenfunctionZeros.op_y_pow
+#print PolynomialEigenfunctionZeros.op_y_pow
+#print axioms PolynomialEigenfunctionZeros.op_y_pow
+
+#check PolynomialEigenfunctionZeros.factored
+#print PolynomialEigenfunctionZeros.factored
+#print axioms PolynomialEigenfunctionZeros.factored
+
+#check PolynomialEigenfunctionZeros.crossing
+#print PolynomialEigenfunctionZeros.crossing
+#print axioms PolynomialEigenfunctionZeros.crossing
+
+#check PolynomialEigenfunctionZeros.simple_crossing
+#print PolynomialEigenfunctionZeros.simple_crossing
+#print axioms PolynomialEigenfunctionZeros.simple_crossing
+
+#check PolynomialEigenfunctionZeros.persists
+#print PolynomialEigenfunctionZeros.persists
+#print axioms PolynomialEigenfunctionZeros.persists
+
+#check PolynomialEigenfunctionZeros.separated
+#print PolynomialEigenfunctionZeros.separated
+#print axioms PolynomialEigenfunctionZeros.separated
+
+#check PolynomialEigenfunctionZeros.ordered_limit
+#print PolynomialEigenfunctionZeros.ordered_limit
+#print axioms PolynomialEigenfunctionZeros.ordered_limit
+
+#check PolynomialEigenfunctionZeros.poissonAverage
+#print PolynomialEigenfunctionZeros.poissonAverage
+#print axioms PolynomialEigenfunctionZeros.poissonAverage
+
+#check PolynomialEigenfunctionZeros.poissonAverage_eq
+#print PolynomialEigenfunctionZeros.poissonAverage_eq
+#print axioms PolynomialEigenfunctionZeros.poissonAverage_eq
+
+#check PolynomialEigenfunctionZeros.poissonAverage_nonneg
+#print PolynomialEigenfunctionZeros.poissonAverage_nonneg
+#print axioms PolynomialEigenfunctionZeros.poissonAverage_nonneg
+
+#check PolynomialEigenfunctionZeros.poissonAverage_integral
+#print PolynomialEigenfunctionZeros.poissonAverage_integral
+#print axioms PolynomialEigenfunctionZeros.poissonAverage_integral
+
+#check PolynomialEigenfunctionZeros.poissonAverage_step
+#print PolynomialEigenfunctionZeros.poissonAverage_step
+#print axioms PolynomialEigenfunctionZeros.poissonAverage_step
+
+#check PolynomialEigenfunctionZeros.poisson_angle_limit
+#print PolynomialEigenfunctionZeros.poisson_angle_limit
+#print axioms PolynomialEigenfunctionZeros.poisson_angle_limit
+
+#check PolynomialEigenfunctionZeros.poisson_mass
+#print PolynomialEigenfunctionZeros.poisson_mass
+#print axioms PolynomialEigenfunctionZeros.poisson_mass
+
+#check PolynomialEigenfunctionZeros.poisson_joint_limit
+#print PolynomialEigenfunctionZeros.poisson_joint_limit
+#print axioms PolynomialEigenfunctionZeros.poisson_joint_limit
+
+#check PolynomialEigenfunctionZeros.poisson_bounded
+#print PolynomialEigenfunctionZeros.poisson_bounded
+#print axioms PolynomialEigenfunctionZeros.poisson_bounded
+
+#check PolynomialEigenfunctionZeros.poisson_density_limit
+#print PolynomialEigenfunctionZeros.poisson_density_limit
+#print axioms PolynomialEigenfunctionZeros.poisson_density_limit
+
+#check PolynomialEigenfunctionZeros.poisson_local
+#print PolynomialEigenfunctionZeros.poisson_local
+#print axioms PolynomialEigenfunctionZeros.poisson_local
+
+#check PolynomialEigenfunctionZeros.diagX
+#print PolynomialEigenfunctionZeros.diagX
+#print axioms PolynomialEigenfunctionZeros.diagX
+
+#check PolynomialEigenfunctionZeros.beta_pos
+#print PolynomialEigenfunctionZeros.beta_pos
+#print axioms PolynomialEigenfunctionZeros.beta_pos
+
+#check PolynomialEigenfunctionZeros.xMatrix
+#print PolynomialEigenfunctionZeros.xMatrix
+#print axioms PolynomialEigenfunctionZeros.xMatrix
+
+#check PolynomialEigenfunctionZeros.coeff_op
+#print PolynomialEigenfunctionZeros.coeff_op
+#print axioms PolynomialEigenfunctionZeros.coeff_op
+
+#check PolynomialEigenfunctionZeros.mass
+#print PolynomialEigenfunctionZeros.mass
+#print axioms PolynomialEigenfunctionZeros.mass
+
+#check PolynomialEigenfunctionZeros.mass_pos
+#print PolynomialEigenfunctionZeros.mass_pos
+#print axioms PolynomialEigenfunctionZeros.mass_pos
+
+#check PolynomialEigenfunctionZeros.skew_balance
+#print PolynomialEigenfunctionZeros.skew_balance
+#print axioms PolynomialEigenfunctionZeros.skew_balance
+
+#check PolynomialEigenfunctionZeros.energy
+#print PolynomialEigenfunctionZeros.energy
+#print axioms PolynomialEigenfunctionZeros.energy
+
+#check PolynomialEigenfunctionZeros.eigenvalue_pos
+#print PolynomialEigenfunctionZeros.eigenvalue_pos
+#print axioms PolynomialEigenfunctionZeros.eigenvalue_pos
+
+#check PolynomialEigenfunctionZeros.diagX_gap
+#print PolynomialEigenfunctionZeros.diagX_gap
+#print axioms PolynomialEigenfunctionZeros.diagX_gap
+
+#check PolynomialEigenfunctionZeros.eigenvalue_lt
+#print PolynomialEigenfunctionZeros.eigenvalue_lt
+#print axioms PolynomialEigenfunctionZeros.eigenvalue_lt
+
+#check PolynomialEigenfunctionZeros.ordered_eigenpairs
+#print PolynomialEigenfunctionZeros.ordered_eigenpairs
+#print axioms PolynomialEigenfunctionZeros.ordered_eigenpairs
+
+#check PolynomialEigenfunctionZeros.resolvent
+#print PolynomialEigenfunctionZeros.resolvent
+#print axioms PolynomialEigenfunctionZeros.resolvent
+
+#check PolynomialEigenfunctionZeros.generating
+#print PolynomialEigenfunctionZeros.generating
+#print axioms PolynomialEigenfunctionZeros.generating
+
+#check PolynomialEigenfunctionZeros.moment
+#print PolynomialEigenfunctionZeros.moment
+#print axioms PolynomialEigenfunctionZeros.moment
+
+#check PolynomialEigenfunctionZeros.resolvent_denom
+#print PolynomialEigenfunctionZeros.resolvent_denom
+#print axioms PolynomialEigenfunctionZeros.resolvent_denom
+
+#check PolynomialEigenfunctionZeros.resolvent_continuous
+#print PolynomialEigenfunctionZeros.resolvent_continuous
+#print axioms PolynomialEigenfunctionZeros.resolvent_continuous
+
+#check PolynomialEigenfunctionZeros.generating_limit
+#print PolynomialEigenfunctionZeros.generating_limit
+#print axioms PolynomialEigenfunctionZeros.generating_limit
+
+#check PolynomialEigenfunctionZeros.generating_step
+#print PolynomialEigenfunctionZeros.generating_step
+#print axioms PolynomialEigenfunctionZeros.generating_step
+
+#check PolynomialEigenfunctionZeros.generating_first
+#print PolynomialEigenfunctionZeros.generating_first
+#print axioms PolynomialEigenfunctionZeros.generating_first
+
+#check PolynomialEigenfunctionZeros.generating_unique
+#print PolynomialEigenfunctionZeros.generating_unique
+#print axioms PolynomialEigenfunctionZeros.generating_unique
+
+#check PolynomialEigenfunctionZeros.moment_unique
+#print PolynomialEigenfunctionZeros.moment_unique
+#print axioms PolynomialEigenfunctionZeros.moment_unique
+
+#check PolynomialEigenfunctionZeros.polynomial_integral_unique
+#print PolynomialEigenfunctionZeros.polynomial_integral_unique
+#print axioms PolynomialEigenfunctionZeros.polynomial_integral_unique
+
+#check PolynomialEigenfunctionZeros.integral_approximation
+#print PolynomialEigenfunctionZeros.integral_approximation
+#print axioms PolynomialEigenfunctionZeros.integral_approximation
+
+#check PolynomialEigenfunctionZeros.compact_unique
+#print PolynomialEigenfunctionZeros.compact_unique
+#print axioms PolynomialEigenfunctionZeros.compact_unique
+
+#check PolynomialEigenfunctionZeros.profile
+#print PolynomialEigenfunctionZeros.profile
+#print axioms PolynomialEigenfunctionZeros.profile
+
+#check PolynomialEigenfunctionZeros.AllSimplePositive
+#print PolynomialEigenfunctionZeros.AllSimplePositive
+#print axioms PolynomialEigenfunctionZeros.AllSimplePositive
+
+#check PolynomialEigenfunctionZeros.profile_simple
+#print PolynomialEigenfunctionZeros.profile_simple
+#print axioms PolynomialEigenfunctionZeros.profile_simple
+
+#check PolynomialEigenfunctionZeros.profile_coeff
+#print PolynomialEigenfunctionZeros.profile_coeff
+#print axioms PolynomialEigenfunctionZeros.profile_coeff
+
+#check PolynomialEigenfunctionZeros.profile_recurrence
+#print PolynomialEigenfunctionZeros.profile_recurrence
+#print axioms PolynomialEigenfunctionZeros.profile_recurrence
+
+#check PolynomialEigenfunctionZeros.innerProfile
+#print PolynomialEigenfunctionZeros.innerProfile
+#print axioms PolynomialEigenfunctionZeros.innerProfile
+
+#check PolynomialEigenfunctionZeros.outerProfile
+#print PolynomialEigenfunctionZeros.outerProfile
+#print axioms PolynomialEigenfunctionZeros.outerProfile
+
+#check PolynomialEigenfunctionZeros.both_profiles
+#print PolynomialEigenfunctionZeros.both_profiles
+#print axioms PolynomialEigenfunctionZeros.both_profiles
+
+#check PolynomialEigenfunctionZeros.inner_recurrence
+#print PolynomialEigenfunctionZeros.inner_recurrence
+#print axioms PolynomialEigenfunctionZeros.inner_recurrence
+
+#check PolynomialEigenfunctionZeros.outer_recurrence
+#print PolynomialEigenfunctionZeros.outer_recurrence
+#print axioms PolynomialEigenfunctionZeros.outer_recurrence
+
+#check PolynomialEigenfunctionZeros.quantile
+#print PolynomialEigenfunctionZeros.quantile
+#print axioms PolynomialEigenfunctionZeros.quantile
+
+#check PolynomialEigenfunctionZeros.quantile_spec
+#print PolynomialEigenfunctionZeros.quantile_spec
+#print axioms PolynomialEigenfunctionZeros.quantile_spec
+
+#check PolynomialEigenfunctionZeros.quantile_zero
+#print PolynomialEigenfunctionZeros.quantile_zero
+#print axioms PolynomialEigenfunctionZeros.quantile_zero
+
+#check PolynomialEigenfunctionZeros.quantile_one
+#print PolynomialEigenfunctionZeros.quantile_one
+#print axioms PolynomialEigenfunctionZeros.quantile_one
+
+#check PolynomialEigenfunctionZeros.rank_limit
+#print PolynomialEigenfunctionZeros.rank_limit
+#print axioms PolynomialEigenfunctionZeros.rank_limit
+
+#check PolynomialEigenfunctionZeros.rank_fraction
+#print PolynomialEigenfunctionZeros.rank_fraction
+#print axioms PolynomialEigenfunctionZeros.rank_fraction
+
+#check PolynomialEigenfunctionZeros.spectral_quantile
+#print PolynomialEigenfunctionZeros.spectral_quantile
+#print axioms PolynomialEigenfunctionZeros.spectral_quantile
+
+#check PolynomialEigenfunctionZeros.spectral_edges
+#print PolynomialEigenfunctionZeros.spectral_edges
+#print axioms PolynomialEigenfunctionZeros.spectral_edges
+
+#check PolynomialEigenfunctionZeros.Quartic.realPart
+#print PolynomialEigenfunctionZeros.Quartic.realPart
+#print axioms PolynomialEigenfunctionZeros.Quartic.realPart
+
+#check PolynomialEigenfunctionZeros.Quartic.realAxis
+#print PolynomialEigenfunctionZeros.Quartic.realAxis
+#print axioms PolynomialEigenfunctionZeros.Quartic.realAxis
+
+#check PolynomialEigenfunctionZeros.Quartic.realPart_deriv
+#print PolynomialEigenfunctionZeros.Quartic.realPart_deriv
+#print axioms PolynomialEigenfunctionZeros.Quartic.realPart_deriv
+
+#check PolynomialEigenfunctionZeros.Quartic.realPart_smooth
+#print PolynomialEigenfunctionZeros.Quartic.realPart_smooth
+#print axioms PolynomialEigenfunctionZeros.Quartic.realPart_smooth
+
+#check PolynomialEigenfunctionZeros.Quartic.realAxis.derivative
+#print PolynomialEigenfunctionZeros.Quartic.realAxis.derivative
+#print axioms PolynomialEigenfunctionZeros.Quartic.realAxis.derivative
+
+#check PolynomialEigenfunctionZeros.Quartic.regular.real_equation
+#print PolynomialEigenfunctionZeros.Quartic.regular.real_equation
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular.real_equation
+
+#check PolynomialEigenfunctionZeros.Quartic.regular.real_simple
+#print PolynomialEigenfunctionZeros.Quartic.regular.real_simple
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular.real_simple
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.real
+#print PolynomialEigenfunctionZeros.Quartic.Sample.real
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.real
+
+#check PolynomialEigenfunctionZeros.Quartic.vertical_factor
+#print PolynomialEigenfunctionZeros.Quartic.vertical_factor
+#print axioms PolynomialEigenfunctionZeros.Quartic.vertical_factor
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.vertical
+#print PolynomialEigenfunctionZeros.Quartic.Sample.vertical
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.vertical
+
+#check PolynomialEigenfunctionZeros.Quartic.sample_real_limit
+#print PolynomialEigenfunctionZeros.Quartic.sample_real_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.sample_real_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.sample_real_zeros
+#print PolynomialEigenfunctionZeros.Quartic.sample_real_zeros
+#print axioms PolynomialEigenfunctionZeros.Quartic.sample_real_zeros
+
+#check PolynomialEigenfunctionZeros.Quartic.quartic_axes
+#print PolynomialEigenfunctionZeros.Quartic.quartic_axes
+#print axioms PolynomialEigenfunctionZeros.Quartic.quartic_axes
+
+#check PolynomialEigenfunctionZeros.Quartic.endpoint
+#print PolynomialEigenfunctionZeros.Quartic.endpoint
+#print axioms PolynomialEigenfunctionZeros.Quartic.endpoint
+
+#check PolynomialEigenfunctionZeros.Quartic.position_end
+#print PolynomialEigenfunctionZeros.Quartic.position_end
+#print axioms PolynomialEigenfunctionZeros.Quartic.position_end
+
+#check PolynomialEigenfunctionZeros.Quartic.position_anti
+#print PolynomialEigenfunctionZeros.Quartic.position_anti
+#print axioms PolynomialEigenfunctionZeros.Quartic.position_anti
+
+#check PolynomialEigenfunctionZeros.Quartic.safe
+#print PolynomialEigenfunctionZeros.Quartic.safe
+#print axioms PolynomialEigenfunctionZeros.Quartic.safe
+
+#check PolynomialEigenfunctionZeros.Quartic.eventually_safe
+#print PolynomialEigenfunctionZeros.Quartic.eventually_safe
+#print axioms PolynomialEigenfunctionZeros.Quartic.eventually_safe
+
+#check PolynomialEigenfunctionZeros.Quartic.floorCost
+#print PolynomialEigenfunctionZeros.Quartic.floorCost
+#print axioms PolynomialEigenfunctionZeros.Quartic.floorCost
+
+#check PolynomialEigenfunctionZeros.Quartic.chart_mem
+#print PolynomialEigenfunctionZeros.Quartic.chart_mem
+#print axioms PolynomialEigenfunctionZeros.Quartic.chart_mem
+
+#check PolynomialEigenfunctionZeros.Quartic.offset_lower
+#print PolynomialEigenfunctionZeros.Quartic.offset_lower
+#print axioms PolynomialEigenfunctionZeros.Quartic.offset_lower
+
+#check PolynomialEigenfunctionZeros.Quartic.diffusion_nonpos
+#print PolynomialEigenfunctionZeros.Quartic.diffusion_nonpos
+#print axioms PolynomialEigenfunctionZeros.Quartic.diffusion_nonpos
+
+#check PolynomialEigenfunctionZeros.Quartic.barrier_at_stationary
+#print PolynomialEigenfunctionZeros.Quartic.barrier_at_stationary
+#print axioms PolynomialEigenfunctionZeros.Quartic.barrier_at_stationary
+
+#check PolynomialEigenfunctionZeros.Quartic.slope_end
+#print PolynomialEigenfunctionZeros.Quartic.slope_end
+#print axioms PolynomialEigenfunctionZeros.Quartic.slope_end
+
+#check PolynomialEigenfunctionZeros.Quartic.barrier_above
+#print PolynomialEigenfunctionZeros.Quartic.barrier_above
+#print axioms PolynomialEigenfunctionZeros.Quartic.barrier_above
+
+#check PolynomialEigenfunctionZeros.Quartic.scaledZero
+#print PolynomialEigenfunctionZeros.Quartic.scaledZero
+#print axioms PolynomialEigenfunctionZeros.Quartic.scaledZero
+
+#check PolynomialEigenfunctionZeros.Quartic.scaledZero_barrier
+#print PolynomialEigenfunctionZeros.Quartic.scaledZero_barrier
+#print axioms PolynomialEigenfunctionZeros.Quartic.scaledZero_barrier
+
+#check PolynomialEigenfunctionZeros.Quartic.energy_floor
+#print PolynomialEigenfunctionZeros.Quartic.energy_floor
+#print axioms PolynomialEigenfunctionZeros.Quartic.energy_floor
+
+#check PolynomialEigenfunctionZeros.Quartic.potential
+#print PolynomialEigenfunctionZeros.Quartic.potential
+#print axioms PolynomialEigenfunctionZeros.Quartic.potential
+
+#check PolynomialEigenfunctionZeros.Quartic.mass
+#print PolynomialEigenfunctionZeros.Quartic.mass
+#print axioms PolynomialEigenfunctionZeros.Quartic.mass
+
+#check PolynomialEigenfunctionZeros.Quartic.center
+#print PolynomialEigenfunctionZeros.Quartic.center
+#print axioms PolynomialEigenfunctionZeros.Quartic.center
+
+#check PolynomialEigenfunctionZeros.Quartic.parameter
+#print PolynomialEigenfunctionZeros.Quartic.parameter
+#print axioms PolynomialEigenfunctionZeros.Quartic.parameter
+
+#check PolynomialEigenfunctionZeros.Quartic.shift
+#print PolynomialEigenfunctionZeros.Quartic.shift
+#print axioms PolynomialEigenfunctionZeros.Quartic.shift
+
+#check PolynomialEigenfunctionZeros.Quartic.position
+#print PolynomialEigenfunctionZeros.Quartic.position
+#print axioms PolynomialEigenfunctionZeros.Quartic.position
+
+#check PolynomialEigenfunctionZeros.Quartic.constantTerm
+#print PolynomialEigenfunctionZeros.Quartic.constantTerm
+#print axioms PolynomialEigenfunctionZeros.Quartic.constantTerm
+
+#check PolynomialEigenfunctionZeros.Quartic.linearTerm
+#print PolynomialEigenfunctionZeros.Quartic.linearTerm
+#print axioms PolynomialEigenfunctionZeros.Quartic.linearTerm
+
+#check PolynomialEigenfunctionZeros.Quartic.quadraticTerm
+#print PolynomialEigenfunctionZeros.Quartic.quadraticTerm
+#print axioms PolynomialEigenfunctionZeros.Quartic.quadraticTerm
+
+#check PolynomialEigenfunctionZeros.Quartic.offset
+#print PolynomialEigenfunctionZeros.Quartic.offset
+#print axioms PolynomialEigenfunctionZeros.Quartic.offset
+
+#check PolynomialEigenfunctionZeros.Quartic.driftZero
+#print PolynomialEigenfunctionZeros.Quartic.driftZero
+#print axioms PolynomialEigenfunctionZeros.Quartic.driftZero
+
+#check PolynomialEigenfunctionZeros.Quartic.driftOne
+#print PolynomialEigenfunctionZeros.Quartic.driftOne
+#print axioms PolynomialEigenfunctionZeros.Quartic.driftOne
+
+#check PolynomialEigenfunctionZeros.Quartic.drift
+#print PolynomialEigenfunctionZeros.Quartic.drift
+#print axioms PolynomialEigenfunctionZeros.Quartic.drift
+
+#check PolynomialEigenfunctionZeros.Quartic.diffusion
+#print PolynomialEigenfunctionZeros.Quartic.diffusion
+#print axioms PolynomialEigenfunctionZeros.Quartic.diffusion
+
+#check PolynomialEigenfunctionZeros.Quartic.dispersion
+#print PolynomialEigenfunctionZeros.Quartic.dispersion
+#print axioms PolynomialEigenfunctionZeros.Quartic.dispersion
+
+#check PolynomialEigenfunctionZeros.Quartic.residual
+#print PolynomialEigenfunctionZeros.Quartic.residual
+#print axioms PolynomialEigenfunctionZeros.Quartic.residual
+
+#check PolynomialEigenfunctionZeros.Quartic.limiting_residual
+#print PolynomialEigenfunctionZeros.Quartic.limiting_residual
+#print axioms PolynomialEigenfunctionZeros.Quartic.limiting_residual
+
+#check PolynomialEigenfunctionZeros.Quartic.conjugation
+#print PolynomialEigenfunctionZeros.Quartic.conjugation
+#print axioms PolynomialEigenfunctionZeros.Quartic.conjugation
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample
+#print PolynomialEigenfunctionZeros.Quartic.Sample
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.positive
+#print PolynomialEigenfunctionZeros.Quartic.Sample.positive
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.positive
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.away
+#print PolynomialEigenfunctionZeros.Quartic.Sample.away
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.away
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.value_ne
+#print PolynomialEigenfunctionZeros.Quartic.Sample.value_ne
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.value_ne
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.fn
+#print PolynomialEigenfunctionZeros.Quartic.Sample.fn
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.fn
+
+#check PolynomialEigenfunctionZeros.Quartic.sample_of_location
+#print PolynomialEigenfunctionZeros.Quartic.sample_of_location
+#print axioms PolynomialEigenfunctionZeros.Quartic.sample_of_location
+
+#check PolynomialEigenfunctionZeros.Quartic.slopeAt
+#print PolynomialEigenfunctionZeros.Quartic.slopeAt
+#print axioms PolynomialEigenfunctionZeros.Quartic.slopeAt
+
+#check PolynomialEigenfunctionZeros.Quartic.squareAt
+#print PolynomialEigenfunctionZeros.Quartic.squareAt
+#print axioms PolynomialEigenfunctionZeros.Quartic.squareAt
+
+#check PolynomialEigenfunctionZeros.Quartic.sample_bound
+#print PolynomialEigenfunctionZeros.Quartic.sample_bound
+#print axioms PolynomialEigenfunctionZeros.Quartic.sample_bound
+
+#check PolynomialEigenfunctionZeros.Quartic.normal_samples
+#print PolynomialEigenfunctionZeros.Quartic.normal_samples
+#print axioms PolynomialEigenfunctionZeros.Quartic.normal_samples
+
+#check PolynomialEigenfunctionZeros.Quartic.energy_subsequence
+#print PolynomialEigenfunctionZeros.Quartic.energy_subsequence
+#print axioms PolynomialEigenfunctionZeros.Quartic.energy_subsequence
+
+#check PolynomialEigenfunctionZeros.Quartic.level_subsequence
+#print PolynomialEigenfunctionZeros.Quartic.level_subsequence
+#print axioms PolynomialEigenfunctionZeros.Quartic.level_subsequence
+
+#check PolynomialEigenfunctionZeros.Quartic.sample_limit
+#print PolynomialEigenfunctionZeros.Quartic.sample_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.sample_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.mesh
+#print PolynomialEigenfunctionZeros.Quartic.mesh
+#print axioms PolynomialEigenfunctionZeros.Quartic.mesh
+
+#check PolynomialEigenfunctionZeros.Quartic.energy
+#print PolynomialEigenfunctionZeros.Quartic.energy
+#print axioms PolynomialEigenfunctionZeros.Quartic.energy
+
+#check PolynomialEigenfunctionZeros.Quartic.mesh_pos
+#print PolynomialEigenfunctionZeros.Quartic.mesh_pos
+#print axioms PolynomialEigenfunctionZeros.Quartic.mesh_pos
+
+#check PolynomialEigenfunctionZeros.Quartic.mesh_power
+#print PolynomialEigenfunctionZeros.Quartic.mesh_power
+#print axioms PolynomialEigenfunctionZeros.Quartic.mesh_power
+
+#check PolynomialEigenfunctionZeros.Quartic.mesh_limit
+#print PolynomialEigenfunctionZeros.Quartic.mesh_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.mesh_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.eigen_at_mesh
+#print PolynomialEigenfunctionZeros.Quartic.eigen_at_mesh
+#print axioms PolynomialEigenfunctionZeros.Quartic.eigen_at_mesh
+
+#check PolynomialEigenfunctionZeros.Quartic.critical_limit
+#print PolynomialEigenfunctionZeros.Quartic.critical_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.critical_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.State.decay_slope
+#print PolynomialEigenfunctionZeros.Quartic.State.decay_slope
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.decay_slope
+
+#check PolynomialEigenfunctionZeros.Quartic.State.exp_bound
+#print PolynomialEigenfunctionZeros.Quartic.State.exp_bound
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.exp_bound
+
+#check PolynomialEigenfunctionZeros.Quartic.State.weighted_decay
+#print PolynomialEigenfunctionZeros.Quartic.State.weighted_decay
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.weighted_decay
+
+#check PolynomialEigenfunctionZeros.Quartic.State.deriv_product
+#print PolynomialEigenfunctionZeros.Quartic.State.deriv_product
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.deriv_product
+
+#check PolynomialEigenfunctionZeros.Quartic.wave
+#print PolynomialEigenfunctionZeros.Quartic.wave
+#print axioms PolynomialEigenfunctionZeros.Quartic.wave
+
+#check PolynomialEigenfunctionZeros.Quartic.profile
+#print PolynomialEigenfunctionZeros.Quartic.profile
+#print axioms PolynomialEigenfunctionZeros.Quartic.profile
+
+#check PolynomialEigenfunctionZeros.Quartic.eigen
+#print PolynomialEigenfunctionZeros.Quartic.eigen
+#print axioms PolynomialEigenfunctionZeros.Quartic.eigen
+
+#check PolynomialEigenfunctionZeros.Quartic.wave_derivative
+#print PolynomialEigenfunctionZeros.Quartic.wave_derivative
+#print axioms PolynomialEigenfunctionZeros.Quartic.wave_derivative
+
+#check PolynomialEigenfunctionZeros.Quartic.profile_entire
+#print PolynomialEigenfunctionZeros.Quartic.profile_entire
+#print axioms PolynomialEigenfunctionZeros.Quartic.profile_entire
+
+#check PolynomialEigenfunctionZeros.Quartic.wave_jets
+#print PolynomialEigenfunctionZeros.Quartic.wave_jets
+#print axioms PolynomialEigenfunctionZeros.Quartic.wave_jets
+
+#check PolynomialEigenfunctionZeros.Quartic.profile_origin
+#print PolynomialEigenfunctionZeros.Quartic.profile_origin
+#print axioms PolynomialEigenfunctionZeros.Quartic.profile_origin
+
+#check PolynomialEigenfunctionZeros.Quartic.profile_equation
+#print PolynomialEigenfunctionZeros.Quartic.profile_equation
+#print axioms PolynomialEigenfunctionZeros.Quartic.profile_equation
+
+#check PolynomialEigenfunctionZeros.Quartic.regular
+#print PolynomialEigenfunctionZeros.Quartic.regular
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular
+
+#check PolynomialEigenfunctionZeros.Quartic.residual_continuous
+#print PolynomialEigenfunctionZeros.Quartic.residual_continuous
+#print axioms PolynomialEigenfunctionZeros.Quartic.residual_continuous
+
+#check PolynomialEigenfunctionZeros.Quartic.scaled_limit
+#print PolynomialEigenfunctionZeros.Quartic.scaled_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.scaled_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.realized
+#print PolynomialEigenfunctionZeros.Quartic.realized
+#print axioms PolynomialEigenfunctionZeros.Quartic.realized
+
+#check PolynomialEigenfunctionZeros.Quartic.existence
+#print PolynomialEigenfunctionZeros.Quartic.existence
+#print axioms PolynomialEigenfunctionZeros.Quartic.existence
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.all_real
+#print PolynomialEigenfunctionZeros.Quartic.Level.all_real
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.all_real
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.axes
+#print PolynomialEigenfunctionZeros.Quartic.Level.axes
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.axes
+
+#check PolynomialEigenfunctionZeros.Quartic.compact_real_zeros
+#print PolynomialEigenfunctionZeros.Quartic.compact_real_zeros
+#print axioms PolynomialEigenfunctionZeros.Quartic.compact_real_zeros
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.classify
+#print PolynomialEigenfunctionZeros.Quartic.Level.classify
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.classify
+
+#check PolynomialEigenfunctionZeros.Quartic.State.origin_flux
+#print PolynomialEigenfunctionZeros.Quartic.State.origin_flux
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.origin_flux
+
+#check PolynomialEigenfunctionZeros.Quartic.gauge
+#print PolynomialEigenfunctionZeros.Quartic.gauge
+#print axioms PolynomialEigenfunctionZeros.Quartic.gauge
+
+#check PolynomialEigenfunctionZeros.Quartic.State.gauge_equation
+#print PolynomialEigenfunctionZeros.Quartic.State.gauge_equation
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.gauge_equation
+
+#check PolynomialEigenfunctionZeros.Quartic.gap_limit
+#print PolynomialEigenfunctionZeros.Quartic.gap_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.gap_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.State.global_decay
+#print PolynomialEigenfunctionZeros.Quartic.State.global_decay
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.global_decay
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.sector_square_integrable
+#print PolynomialEigenfunctionZeros.Quartic.Level.sector_square_integrable
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.sector_square_integrable
+
+#check PolynomialEigenfunctionZeros.Quartic.realProducts
+#print PolynomialEigenfunctionZeros.Quartic.realProducts
+#print axioms PolynomialEigenfunctionZeros.Quartic.realProducts
+
+#check PolynomialEigenfunctionZeros.Quartic.binomialExp
+#print PolynomialEigenfunctionZeros.Quartic.binomialExp
+#print axioms PolynomialEigenfunctionZeros.Quartic.binomialExp
+
+#check PolynomialEigenfunctionZeros.Quartic.binomial_subsequence
+#print PolynomialEigenfunctionZeros.Quartic.binomial_subsequence
+#print axioms PolynomialEigenfunctionZeros.Quartic.binomial_subsequence
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.closure_products
+#print PolynomialEigenfunctionZeros.Quartic.Sample.closure_products
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.closure_products
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.laguerre_polya
+#print PolynomialEigenfunctionZeros.Quartic.Level.laguerre_polya
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.laguerre_polya
+
+#check PolynomialEigenfunctionZeros.Quartic.nodes
+#print PolynomialEigenfunctionZeros.Quartic.nodes
+#print axioms PolynomialEigenfunctionZeros.Quartic.nodes
+
+#check PolynomialEigenfunctionZeros.Quartic.Level
+#print PolynomialEigenfunctionZeros.Quartic.Level
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level
+
+#check PolynomialEigenfunctionZeros.Quartic.nodes.cap
+#print PolynomialEigenfunctionZeros.Quartic.nodes.cap
+#print axioms PolynomialEigenfunctionZeros.Quartic.nodes.cap
+
+#check PolynomialEigenfunctionZeros.Quartic.StateComparison
+#print PolynomialEigenfunctionZeros.Quartic.StateComparison
+#print axioms PolynomialEigenfunctionZeros.Quartic.StateComparison
+
+#check PolynomialEigenfunctionZeros.Quartic.regular.tail_of_decay
+#print PolynomialEigenfunctionZeros.Quartic.regular.tail_of_decay
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular.tail_of_decay
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.state
+#print PolynomialEigenfunctionZeros.Quartic.Level.state
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.state
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.unique
+#print PolynomialEigenfunctionZeros.Quartic.Level.unique
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.unique
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.ordered
+#print PolynomialEigenfunctionZeros.Quartic.Level.ordered
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.ordered
+
+#check PolynomialEigenfunctionZeros.Quartic.level_of_limit
+#print PolynomialEigenfunctionZeros.Quartic.level_of_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.level_of_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.entire_subsequence
+#print PolynomialEigenfunctionZeros.Quartic.entire_subsequence
+#print axioms PolynomialEigenfunctionZeros.Quartic.entire_subsequence
+
+#check PolynomialEigenfunctionZeros.Quartic.linear_bound
+#print PolynomialEigenfunctionZeros.Quartic.linear_bound
+#print axioms PolynomialEigenfunctionZeros.Quartic.linear_bound
+
+#check PolynomialEigenfunctionZeros.Quartic.tilt
+#print PolynomialEigenfunctionZeros.Quartic.tilt
+#print axioms PolynomialEigenfunctionZeros.Quartic.tilt
+
+#check PolynomialEigenfunctionZeros.Quartic.product_profile
+#print PolynomialEigenfunctionZeros.Quartic.product_profile
+#print axioms PolynomialEigenfunctionZeros.Quartic.product_profile
+
+#check PolynomialEigenfunctionZeros.Quartic.product_growth
+#print PolynomialEigenfunctionZeros.Quartic.product_growth
+#print axioms PolynomialEigenfunctionZeros.Quartic.product_growth
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.left
+#print PolynomialEigenfunctionZeros.Quartic.Sample.left
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.left
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.left_pos
+#print PolynomialEigenfunctionZeros.Quartic.Sample.left_pos
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.left_pos
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.left_zero
+#print PolynomialEigenfunctionZeros.Quartic.Sample.left_zero
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.left_zero
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.left_injective
+#print PolynomialEigenfunctionZeros.Quartic.Sample.left_injective
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.left_injective
+
+#check PolynomialEigenfunctionZeros.Quartic.moving_eval
+#print PolynomialEigenfunctionZeros.Quartic.moving_eval
+#print axioms PolynomialEigenfunctionZeros.Quartic.moving_eval
+
+#check PolynomialEigenfunctionZeros.Quartic.moving_derivative
+#print PolynomialEigenfunctionZeros.Quartic.moving_derivative
+#print axioms PolynomialEigenfunctionZeros.Quartic.moving_derivative
+
+#check PolynomialEigenfunctionZeros.Quartic.coalescence
+#print PolynomialEigenfunctionZeros.Quartic.coalescence
+#print axioms PolynomialEigenfunctionZeros.Quartic.coalescence
+
+#check PolynomialEigenfunctionZeros.Quartic.sorted_nodes
+#print PolynomialEigenfunctionZeros.Quartic.sorted_nodes
+#print axioms PolynomialEigenfunctionZeros.Quartic.sorted_nodes
+
+#check PolynomialEigenfunctionZeros.Quartic.left_bound
+#print PolynomialEigenfunctionZeros.Quartic.left_bound
+#print axioms PolynomialEigenfunctionZeros.Quartic.left_bound
+
+#check PolynomialEigenfunctionZeros.Quartic.no_loss
+#print PolynomialEigenfunctionZeros.Quartic.no_loss
+#print axioms PolynomialEigenfunctionZeros.Quartic.no_loss
+
+#check PolynomialEigenfunctionZeros.Quartic.riccati_impossible
+#print PolynomialEigenfunctionZeros.Quartic.riccati_impossible
+#print axioms PolynomialEigenfunctionZeros.Quartic.riccati_impossible
+
+#check PolynomialEigenfunctionZeros.Quartic.arbitrarily_large_zeros
+#print PolynomialEigenfunctionZeros.Quartic.arbitrarily_large_zeros
+#print axioms PolynomialEigenfunctionZeros.Quartic.arbitrarily_large_zeros
+
+#check PolynomialEigenfunctionZeros.Quartic.bessel_zeros
+#print PolynomialEigenfunctionZeros.Quartic.bessel_zeros
+#print axioms PolynomialEigenfunctionZeros.Quartic.bessel_zeros
+
+#check PolynomialEigenfunctionZeros.Quartic.negative_zeros
+#print PolynomialEigenfunctionZeros.Quartic.negative_zeros
+#print axioms PolynomialEigenfunctionZeros.Quartic.negative_zeros
+
+#check PolynomialEigenfunctionZeros.Quartic.cross
+#print PolynomialEigenfunctionZeros.Quartic.cross
+#print axioms PolynomialEigenfunctionZeros.Quartic.cross
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair
+#print PolynomialEigenfunctionZeros.Quartic.Pair
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.cross_continuous
+#print PolynomialEigenfunctionZeros.Quartic.Pair.cross_continuous
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.cross_continuous
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.cross_limit
+#print PolynomialEigenfunctionZeros.Quartic.Pair.cross_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.cross_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.cross_deriv
+#print PolynomialEigenfunctionZeros.Quartic.Pair.cross_deriv
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.cross_deriv
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.ne
+#print PolynomialEigenfunctionZeros.Quartic.Pair.ne
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.ne
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.cross_positive
+#print PolynomialEigenfunctionZeros.Quartic.Pair.cross_positive
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.cross_positive
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.cross_left
+#print PolynomialEigenfunctionZeros.Quartic.Pair.cross_left
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.cross_left
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.cross_right
+#print PolynomialEigenfunctionZeros.Quartic.Pair.cross_right
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.cross_right
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.between
+#print PolynomialEigenfunctionZeros.Quartic.Pair.between
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.between
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.beyond
+#print PolynomialEigenfunctionZeros.Quartic.Pair.beyond
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.beyond
+
+#check PolynomialEigenfunctionZeros.Quartic.Pair.nodal_comparison
+#print PolynomialEigenfunctionZeros.Quartic.Pair.nodal_comparison
+#print axioms PolynomialEigenfunctionZeros.Quartic.Pair.nodal_comparison
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.pair
+#print PolynomialEigenfunctionZeros.Quartic.Level.pair
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.pair
+
+#check PolynomialEigenfunctionZeros.Quartic.complementary_same_rank
+#print PolynomialEigenfunctionZeros.Quartic.complementary_same_rank
+#print axioms PolynomialEigenfunctionZeros.Quartic.complementary_same_rank
+
+#check PolynomialEigenfunctionZeros.Quartic.complementary_next_rank
+#print PolynomialEigenfunctionZeros.Quartic.complementary_next_rank
+#print axioms PolynomialEigenfunctionZeros.Quartic.complementary_next_rank
+
+#check PolynomialEigenfunctionZeros.Quartic.interlace
+#print PolynomialEigenfunctionZeros.Quartic.interlace
+#print axioms PolynomialEigenfunctionZeros.Quartic.interlace
+
+#check PolynomialEigenfunctionZeros.Quartic.radial
+#print PolynomialEigenfunctionZeros.Quartic.radial
+#print axioms PolynomialEigenfunctionZeros.Quartic.radial
+
+#check PolynomialEigenfunctionZeros.Quartic.sector
+#print PolynomialEigenfunctionZeros.Quartic.sector
+#print axioms PolynomialEigenfunctionZeros.Quartic.sector
+
+#check PolynomialEigenfunctionZeros.Quartic.radial_first
+#print PolynomialEigenfunctionZeros.Quartic.radial_first
+#print axioms PolynomialEigenfunctionZeros.Quartic.radial_first
+
+#check PolynomialEigenfunctionZeros.Quartic.radial_second
+#print PolynomialEigenfunctionZeros.Quartic.radial_second
+#print axioms PolynomialEigenfunctionZeros.Quartic.radial_second
+
+#check PolynomialEigenfunctionZeros.Quartic.radial_equation
+#print PolynomialEigenfunctionZeros.Quartic.radial_equation
+#print axioms PolynomialEigenfunctionZeros.Quartic.radial_equation
+
+#check PolynomialEigenfunctionZeros.Quartic.sector_zero
+#print PolynomialEigenfunctionZeros.Quartic.sector_zero
+#print axioms PolynomialEigenfunctionZeros.Quartic.sector_zero
+
+#check PolynomialEigenfunctionZeros.Quartic.sector_one
+#print PolynomialEigenfunctionZeros.Quartic.sector_one
+#print axioms PolynomialEigenfunctionZeros.Quartic.sector_one
+
+#check PolynomialEigenfunctionZeros.Quartic.sector_equation
+#print PolynomialEigenfunctionZeros.Quartic.sector_equation
+#print axioms PolynomialEigenfunctionZeros.Quartic.sector_equation
+
+#check PolynomialEigenfunctionZeros.Quartic.sector_parity
+#print PolynomialEigenfunctionZeros.Quartic.sector_parity
+#print axioms PolynomialEigenfunctionZeros.Quartic.sector_parity
+
+#check PolynomialEigenfunctionZeros.Quartic.sector_limit
+#print PolynomialEigenfunctionZeros.Quartic.sector_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.sector_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.sector_boundary
+#print PolynomialEigenfunctionZeros.Quartic.sector_boundary
+#print axioms PolynomialEigenfunctionZeros.Quartic.sector_boundary
+
+#check PolynomialEigenfunctionZeros.Quartic.First
+#print PolynomialEigenfunctionZeros.Quartic.First
+#print axioms PolynomialEigenfunctionZeros.Quartic.First
+
+#check PolynomialEigenfunctionZeros.Quartic.First.unique
+#print PolynomialEigenfunctionZeros.Quartic.First.unique
+#print axioms PolynomialEigenfunctionZeros.Quartic.First.unique
+
+#check PolynomialEigenfunctionZeros.Quartic.Window.take
+#print PolynomialEigenfunctionZeros.Quartic.Window.take
+#print axioms PolynomialEigenfunctionZeros.Quartic.Window.take
+
+#check PolynomialEigenfunctionZeros.Quartic.First.scale
+#print PolynomialEigenfunctionZeros.Quartic.First.scale
+#print axioms PolynomialEigenfunctionZeros.Quartic.First.scale
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.positive_window
+#print PolynomialEigenfunctionZeros.Quartic.Level.positive_window
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.positive_window
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.negative_window
+#print PolynomialEigenfunctionZeros.Quartic.Level.negative_window
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.negative_window
+
+#check PolynomialEigenfunctionZeros.Quartic.First.sqrt
+#print PolynomialEigenfunctionZeros.Quartic.First.sqrt
+#print axioms PolynomialEigenfunctionZeros.Quartic.First.sqrt
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.positive_squares
+#print PolynomialEigenfunctionZeros.Quartic.Level.positive_squares
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.positive_squares
+
+#check PolynomialEigenfunctionZeros.Quartic.Level.negative_squares
+#print PolynomialEigenfunctionZeros.Quartic.Level.negative_squares
+#print axioms PolynomialEigenfunctionZeros.Quartic.Level.negative_squares
+
+#check PolynomialEigenfunctionZeros.Quartic.sector_boundary_neg
+#print PolynomialEigenfunctionZeros.Quartic.sector_boundary_neg
+#print axioms PolynomialEigenfunctionZeros.Quartic.sector_boundary_neg
+
+#check PolynomialEigenfunctionZeros.Quartic.regular_rows
+#print PolynomialEigenfunctionZeros.Quartic.regular_rows
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular_rows
+
+#check PolynomialEigenfunctionZeros.Quartic.regular_zero
+#print PolynomialEigenfunctionZeros.Quartic.regular_zero
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular_zero
+
+#check PolynomialEigenfunctionZeros.Quartic.multiplier
+#print PolynomialEigenfunctionZeros.Quartic.multiplier
+#print axioms PolynomialEigenfunctionZeros.Quartic.multiplier
+
+#check PolynomialEigenfunctionZeros.Quartic.regular.row
+#print PolynomialEigenfunctionZeros.Quartic.regular.row
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular.row
+
+#check PolynomialEigenfunctionZeros.Quartic.regular.simple
+#print PolynomialEigenfunctionZeros.Quartic.regular.simple
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular.simple
+
+#check PolynomialEigenfunctionZeros.Quartic.regular.unique
+#print PolynomialEigenfunctionZeros.Quartic.regular.unique
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular.unique
+
+#check PolynomialEigenfunctionZeros.Quartic.invSum
+#print PolynomialEigenfunctionZeros.Quartic.invSum
+#print axioms PolynomialEigenfunctionZeros.Quartic.invSum
+
+#check PolynomialEigenfunctionZeros.Quartic.product_jets
+#print PolynomialEigenfunctionZeros.Quartic.product_jets
+#print axioms PolynomialEigenfunctionZeros.Quartic.product_jets
+
+#check PolynomialEigenfunctionZeros.Quartic.slope
+#print PolynomialEigenfunctionZeros.Quartic.slope
+#print axioms PolynomialEigenfunctionZeros.Quartic.slope
+
+#check PolynomialEigenfunctionZeros.Quartic.moment
+#print PolynomialEigenfunctionZeros.Quartic.moment
+#print axioms PolynomialEigenfunctionZeros.Quartic.moment
+
+#check PolynomialEigenfunctionZeros.Quartic.moment_sum
+#print PolynomialEigenfunctionZeros.Quartic.moment_sum
+#print axioms PolynomialEigenfunctionZeros.Quartic.moment_sum
+
+#check PolynomialEigenfunctionZeros.Quartic.slope_sum
+#print PolynomialEigenfunctionZeros.Quartic.slope_sum
+#print axioms PolynomialEigenfunctionZeros.Quartic.slope_sum
+
+#check PolynomialEigenfunctionZeros.Quartic.root_equation
+#print PolynomialEigenfunctionZeros.Quartic.root_equation
+#print axioms PolynomialEigenfunctionZeros.Quartic.root_equation
+
+#check PolynomialEigenfunctionZeros.Quartic.origin_first
+#print PolynomialEigenfunctionZeros.Quartic.origin_first
+#print axioms PolynomialEigenfunctionZeros.Quartic.origin_first
+
+#check PolynomialEigenfunctionZeros.Quartic.critical_family
+#print PolynomialEigenfunctionZeros.Quartic.critical_family
+#print axioms PolynomialEigenfunctionZeros.Quartic.critical_family
+
+#check PolynomialEigenfunctionZeros.Quartic.speed
+#print PolynomialEigenfunctionZeros.Quartic.speed
+#print axioms PolynomialEigenfunctionZeros.Quartic.speed
+
+#check PolynomialEigenfunctionZeros.Quartic.firstDx
+#print PolynomialEigenfunctionZeros.Quartic.firstDx
+#print axioms PolynomialEigenfunctionZeros.Quartic.firstDx
+
+#check PolynomialEigenfunctionZeros.Quartic.endpoint_rows
+#print PolynomialEigenfunctionZeros.Quartic.endpoint_rows
+#print axioms PolynomialEigenfunctionZeros.Quartic.endpoint_rows
+
+#check PolynomialEigenfunctionZeros.Quartic.origin_second
+#print PolynomialEigenfunctionZeros.Quartic.origin_second
+#print axioms PolynomialEigenfunctionZeros.Quartic.origin_second
+
+#check PolynomialEigenfunctionZeros.Quartic.bracket
+#print PolynomialEigenfunctionZeros.Quartic.bracket
+#print axioms PolynomialEigenfunctionZeros.Quartic.bracket
+
+#check PolynomialEigenfunctionZeros.Quartic.State.bracket_continuous
+#print PolynomialEigenfunctionZeros.Quartic.State.bracket_continuous
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.bracket_continuous
+
+#check PolynomialEigenfunctionZeros.Quartic.State.bracket_limit
+#print PolynomialEigenfunctionZeros.Quartic.State.bracket_limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.bracket_limit
+
+#check PolynomialEigenfunctionZeros.Quartic.State.bracket_positive
+#print PolynomialEigenfunctionZeros.Quartic.State.bracket_positive
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.bracket_positive
+
+#check PolynomialEigenfunctionZeros.Quartic.positive_product
+#print PolynomialEigenfunctionZeros.Quartic.positive_product
+#print axioms PolynomialEigenfunctionZeros.Quartic.positive_product
+
+#check PolynomialEigenfunctionZeros.Quartic.State.bracket_left
+#print PolynomialEigenfunctionZeros.Quartic.State.bracket_left
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.bracket_left
+
+#check PolynomialEigenfunctionZeros.Quartic.State.bracket_right
+#print PolynomialEigenfunctionZeros.Quartic.State.bracket_right
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.bracket_right
+
+#check PolynomialEigenfunctionZeros.Quartic.State.between
+#print PolynomialEigenfunctionZeros.Quartic.State.between
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.between
+
+#check PolynomialEigenfunctionZeros.Quartic.State.beyond
+#print PolynomialEigenfunctionZeros.Quartic.State.beyond
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.beyond
+
+#check PolynomialEigenfunctionZeros.Quartic.State.nodal_comparison
+#print PolynomialEigenfunctionZeros.Quartic.State.nodal_comparison
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.nodal_comparison
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.real_eval
+#print PolynomialEigenfunctionZeros.Quartic.Sample.real_eval
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.real_eval
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.real_slope
+#print PolynomialEigenfunctionZeros.Quartic.Sample.real_slope
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.real_slope
+
+#check PolynomialEigenfunctionZeros.Quartic.sample_tail
+#print PolynomialEigenfunctionZeros.Quartic.sample_tail
+#print axioms PolynomialEigenfunctionZeros.Quartic.sample_tail
+
+#check PolynomialEigenfunctionZeros.Quartic.flux
+#print PolynomialEigenfunctionZeros.Quartic.flux
+#print axioms PolynomialEigenfunctionZeros.Quartic.flux
+
+#check PolynomialEigenfunctionZeros.Quartic.State
+#print PolynomialEigenfunctionZeros.Quartic.State
+#print axioms PolynomialEigenfunctionZeros.Quartic.State
+
+#check PolynomialEigenfunctionZeros.Quartic.regular.state
+#print PolynomialEigenfunctionZeros.Quartic.regular.state
+#print axioms PolynomialEigenfunctionZeros.Quartic.regular.state
+
+#check PolynomialEigenfunctionZeros.Quartic.State.flux_deriv
+#print PolynomialEigenfunctionZeros.Quartic.State.flux_deriv
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.flux_deriv
+
+#check PolynomialEigenfunctionZeros.Quartic.potential_large
+#print PolynomialEigenfunctionZeros.Quartic.potential_large
+#print axioms PolynomialEigenfunctionZeros.Quartic.potential_large
+
+#check PolynomialEigenfunctionZeros.Quartic.eventual_decrease
+#print PolynomialEigenfunctionZeros.Quartic.eventual_decrease
+#print axioms PolynomialEigenfunctionZeros.Quartic.eventual_decrease
+
+#check PolynomialEigenfunctionZeros.Quartic.State.bounded_flux
+#print PolynomialEigenfunctionZeros.Quartic.State.bounded_flux
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.bounded_flux
+
+#check PolynomialEigenfunctionZeros.Quartic.State.decay
+#print PolynomialEigenfunctionZeros.Quartic.State.decay
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.decay
+
+#check PolynomialEigenfunctionZeros.Quartic.State.flux_product
+#print PolynomialEigenfunctionZeros.Quartic.State.flux_product
+#print axioms PolynomialEigenfunctionZeros.Quartic.State.flux_product
+
+#check PolynomialEigenfunctionZeros.Quartic.Window.direction
+#print PolynomialEigenfunctionZeros.Quartic.Window.direction
+#print axioms PolynomialEigenfunctionZeros.Quartic.Window.direction
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.eval_zero
+#print PolynomialEigenfunctionZeros.Quartic.Sample.eval_zero
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.eval_zero
+
+#check PolynomialEigenfunctionZeros.Quartic.Tracks
+#print PolynomialEigenfunctionZeros.Quartic.Tracks
+#print axioms PolynomialEigenfunctionZeros.Quartic.Tracks
+
+#check PolynomialEigenfunctionZeros.Quartic.Tracks.limit
+#print PolynomialEigenfunctionZeros.Quartic.Tracks.limit
+#print axioms PolynomialEigenfunctionZeros.Quartic.Tracks.limit
+
+#check PolynomialEigenfunctionZeros.Quartic.distance_factor
+#print PolynomialEigenfunctionZeros.Quartic.distance_factor
+#print axioms PolynomialEigenfunctionZeros.Quartic.distance_factor
+
+#check PolynomialEigenfunctionZeros.Quartic.Window.tracks
+#print PolynomialEigenfunctionZeros.Quartic.Window.tracks
+#print axioms PolynomialEigenfunctionZeros.Quartic.Window.tracks
+
+#check PolynomialEigenfunctionZeros.Quartic.critical_tracking
+#print PolynomialEigenfunctionZeros.Quartic.critical_tracking
+#print axioms PolynomialEigenfunctionZeros.Quartic.critical_tracking
+
+#check PolynomialEigenfunctionZeros.Quartic.slope_crossing
+#print PolynomialEigenfunctionZeros.Quartic.slope_crossing
+#print axioms PolynomialEigenfunctionZeros.Quartic.slope_crossing
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.zero_iff
+#print PolynomialEigenfunctionZeros.Quartic.Sample.zero_iff
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.zero_iff
+
+#check PolynomialEigenfunctionZeros.Quartic.Sample.left_zeros
+#print PolynomialEigenfunctionZeros.Quartic.Sample.left_zeros
+#print axioms PolynomialEigenfunctionZeros.Quartic.Sample.left_zeros
+
+#check PolynomialEigenfunctionZeros.Quartic.finite_cap
+#print PolynomialEigenfunctionZeros.Quartic.finite_cap
+#print axioms PolynomialEigenfunctionZeros.Quartic.finite_cap
+
+#check PolynomialEigenfunctionZeros.Quartic.limit_cap
+#print PolynomialEigenfunctionZeros.Quartic.limit_cap
+#print axioms PolynomialEigenfunctionZeros.Quartic.limit_cap
+
+#check PolynomialEigenfunctionZeros.Quartic.many_roots
+#print PolynomialEigenfunctionZeros.Quartic.many_roots
+#print axioms PolynomialEigenfunctionZeros.Quartic.many_roots
+
+#check PolynomialEigenfunctionZeros.Quartic.energy_ceiling
+#print PolynomialEigenfunctionZeros.Quartic.energy_ceiling
+#print axioms PolynomialEigenfunctionZeros.Quartic.energy_ceiling
+
+#check PolynomialEigenfunctionZeros.Quartic.Window
+#print PolynomialEigenfunctionZeros.Quartic.Window
+#print axioms PolynomialEigenfunctionZeros.Quartic.Window
+
+#check PolynomialEigenfunctionZeros.Quartic.Window.unique
+#print PolynomialEigenfunctionZeros.Quartic.Window.unique
+#print axioms PolynomialEigenfunctionZeros.Quartic.Window.unique
+
+#check PolynomialEigenfunctionZeros.Quartic.Window.cap
+#print PolynomialEigenfunctionZeros.Quartic.Window.cap
+#print axioms PolynomialEigenfunctionZeros.Quartic.Window.cap
+
+#check PolynomialEigenfunctionZeros.Quartic.Window.close
+#print PolynomialEigenfunctionZeros.Quartic.Window.close
+#print axioms PolynomialEigenfunctionZeros.Quartic.Window.close
+
+#check PolynomialEigenfunctionZeros.Quartic.Window.track
+#print PolynomialEigenfunctionZeros.Quartic.Window.track
+#print axioms PolynomialEigenfunctionZeros.Quartic.Window.track
+
+#check PolynomialEigenfunctionZeros.mixture_area
+#print PolynomialEigenfunctionZeros.mixture_area
+#print axioms PolynomialEigenfunctionZeros.mixture_area
+
+#check PolynomialEigenfunctionZeros.ramp
+#print PolynomialEigenfunctionZeros.ramp
+#print axioms PolynomialEigenfunctionZeros.ramp
+
+#check PolynomialEigenfunctionZeros.ramp_continuous
+#print PolynomialEigenfunctionZeros.ramp_continuous
+#print axioms PolynomialEigenfunctionZeros.ramp_continuous
+
+#check PolynomialEigenfunctionZeros.ramp_mem
+#print PolynomialEigenfunctionZeros.ramp_mem
+#print axioms PolynomialEigenfunctionZeros.ramp_mem
+
+#check PolynomialEigenfunctionZeros.ramp_one
+#print PolynomialEigenfunctionZeros.ramp_one
+#print axioms PolynomialEigenfunctionZeros.ramp_one
+
+#check PolynomialEigenfunctionZeros.ramp_zero
+#print PolynomialEigenfunctionZeros.ramp_zero
+#print axioms PolynomialEigenfunctionZeros.ramp_zero
+
+#check PolynomialEigenfunctionZeros.ramp_sandwich
+#print PolynomialEigenfunctionZeros.ramp_sandwich
+#print axioms PolynomialEigenfunctionZeros.ramp_sandwich
+
+#check PolynomialEigenfunctionZeros.scaled_monotone
+#print PolynomialEigenfunctionZeros.scaled_monotone
+#print axioms PolynomialEigenfunctionZeros.scaled_monotone
+
+#check PolynomialEigenfunctionZeros.rank_sum
+#print PolynomialEigenfunctionZeros.rank_sum
+#print axioms PolynomialEigenfunctionZeros.rank_sum
+
+#check PolynomialEigenfunctionZeros.rank_lower
+#print PolynomialEigenfunctionZeros.rank_lower
+#print axioms PolynomialEigenfunctionZeros.rank_lower
+
+#check PolynomialEigenfunctionZeros.rank_upper
+#print PolynomialEigenfunctionZeros.rank_upper
+#print axioms PolynomialEigenfunctionZeros.rank_upper
+
+#check PolynomialEigenfunctionZeros.RealLaw
+#print PolynomialEigenfunctionZeros.RealLaw
+#print axioms PolynomialEigenfunctionZeros.RealLaw
+
+#check PolynomialEigenfunctionZeros.cauchy
+#print PolynomialEigenfunctionZeros.cauchy
+#print axioms PolynomialEigenfunctionZeros.cauchy
+
+#check PolynomialEigenfunctionZeros.realSolves
+#print PolynomialEigenfunctionZeros.realSolves
+#print axioms PolynomialEigenfunctionZeros.realSolves
+
+#check PolynomialEigenfunctionZeros.release
+#print PolynomialEigenfunctionZeros.release
+#print axioms PolynomialEigenfunctionZeros.release
+
+#check PolynomialEigenfunctionZeros.compress
+#print PolynomialEigenfunctionZeros.compress
+#print axioms PolynomialEigenfunctionZeros.compress
+
+#check PolynomialEigenfunctionZeros.compress_continuous
+#print PolynomialEigenfunctionZeros.compress_continuous
+#print axioms PolynomialEigenfunctionZeros.compress_continuous
+
+#check PolynomialEigenfunctionZeros.finite_ae
+#print PolynomialEigenfunctionZeros.finite_ae
+#print axioms PolynomialEigenfunctionZeros.finite_ae
+
+#check PolynomialEigenfunctionZeros.release_solves
+#print PolynomialEigenfunctionZeros.release_solves
+#print axioms PolynomialEigenfunctionZeros.release_solves
+
+#check PolynomialEigenfunctionZeros.compress_solves
+#print PolynomialEigenfunctionZeros.compress_solves
+#print axioms PolynomialEigenfunctionZeros.compress_solves
+
+#check PolynomialEigenfunctionZeros.release_compress
+#print PolynomialEigenfunctionZeros.release_compress
+#print axioms PolynomialEigenfunctionZeros.release_compress
+
+#check PolynomialEigenfunctionZeros.real_unique
+#print PolynomialEigenfunctionZeros.real_unique
+#print axioms PolynomialEigenfunctionZeros.real_unique
+
+#check PolynomialEigenfunctionZeros.release_tendsto
+#print PolynomialEigenfunctionZeros.release_tendsto
+#print axioms PolynomialEigenfunctionZeros.release_tendsto
+
+#check PolynomialEigenfunctionZeros.release_packed
+#print PolynomialEigenfunctionZeros.release_packed
+#print axioms PolynomialEigenfunctionZeros.release_packed
+
+#check PolynomialEigenfunctionZeros.location_all
+#print PolynomialEigenfunctionZeros.location_all
+#print axioms PolynomialEigenfunctionZeros.location_all
+
+#check PolynomialEigenfunctionZeros.locatedY
+#print PolynomialEigenfunctionZeros.locatedY
+#print axioms PolynomialEigenfunctionZeros.locatedY
+
+#check PolynomialEigenfunctionZeros.translate_location
+#print PolynomialEigenfunctionZeros.translate_location
+#print axioms PolynomialEigenfunctionZeros.translate_location
+
+#check PolynomialEigenfunctionZeros.ordered_locations
+#print PolynomialEigenfunctionZeros.ordered_locations
+#print axioms PolynomialEigenfunctionZeros.ordered_locations
+
+#check PolynomialEigenfunctionZeros.increment
+#print PolynomialEigenfunctionZeros.increment
+#print axioms PolynomialEigenfunctionZeros.increment
+
+#check PolynomialEigenfunctionZeros.increment_limit
+#print PolynomialEigenfunctionZeros.increment_limit
+#print axioms PolynomialEigenfunctionZeros.increment_limit
+
+#check PolynomialEigenfunctionZeros.increment_ne
+#print PolynomialEigenfunctionZeros.increment_ne
+#print axioms PolynomialEigenfunctionZeros.increment_ne
+
+#check PolynomialEigenfunctionZeros.increment_away
+#print PolynomialEigenfunctionZeros.increment_away
+#print axioms PolynomialEigenfunctionZeros.increment_away
+
+#check PolynomialEigenfunctionZeros.residue_bound
+#print PolynomialEigenfunctionZeros.residue_bound
+#print axioms PolynomialEigenfunctionZeros.residue_bound
+
+#check PolynomialEigenfunctionZeros.residue_limit
+#print PolynomialEigenfunctionZeros.residue_limit
+#print axioms PolynomialEigenfunctionZeros.residue_limit
+
+#check PolynomialEigenfunctionZeros.testResidue
+#print PolynomialEigenfunctionZeros.testResidue
+#print axioms PolynomialEigenfunctionZeros.testResidue
+
+#check PolynomialEigenfunctionZeros.leftResidue
+#print PolynomialEigenfunctionZeros.leftResidue
+#print axioms PolynomialEigenfunctionZeros.leftResidue
+
+#check PolynomialEigenfunctionZeros.middleResidue
+#print PolynomialEigenfunctionZeros.middleResidue
+#print axioms PolynomialEigenfunctionZeros.middleResidue
+
+#check PolynomialEigenfunctionZeros.test_identity
+#print PolynomialEigenfunctionZeros.test_identity
+#print axioms PolynomialEigenfunctionZeros.test_identity
+
+#check PolynomialEigenfunctionZeros.left_identity
+#print PolynomialEigenfunctionZeros.left_identity
+#print axioms PolynomialEigenfunctionZeros.left_identity
+
+#check PolynomialEigenfunctionZeros.middle_identity
+#print PolynomialEigenfunctionZeros.middle_identity
+#print axioms PolynomialEigenfunctionZeros.middle_identity
+
+#check PolynomialEigenfunctionZeros.residue_vanish
+#print PolynomialEigenfunctionZeros.residue_vanish
+#print axioms PolynomialEigenfunctionZeros.residue_vanish
+
+#check PolynomialEigenfunctionZeros.atomless
+#print PolynomialEigenfunctionZeros.atomless
+#print axioms PolynomialEigenfunctionZeros.atomless
+
+#check PolynomialEigenfunctionZeros.node
+#print PolynomialEigenfunctionZeros.node
+#print axioms PolynomialEigenfunctionZeros.node
+
+#check PolynomialEigenfunctionZeros.mean
+#print PolynomialEigenfunctionZeros.mean
+#print axioms PolynomialEigenfunctionZeros.mean
+
+#check PolynomialEigenfunctionZeros.node_gap
+#print PolynomialEigenfunctionZeros.node_gap
+#print axioms PolynomialEigenfunctionZeros.node_gap
+
+#check PolynomialEigenfunctionZeros.node_mono
+#print PolynomialEigenfunctionZeros.node_mono
+#print axioms PolynomialEigenfunctionZeros.node_mono
+
+#check PolynomialEigenfunctionZeros.site_in_cell
+#print PolynomialEigenfunctionZeros.site_in_cell
+#print axioms PolynomialEigenfunctionZeros.site_in_cell
+
+#check PolynomialEigenfunctionZeros.sum_cells
+#print PolynomialEigenfunctionZeros.sum_cells
+#print axioms PolynomialEigenfunctionZeros.sum_cells
+
+#check PolynomialEigenfunctionZeros.cell_error
+#print PolynomialEigenfunctionZeros.cell_error
+#print axioms PolynomialEigenfunctionZeros.cell_error
+
+#check PolynomialEigenfunctionZeros.cell_limit
+#print PolynomialEigenfunctionZeros.cell_limit
+#print axioms PolynomialEigenfunctionZeros.cell_limit
+
+#check PolynomialEigenfunctionZeros.moving_average
+#print PolynomialEigenfunctionZeros.moving_average
+#print axioms PolynomialEigenfunctionZeros.moving_average
+
+#check PolynomialEigenfunctionZeros.trace_limit
+#print PolynomialEigenfunctionZeros.trace_limit
+#print axioms PolynomialEigenfunctionZeros.trace_limit
+
+#check PolynomialEigenfunctionZeros.full_factorization
+#print PolynomialEigenfunctionZeros.full_factorization
+#print axioms PolynomialEigenfunctionZeros.full_factorization
+
+#check PolynomialEigenfunctionZeros.enumerate_roots
+#print PolynomialEigenfunctionZeros.enumerate_roots
+#print axioms PolynomialEigenfunctionZeros.enumerate_roots
+
+#check PolynomialEigenfunctionZeros.lift_roots
+#print PolynomialEigenfunctionZeros.lift_roots
+#print axioms PolynomialEigenfunctionZeros.lift_roots
+
+#check PolynomialEigenfunctionZeros.lowerBack
+#print PolynomialEigenfunctionZeros.lowerBack
+#print axioms PolynomialEigenfunctionZeros.lowerBack
+
+#check PolynomialEigenfunctionZeros.upperBack
+#print PolynomialEigenfunctionZeros.upperBack
+#print axioms PolynomialEigenfunctionZeros.upperBack
+
+#check PolynomialEigenfunctionZeros.row_eq
+#print PolynomialEigenfunctionZeros.row_eq
+#print axioms PolynomialEigenfunctionZeros.row_eq
+
+#check PolynomialEigenfunctionZeros.reverse_row_eq
+#print PolynomialEigenfunctionZeros.reverse_row_eq
+#print axioms PolynomialEigenfunctionZeros.reverse_row_eq
+
+#check PolynomialEigenfunctionZeros.inner_rec_all
+#print PolynomialEigenfunctionZeros.inner_rec_all
+#print axioms PolynomialEigenfunctionZeros.inner_rec_all
+
+#check PolynomialEigenfunctionZeros.outer_rec_all
+#print PolynomialEigenfunctionZeros.outer_rec_all
+#print axioms PolynomialEigenfunctionZeros.outer_rec_all
+
+#check PolynomialEigenfunctionZeros.profile_const_nonzero
+#print PolynomialEigenfunctionZeros.profile_const_nonzero
+#print axioms PolynomialEigenfunctionZeros.profile_const_nonzero
+
+#check PolynomialEigenfunctionZeros.entry
+#print PolynomialEigenfunctionZeros.entry
+#print axioms PolynomialEigenfunctionZeros.entry
+
+#check PolynomialEigenfunctionZeros.sym
+#print PolynomialEigenfunctionZeros.sym
+#print axioms PolynomialEigenfunctionZeros.sym
+
+#check PolynomialEigenfunctionZeros.scaledJac
+#print PolynomialEigenfunctionZeros.scaledJac
+#print axioms PolynomialEigenfunctionZeros.scaledJac
+
+#check PolynomialEigenfunctionZeros.off
+#print PolynomialEigenfunctionZeros.off
+#print axioms PolynomialEigenfunctionZeros.off
+
+#check PolynomialEigenfunctionZeros.diagonalEntry
+#print PolynomialEigenfunctionZeros.diagonalEntry
+#print axioms PolynomialEigenfunctionZeros.diagonalEntry
+
+#check PolynomialEigenfunctionZeros.prev
+#print PolynomialEigenfunctionZeros.prev
+#print axioms PolynomialEigenfunctionZeros.prev
+
+#check PolynomialEigenfunctionZeros.nextSite
+#print PolynomialEigenfunctionZeros.nextSite
+#print axioms PolynomialEigenfunctionZeros.nextSite
+
+#check PolynomialEigenfunctionZeros.entry_zero
+#print PolynomialEigenfunctionZeros.entry_zero
+#print axioms PolynomialEigenfunctionZeros.entry_zero
+
+#check PolynomialEigenfunctionZeros.entry_last
+#print PolynomialEigenfunctionZeros.entry_last
+#print axioms PolynomialEigenfunctionZeros.entry_last
+
+#check PolynomialEigenfunctionZeros.fiveDescent_specialize
+#print PolynomialEigenfunctionZeros.fiveDescent_specialize
+#print axioms PolynomialEigenfunctionZeros.fiveDescent_specialize
+
+#check PolynomialEigenfunctionZeros.fiveMatrix_specialize
+#print PolynomialEigenfunctionZeros.fiveMatrix_specialize
+#print axioms PolynomialEigenfunctionZeros.fiveMatrix_specialize
+
+#check PolynomialEigenfunctionZeros.sym_charpoly
+#print PolynomialEigenfunctionZeros.sym_charpoly
+#print axioms PolynomialEigenfunctionZeros.sym_charpoly
+
+#check PolynomialEigenfunctionZeros.sym_action
+#print PolynomialEigenfunctionZeros.sym_action
+#print axioms PolynomialEigenfunctionZeros.sym_action
+
+#check PolynomialEigenfunctionZeros.scaled_action
+#print PolynomialEigenfunctionZeros.scaled_action
+#print axioms PolynomialEigenfunctionZeros.scaled_action
+
+#check PolynomialEigenfunctionZeros.off_nonneg
+#print PolynomialEigenfunctionZeros.off_nonneg
+#print axioms PolynomialEigenfunctionZeros.off_nonneg
+
+#check PolynomialEigenfunctionZeros.scaled_eigenvector
+#print PolynomialEigenfunctionZeros.scaled_eigenvector
+#print axioms PolynomialEigenfunctionZeros.scaled_eigenvector
+
+#check PolynomialEigenfunctionZeros.row_bound
+#print PolynomialEigenfunctionZeros.row_bound
+#print axioms PolynomialEigenfunctionZeros.row_bound
+
+#check PolynomialEigenfunctionZeros.diagonalScale
+#print PolynomialEigenfunctionZeros.diagonalScale
+#print axioms PolynomialEigenfunctionZeros.diagonalScale
+
+#check PolynomialEigenfunctionZeros.squareScale
+#print PolynomialEigenfunctionZeros.squareScale
+#print axioms PolynomialEigenfunctionZeros.squareScale
+
+#check PolynomialEigenfunctionZeros.diagonal_scaled
+#print PolynomialEigenfunctionZeros.diagonal_scaled
+#print axioms PolynomialEigenfunctionZeros.diagonal_scaled
+
+#check PolynomialEigenfunctionZeros.square_scaled
+#print PolynomialEigenfunctionZeros.square_scaled
+#print axioms PolynomialEigenfunctionZeros.square_scaled
+
+#check PolynomialEigenfunctionZeros.moving_entries
+#print PolynomialEigenfunctionZeros.moving_entries
+#print axioms PolynomialEigenfunctionZeros.moving_entries
+
+#check PolynomialEigenfunctionZeros.negative_rising
+#print PolynomialEigenfunctionZeros.negative_rising
+#print axioms PolynomialEigenfunctionZeros.negative_rising
+
+#check PolynomialEigenfunctionZeros.negative_rising_ratio
+#print PolynomialEigenfunctionZeros.negative_rising_ratio
+#print axioms PolynomialEigenfunctionZeros.negative_rising_ratio
+
+#check PolynomialEigenfunctionZeros.terminatingTerm
+#print PolynomialEigenfunctionZeros.terminatingTerm
+#print axioms PolynomialEigenfunctionZeros.terminatingTerm
+
+#check PolynomialEigenfunctionZeros.terminatingSeries
+#print PolynomialEigenfunctionZeros.terminatingSeries
+#print axioms PolynomialEigenfunctionZeros.terminatingSeries
+
+#check PolynomialEigenfunctionZeros.terminating_zero
+#print PolynomialEigenfunctionZeros.terminating_zero
+#print axioms PolynomialEigenfunctionZeros.terminating_zero
+
+#check PolynomialEigenfunctionZeros.terminating_coeff
+#print PolynomialEigenfunctionZeros.terminating_coeff
+#print axioms PolynomialEigenfunctionZeros.terminating_coeff
+
+#check PolynomialEigenfunctionZeros.profile_terminating
+#print PolynomialEigenfunctionZeros.profile_terminating
+#print axioms PolynomialEigenfunctionZeros.profile_terminating
+
+#check PolynomialEigenfunctionZeros.series_limits
+#print PolynomialEigenfunctionZeros.series_limits
+#print axioms PolynomialEigenfunctionZeros.series_limits
+
+#check PolynomialEigenfunctionZeros.diagonal_shifted
+#print PolynomialEigenfunctionZeros.diagonal_shifted
+#print axioms PolynomialEigenfunctionZeros.diagonal_shifted
+
+#check PolynomialEigenfunctionZeros.square_shifted
+#print PolynomialEigenfunctionZeros.square_shifted
+#print axioms PolynomialEigenfunctionZeros.square_shifted
+
+#check PolynomialEigenfunctionZeros.moving_shift
+#print PolynomialEigenfunctionZeros.moving_shift
+#print axioms PolynomialEigenfunctionZeros.moving_shift
+
+#check PolynomialEigenfunctionZeros.jacobi_shift_limit
+#print PolynomialEigenfunctionZeros.jacobi_shift_limit
+#print axioms PolynomialEigenfunctionZeros.jacobi_shift_limit
+
+#check PolynomialEigenfunctionZeros.PreservesRealZeros
+#print PolynomialEigenfunctionZeros.PreservesRealZeros
+#print axioms PolynomialEigenfunctionZeros.PreservesRealZeros
+
+#check PolynomialEigenfunctionZeros.CommonSignTheorem
+#print PolynomialEigenfunctionZeros.CommonSignTheorem
+#print axioms PolynomialEigenfunctionZeros.CommonSignTheorem
+
+#check PolynomialEigenfunctionZeros.opposite_degrees
+#print PolynomialEigenfunctionZeros.opposite_degrees
+#print axioms PolynomialEigenfunctionZeros.opposite_degrees
+
+#check PolynomialEigenfunctionZeros.opposite_signs
+#print PolynomialEigenfunctionZeros.opposite_signs
+#print axioms PolynomialEigenfunctionZeros.opposite_signs
+
+#check PolynomialEigenfunctionZeros.from_common_sign
+#print PolynomialEigenfunctionZeros.from_common_sign
+#print axioms PolynomialEigenfunctionZeros.from_common_sign
+
+#check PolynomialEigenfunctionZeros.not_preserving
+#print PolynomialEigenfunctionZeros.not_preserving
+#print axioms PolynomialEigenfunctionZeros.not_preserving
+
+#check PolynomialEigenfunctionZeros.Observation
+#print PolynomialEigenfunctionZeros.Observation
+#print axioms PolynomialEigenfunctionZeros.Observation
+
+#check PolynomialEigenfunctionZeros.observation_exists
+#print PolynomialEigenfunctionZeros.observation_exists
+#print axioms PolynomialEigenfunctionZeros.observation_exists
+
+#check PolynomialEigenfunctionZeros.slots_card
+#print PolynomialEigenfunctionZeros.slots_card
+#print axioms PolynomialEigenfunctionZeros.slots_card
+
+#check PolynomialEigenfunctionZeros.packed
+#print PolynomialEigenfunctionZeros.packed
+#print axioms PolynomialEigenfunctionZeros.packed
+
+#check PolynomialEigenfunctionZeros.zeros
+#print PolynomialEigenfunctionZeros.zeros
+#print axioms PolynomialEigenfunctionZeros.zeros
+
+#check PolynomialEigenfunctionZeros.equation_packed
+#print PolynomialEigenfunctionZeros.equation_packed
+#print axioms PolynomialEigenfunctionZeros.equation_packed
+
+#check PolynomialEigenfunctionZeros.solves
+#print PolynomialEigenfunctionZeros.solves
+#print axioms PolynomialEigenfunctionZeros.solves
+
+#check PolynomialEigenfunctionZeros.reciprocal_growth
+#print PolynomialEigenfunctionZeros.reciprocal_growth
+#print axioms PolynomialEigenfunctionZeros.reciprocal_growth
+
+#check PolynomialEigenfunctionZeros.parity_small
+#print PolynomialEigenfunctionZeros.parity_small
+#print axioms PolynomialEigenfunctionZeros.parity_small
+
+#check PolynomialEigenfunctionZeros.solves_of_limit
+#print PolynomialEigenfunctionZeros.solves_of_limit
+#print axioms PolynomialEigenfunctionZeros.solves_of_limit
+
+#check PolynomialEigenfunctionZeros.rectangle
+#print PolynomialEigenfunctionZeros.rectangle
+#print axioms PolynomialEigenfunctionZeros.rectangle
+
+#check PolynomialEigenfunctionZeros.area
+#print PolynomialEigenfunctionZeros.area
+#print axioms PolynomialEigenfunctionZeros.area
+
+#check PolynomialEigenfunctionZeros.chart
+#print PolynomialEigenfunctionZeros.chart
+#print axioms PolynomialEigenfunctionZeros.chart
+
+#check PolynomialEigenfunctionZeros.rectangle_open
+#print PolynomialEigenfunctionZeros.rectangle_open
+#print axioms PolynomialEigenfunctionZeros.rectangle_open
+
+#check PolynomialEigenfunctionZeros.area_univ
+#print PolynomialEigenfunctionZeros.area_univ
+#print axioms PolynomialEigenfunctionZeros.area_univ
+
+#check PolynomialEigenfunctionZeros.area_finite
+#print PolynomialEigenfunctionZeros.area_finite
+#print axioms PolynomialEigenfunctionZeros.area_finite
+
+#check PolynomialEigenfunctionZeros.chart_continuous
+#print PolynomialEigenfunctionZeros.chart_continuous
+#print axioms PolynomialEigenfunctionZeros.chart_continuous
+
+#check PolynomialEigenfunctionZeros.chart_mem
+#print PolynomialEigenfunctionZeros.chart_mem
+#print axioms PolynomialEigenfunctionZeros.chart_mem
+
+#check PolynomialEigenfunctionZeros.level_null
+#print PolynomialEigenfunctionZeros.level_null
+#print axioms PolynomialEigenfunctionZeros.level_null
+
+#check PolynomialEigenfunctionZeros.open_band
+#print PolynomialEigenfunctionZeros.open_band
+#print axioms PolynomialEigenfunctionZeros.open_band
+
+#check PolynomialEigenfunctionZeros.strip_positive
+#print PolynomialEigenfunctionZeros.strip_positive
+#print axioms PolynomialEigenfunctionZeros.strip_positive
+
+#check PolynomialEigenfunctionZeros.branch_right_limit
+#print PolynomialEigenfunctionZeros.branch_right_limit
+#print axioms PolynomialEigenfunctionZeros.branch_right_limit
+
+#check PolynomialEigenfunctionZeros.momentKernel
+#print PolynomialEigenfunctionZeros.momentKernel
+#print axioms PolynomialEigenfunctionZeros.momentKernel
+
+#check PolynomialEigenfunctionZeros.momentTransform
+#print PolynomialEigenfunctionZeros.momentTransform
+#print axioms PolynomialEigenfunctionZeros.momentTransform
+
+#check PolynomialEigenfunctionZeros.momentKernel_denom
+#print PolynomialEigenfunctionZeros.momentKernel_denom
+#print axioms PolynomialEigenfunctionZeros.momentKernel_denom
+
+#check PolynomialEigenfunctionZeros.momentKernel_continuous
+#print PolynomialEigenfunctionZeros.momentKernel_continuous
+#print axioms PolynomialEigenfunctionZeros.momentKernel_continuous
+
+#check PolynomialEigenfunctionZeros.momentKernel_bound
+#print PolynomialEigenfunctionZeros.momentKernel_bound
+#print axioms PolynomialEigenfunctionZeros.momentKernel_bound
+
+#check PolynomialEigenfunctionZeros.momentTransform_zero
+#print PolynomialEigenfunctionZeros.momentTransform_zero
+#print axioms PolynomialEigenfunctionZeros.momentTransform_zero
+
+#check PolynomialEigenfunctionZeros.momentTransform_step
+#print PolynomialEigenfunctionZeros.momentTransform_step
+#print axioms PolynomialEigenfunctionZeros.momentTransform_step
+
+#check PolynomialEigenfunctionZeros.momentTransform_limit
+#print PolynomialEigenfunctionZeros.momentTransform_limit
+#print axioms PolynomialEigenfunctionZeros.momentTransform_limit
+
+#check PolynomialEigenfunctionZeros.momentTransform_quotient
+#print PolynomialEigenfunctionZeros.momentTransform_quotient
+#print axioms PolynomialEigenfunctionZeros.momentTransform_quotient
+
+#check PolynomialEigenfunctionZeros.momentTransform_first
+#print PolynomialEigenfunctionZeros.momentTransform_first
+#print axioms PolynomialEigenfunctionZeros.momentTransform_first
+
+#check PolynomialEigenfunctionZeros.branch_recovery_limit
+#print PolynomialEigenfunctionZeros.branch_recovery_limit
+#print axioms PolynomialEigenfunctionZeros.branch_recovery_limit
+
+#check PolynomialEigenfunctionZeros.uniform_sites_angles
+#print PolynomialEigenfunctionZeros.uniform_sites_angles
+#print axioms PolynomialEigenfunctionZeros.uniform_sites_angles
+
+#check PolynomialEigenfunctionZeros.uniform_propagation
+#print PolynomialEigenfunctionZeros.uniform_propagation
+#print axioms PolynomialEigenfunctionZeros.uniform_propagation
+
+#check PolynomialEigenfunctionZeros.waveRemainder
+#print PolynomialEigenfunctionZeros.waveRemainder
+#print axioms PolynomialEigenfunctionZeros.waveRemainder
+
+#check PolynomialEigenfunctionZeros.uniform_remainder
+#print PolynomialEigenfunctionZeros.uniform_remainder
+#print axioms PolynomialEigenfunctionZeros.uniform_remainder
+
+#check PolynomialEigenfunctionZeros.uniform_diagonals
+#print PolynomialEigenfunctionZeros.uniform_diagonals
+#print axioms PolynomialEigenfunctionZeros.uniform_diagonals
+
+#check PolynomialEigenfunctionZeros.vertical
+#print PolynomialEigenfunctionZeros.vertical
+#print axioms PolynomialEigenfunctionZeros.vertical
+
+#check PolynomialEigenfunctionZeros.vertical_step
+#print PolynomialEigenfunctionZeros.vertical_step
+#print axioms PolynomialEigenfunctionZeros.vertical_step
+
+#check PolynomialEigenfunctionZeros.vertical_ne
+#print PolynomialEigenfunctionZeros.vertical_ne
+#print axioms PolynomialEigenfunctionZeros.vertical_ne
+
+#check PolynomialEigenfunctionZeros.vertical_limit
+#print PolynomialEigenfunctionZeros.vertical_limit
+#print axioms PolynomialEigenfunctionZeros.vertical_limit
+
+#check PolynomialEigenfunctionZeros.vertical_residue_bound
+#print PolynomialEigenfunctionZeros.vertical_residue_bound
+#print axioms PolynomialEigenfunctionZeros.vertical_residue_bound
+
+#check PolynomialEigenfunctionZeros.vertical_residue_limit
+#print PolynomialEigenfunctionZeros.vertical_residue_limit
+#print axioms PolynomialEigenfunctionZeros.vertical_residue_limit
+
+#check PolynomialEigenfunctionZeros.symbol
+#print PolynomialEigenfunctionZeros.symbol
+#print axioms PolynomialEigenfunctionZeros.symbol
+
+#check PolynomialEigenfunctionZeros.phase
+#print PolynomialEigenfunctionZeros.phase
+#print axioms PolynomialEigenfunctionZeros.phase
+
+#check PolynomialEigenfunctionZeros.wave
+#print PolynomialEigenfunctionZeros.wave
+#print axioms PolynomialEigenfunctionZeros.wave
+
+#check PolynomialEigenfunctionZeros.defect
+#print PolynomialEigenfunctionZeros.defect
+#print axioms PolynomialEigenfunctionZeros.defect
+
+#check PolynomialEigenfunctionZeros.left_wave
+#print PolynomialEigenfunctionZeros.left_wave
+#print axioms PolynomialEigenfunctionZeros.left_wave
+
+#check PolynomialEigenfunctionZeros.right_wave
+#print PolynomialEigenfunctionZeros.right_wave
+#print axioms PolynomialEigenfunctionZeros.right_wave
+
+#check PolynomialEigenfunctionZeros.defect_step
+#print PolynomialEigenfunctionZeros.defect_step
+#print axioms PolynomialEigenfunctionZeros.defect_step
+
+#check PolynomialEigenfunctionZeros.adjacent_site
+#print PolynomialEigenfunctionZeros.adjacent_site
+#print axioms PolynomialEigenfunctionZeros.adjacent_site
+
+#check PolynomialEigenfunctionZeros.zero_cos
+#print PolynomialEigenfunctionZeros.zero_cos
+#print axioms PolynomialEigenfunctionZeros.zero_cos
+
+#check PolynomialEigenfunctionZeros.symbol_continuous
+#print PolynomialEigenfunctionZeros.symbol_continuous
+#print axioms PolynomialEigenfunctionZeros.symbol_continuous
+
+#check PolynomialEigenfunctionZeros.propagation
+#print PolynomialEigenfunctionZeros.propagation
+#print axioms PolynomialEigenfunctionZeros.propagation
+
+#check PolynomialEigenfunctionZeros.wave_limit
+#print PolynomialEigenfunctionZeros.wave_limit
+#print axioms PolynomialEigenfunctionZeros.wave_limit
+
+#check PolynomialEigenfunctionZeros.angular
+#print PolynomialEigenfunctionZeros.angular
+#print axioms PolynomialEigenfunctionZeros.angular
+
+#check PolynomialEigenfunctionZeros.symbol_range
+#print PolynomialEigenfunctionZeros.symbol_range
+#print axioms PolynomialEigenfunctionZeros.symbol_range
+
+#check PolynomialEigenfunctionZeros.symbol_slice
+#print PolynomialEigenfunctionZeros.symbol_slice
+#print axioms PolynomialEigenfunctionZeros.symbol_slice
+
+#check PolynomialEigenfunctionZeros.angular_continuous
+#print PolynomialEigenfunctionZeros.angular_continuous
+#print axioms PolynomialEigenfunctionZeros.angular_continuous
+
+#check PolynomialEigenfunctionZeros.angular_add
+#print PolynomialEigenfunctionZeros.angular_add
+#print axioms PolynomialEigenfunctionZeros.angular_add
+
+#check PolynomialEigenfunctionZeros.mixture_add
+#print PolynomialEigenfunctionZeros.mixture_add
+#print axioms PolynomialEigenfunctionZeros.mixture_add
+
+#check PolynomialEigenfunctionZeros.mixture_smul
+#print PolynomialEigenfunctionZeros.mixture_smul
+#print axioms PolynomialEigenfunctionZeros.mixture_smul
+
+#check PolynomialEigenfunctionZeros.mixture_bound
+#print PolynomialEigenfunctionZeros.mixture_bound
+#print axioms PolynomialEigenfunctionZeros.mixture_bound
+
+#check PolynomialEigenfunctionZeros.empirical_add
+#print PolynomialEigenfunctionZeros.empirical_add
+#print axioms PolynomialEigenfunctionZeros.empirical_add
+
+#check PolynomialEigenfunctionZeros.empirical_smul
+#print PolynomialEigenfunctionZeros.empirical_smul
+#print axioms PolynomialEigenfunctionZeros.empirical_smul
+
+#check PolynomialEigenfunctionZeros.empirical_bound
+#print PolynomialEigenfunctionZeros.empirical_bound
+#print axioms PolynomialEigenfunctionZeros.empirical_bound
+
+#check PolynomialEigenfunctionZeros.polynomial_test
+#print PolynomialEigenfunctionZeros.polynomial_test
+#print axioms PolynomialEigenfunctionZeros.polynomial_test
+
+#check PolynomialEigenfunctionZeros.spectral_weak
+#print PolynomialEigenfunctionZeros.spectral_weak
+#print axioms PolynomialEigenfunctionZeros.spectral_weak
+
+#check PolynomialEigenfunctionZeros.positiveRoots
+#print PolynomialEigenfunctionZeros.positiveRoots
+#print axioms PolynomialEigenfunctionZeros.positiveRoots
+
+#check PolynomialEigenfunctionZeros.positiveRoots_mem
+#print PolynomialEigenfunctionZeros.positiveRoots_mem
+#print axioms PolynomialEigenfunctionZeros.positiveRoots_mem
+
+#check PolynomialEigenfunctionZeros.positiveRoots_le
+#print PolynomialEigenfunctionZeros.positiveRoots_le
+#print axioms PolynomialEigenfunctionZeros.positiveRoots_le
+
+#check PolynomialEigenfunctionZeros.weighted
+#print PolynomialEigenfunctionZeros.weighted
+#print axioms PolynomialEigenfunctionZeros.weighted
+
+#check PolynomialEigenfunctionZeros.continuous_weighted
+#print PolynomialEigenfunctionZeros.continuous_weighted
+#print axioms PolynomialEigenfunctionZeros.continuous_weighted
+
+#check PolynomialEigenfunctionZeros.weighted_decay
+#print PolynomialEigenfunctionZeros.weighted_decay
+#print axioms PolynomialEigenfunctionZeros.weighted_decay
+
+#check PolynomialEigenfunctionZeros.weighted_count
+#print PolynomialEigenfunctionZeros.weighted_count
+#print axioms PolynomialEigenfunctionZeros.weighted_count
+
+#check PolynomialEigenfunctionZeros.interval_masses
+#print PolynomialEigenfunctionZeros.interval_masses
+#print axioms PolynomialEigenfunctionZeros.interval_masses
+
+#check PolynomialEigenfunctionZeros.compact_convergence
+#print PolynomialEigenfunctionZeros.compact_convergence
+#print axioms PolynomialEigenfunctionZeros.compact_convergence
+
+#check PolynomialEigenfunctionZeros.mass_limit
+#print PolynomialEigenfunctionZeros.mass_limit
+#print axioms PolynomialEigenfunctionZeros.mass_limit
+
+#check PolynomialEigenfunctionZeros.joint_limit
+#print PolynomialEigenfunctionZeros.joint_limit
+#print axioms PolynomialEigenfunctionZeros.joint_limit
+
+#check PolynomialEigenfunctionZeros.spectral_and_zero_limit
+#print PolynomialEigenfunctionZeros.spectral_and_zero_limit
+#print axioms PolynomialEigenfunctionZeros.spectral_and_zero_limit
