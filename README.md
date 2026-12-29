@@ -2,10 +2,11 @@
 
 YURI ODAGIRI
 
-A third-order differential operator preserves the polynomials of degree
-at most D. In increasing spectral order, starting at zero, eigenpolynomial
-j has j simple zeros in (0,4) and D−j in (4,∞). We prove a sharp condition
-for this pattern in a five-parameter family.
+For each integer D ≥ 1, a third-order differential operator preserves
+the polynomials of degree at most D. In increasing spectral order,
+starting at zero, eigenpolynomial j has j simple zeros in (0,4)
+and D−j in (4,∞). We prove a sharp condition for this pattern in a
+five-parameter family.
 
 For the operator in equation (1), take D ≥ 1, m > −1 and
 T = t + e(12D+4m+10) + 2(3D+m+1) > 0. When e belongs to {0,1},
@@ -91,9 +92,13 @@ The remaining results are in **PolynomialEigenfunctionZeros.Quartic**.
 
 ## Typesetting
 
-The separate manuscript files are paper/main.tex and paper/main.pdf.
-The source includes both diagrams. In the directory containing main.tex, run
+The manuscript files are paper/main.tex and paper/main.pdf. The TeX
+source includes both diagrams. We used TeX Live 2026, pdfTeX 1.40.29
+and latexmk 4.88. To reproduce the PDF with its timestamp of
+29 December 2026 at 12:00 JST, run these commands in the directory
+containing main.tex.
 
 ~~~sh
-latexmk -pdf -interaction=nonstopmode -halt-on-error main.tex
+export TZ=Asia/Tokyo FORCE_SOURCE_DATE=1 SOURCE_DATE_EPOCH=1798513200
+latexmk -g -pdf -interaction=nonstopmode -halt-on-error main.tex
 ~~~

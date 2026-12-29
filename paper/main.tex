@@ -30,8 +30,8 @@
 \vspace{-1em}
 
 \begin{abstract}
-We study a third-order differential operator on polynomials of degree
-at most \(D\). Within a five-parameter family, a sharp inequality
+For each integer \(D\ge1\) we study a third-order differential
+operator on polynomials of degree at most \(D\). Within a five-parameter family, a sharp inequality
 gives \(D+1\) positive simple eigenvalues with a prescribed zero pattern. In increasing order, starting at \(j=0\),
 the \(j\)-th eigenpolynomial has \(j\) simple zeros in \((0,4)\) and
 \(D-j\) in \((4,\infty)\). We prove this count by locating the zeros
@@ -426,7 +426,8 @@ so its zeros are negative. The minimum ratio of consecutive moduli
 in increasing order, counting multiplicities, is at least that of
 the Laguerre factor. This bound is strictly greater than one even
 when \(p\) has repeated roots. Degrees zero and
-one are immediate. We give a direct proof using Rolle's theorem.
+one are immediate. We now use Rolle's theorem to prove the
+simplicity assertion needed for both profiles.
 
 \begin{lemma}\label{lem:multiplier}
 For \(a>0\) let \(T_a\) divide the coefficient of \(X^k\) by
@@ -703,9 +704,10 @@ for \(\alpha>0\), giving \(T=4\alpha(3D+m+\alpha+1/2)>0\).
 In the next sections \(D\to\infty\), \(m>-1\), \(e\in\{0,1\}\)
 and \(t\) satisfies \eqref{eq:sharp}. We allow signed deformations
 with \(t/D^2\to0\), including \(t=0\). When \(m/D\to\rho\), the limit
-\(\rho\) is nonnegative. In fact arbitrary real \(e,t\) satisfying
-\eqref{eq:sharp} with \(\delta=t+e(12D+4m+10)=o(D^2)\) give exactly the
-same conclusions by replacing \((e,t)\) with \((0,\delta)\).
+\(\rho\) is nonnegative. The distributional and quantile limits in
+Sections~\ref{sec:bands}--\ref{sec:critical} also hold for real \(e,t\)
+satisfying \eqref{eq:sharp} with \(\delta=t+e(12D+4m+10)=o(D^2)\).
+Indeed, replacing \((e,t)\) by \((0,\delta)\) leaves the operator unchanged.
 For \(e=0,1\) the formulas of Lemma~\ref{lem:columns} still apply.
 The signs of the off-diagonal entries in these two bases follow from
 the proof of Theorem~\ref{thm:sharp}. For general real \(e\) the
@@ -2027,7 +2029,7 @@ The equation gives $E_D\ge P(y)\ge c-b^2+x^2$.
 If there is a positive zero, take $x$ just beyond the last one, where $H>0$.
 If there is none, take $x=0$ when $H(0)\ge0$.
 Otherwise $E_D=c+dH(0)\ge c$ as $d<0$.
-Taking $R=0$ bounds $E_D$ below in all cases.
+Taking $R=0$ gives $E_D\ge\min\{0,c-b^2\}$ for all sufficiently large $D$.
 On any subsequence bounded above, all positive zeros remain bounded, and for
 every sufficiently large fixed $x$, $F_D(x)F_D'(x)\le0$ eventually.
 
