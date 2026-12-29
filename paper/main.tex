@@ -403,8 +403,8 @@ With \(v=D-3\), expansion gives
  &+x\bigl(36v^3+294v^2+732v+594+(24v^2+111v+135)m\\
  &\hspace{2.1em}+3(v+1)m^2+e(36v^2+174v+138+12(v+1)m)+3(v+1)t\bigr).
 \end{align*}
-All terms are nonnegative and the constant is positive. Thus \(A<0\)
-makes the right-hand side strictly negative, a contradiction.
+All terms are nonnegative and the constant term is positive, so \(R>0\).
+Since \(A<0\), we have \(AR<0\), contradicting Lemma~\ref{lem:test}.
 \end{proof}
 
 \section{Two limits at large deformation}\label{sec:large}
@@ -646,8 +646,8 @@ Also \(U(k)>0\) for \(0\le k<D\). The proof in
 Section~\ref{sec:matrix} now gives real simple eigenvalues, degree \(D\),
 uniqueness, and nonvanishing at both endpoints.
 
-For the collision test take \(A=-p^2,\ B=pF\) and \(n=D-2\ge0\).
-Substitution in Lemma~\ref{lem:test} gives the expression
+A double zero forces \(D\ge2\). With \(A=-p^2,\ B=pF\) and \(n=D-2\),
+the left-hand side in Lemma~\ref{lem:test} is
 \[
  A R,\qquad R=DF^2+3n(pF'-p'F+Q).
 \]
@@ -2068,8 +2068,8 @@ If $E_D\to+\infty$ along a subsequence, use $w=1/E_D$.
 The limiting equation then has $C=-1$, contradicting the bound of $j$ positive
 zeros. This proves boundedness. Return to $w=1$. The same argument for
 $Y(x)=U(-x)$, with $C(x)=L-V(-x)$, gives infinitely many negative zeros.
-The $j$ positive zeros at finite degree are confined by the barrier. Pass to
-limits of all $j$ together. None limits to zero since $U(0)=1$, and coalescence
+By the barrier, we can pass to a further subsequence along which all $j$
+positive zeros converge. None tends to zero since $U(0)=1$, and coalescence
 would yield a double zero by Rolle's theorem and convergence of the derivatives.
 Thus the limit has exactly $j$ positive zeros.
 
@@ -2102,9 +2102,9 @@ If $W$ has no zero on a nodal interval of $U$, change a sign to make $UW>0$.
 The bracket is strictly increasing there. At finite nodal endpoints its
 values are nonnegative on the left and nonpositive on the right, as follows
 by differentiating $UW$ from the interior. Its limits at zero and infinity
-vanish by regularity and the preceding bounds. This contradiction gives at
-least one zero of $W$ in each of the $j+1$ intervals. Consequently the greater energy has more positive zeros. Equal
-energies give identical solutions by Taylor uniqueness. This proves
+vanish by regularity and the preceding bounds. Thus $W$ has at least one zero
+in each nodal interval of $U$ on $(0,\infty)$ and hence more positive zeros
+than $U$. Equal energies give identical solutions by Taylor uniqueness. This proves
 both uniqueness at fixed $j$ and the asserted ordering. Each subsequence
 of degrees has a further subsequence converging to a pair with these
 properties, so the pair exists and the full sequence converges.
