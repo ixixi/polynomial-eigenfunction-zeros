@@ -14,7 +14,7 @@ $$
 
 Order the $D+1$ eigenvalues increasingly from $\lambda_0$ to $\lambda_D$. The monic eigenpolynomial $f_{D,j}$ has **exactly $j$ simple zeros in $(0,4)$ and $D-j$ in $(4,\infty)$**. At $D=1$ the characteristic polynomial already satisfies $q(4)=-4T$. In general the proof first separates the zeros on scales $1/t$ and $t$ for large $t$, then rules out collisions as $t$ decreases. The sharp criterion extends to a five-parameter family.
 
-**Where the spectral edge changes.** Keep $T>0$ and $m>-1$, with $e\in\{0,1\}$, $t=o(D^2)$ and $m/D\to\rho$. The limiting distribution of $\lambda_j/D^3$, with equal weights $1/(D+1)$, has lower edge
+**Where the spectral edge changes.** Keep $T>0$ and $m>-1$, with $e\in\lbrace 0,1\rbrace$, $t=o(D^2)$ and $m/D\to\rho$. The limiting distribution of $\lambda_j/D^3$, with equal weights $1/(D+1)$, has lower edge
 
 $$
 L_\rho=
