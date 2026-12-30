@@ -2,27 +2,36 @@
 
 YURI ODAGIRI
 
-For each integer D ≥ 1, a third-order differential operator preserves
-the polynomials of degree at most D. In increasing spectral order,
-starting at zero, eigenpolynomial j has j simple zeros in (0,4)
-and D−j in (4,∞). We prove a sharp condition for this pattern in a
-five-parameter family.
+[Paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex)
 
-For the operator in equation (1), take D ≥ 1, m > −1 and
-T = t + e(12D+4m+10) + 2(3D+m+1) > 0. When e belongs to {0,1},
-t = o(D²), m/D → ρ and j/D → θ, eigenvalue j divided by D³ tends
-to a spectral quantile. The same quantile gives the density and
-support of the limiting zero distribution of eigenpolynomial j.
-The eigenvalue weights are 1/(D+1). Each zero of one eigenpolynomial
-has weight 1/D.
+Why does a third-order differential operator on polynomials lead to a quartic oscillator? The connection starts with an exact count of zeros on either side of $X=4$. At the critical spectral edge, the same count selects the oscillator level and the limiting profile locates the individual zeros closest to $4$.
 
-At m = 6D + κ_D D^(1/3) with κ_D → κ, a different limit resolves
-each fixed j. With α > 0, e = α−1/2 and t = 4e(e−1), centering the
-eigenvalues at 4D³−12αD² and scaling by D^(5/3) gives levels selected
-by regularity, decay and the positive zero count. The normalized
-eigenpolynomials converge after an exponential factor and a change
-of variable. At α = 1/2 and 3/2 we recover the even and odd solutions
-of the same quartic oscillator equation.
+For an integer $D\ge1$, the operator in equation (1) preserves the polynomials of degree at most $D$. For real $m>-1$ and real $e,t$, the following inequality is necessary and sufficient for a simple positive spectrum with the stated zero pattern.
+
+$$
+T=t+e(12D+4m+10)+2(3D+m+1)>0.
+$$
+
+Order the $D+1$ eigenvalues increasingly from $\lambda_0$ to $\lambda_D$. The monic eigenpolynomial $f_{D,j}$ has **exactly $j$ simple zeros in $(0,4)$ and $D-j$ in $(4,\infty)$**. At $D=1$ the characteristic polynomial already satisfies $q(4)=-4T$. In general the proof first separates the zeros on scales $1/t$ and $t$ for large $t$, then rules out collisions as $t$ decreases. The sharp criterion extends to a five-parameter family.
+
+**Where the spectral edge changes.** Keep $T>0$ and $m>-1$, with $e\in\{0,1\}$, $t=o(D^2)$ and $m/D\to\rho$. The limiting distribution of $\lambda_j/D^3$, with equal weights $1/(D+1)$, has lower edge
+
+$$
+L_\rho=
+\begin{cases}
+\rho^2(9-\rho)/27 & 0\le\rho\le6,\\
+4 & \rho\ge6.
+\end{cases}
+$$
+
+For $j/D\to\theta\in[0,1]$, the scaled eigenvalue tends to the corresponding quantile. The same quantile enters a cubic equation giving the density and support of the limiting zero distribution of $f_{D,j}$, with weight $1/D$ per zero in the coordinate $X-4$.
+
+**Resolving individual levels.** Fix $j\ge0$ and $\alpha>0$, set $e=\alpha-1/2$ and $t=4e(e-1)$, and take $m=6D+\kappa_D D^{1/3}$ with $\kappa_D\to\kappa$. Then $(\lambda_j-4D^3+12\alpha D^2)/D^{5/3}$ converges to a level selected by regularity, decay and the positive zero count. The normalized eigenpolynomials converge locally uniformly after an exponential factor and a change of variable. At $\alpha=1/2$ and $3/2$, respectively, the limits yield the even and odd solutions of the same quartic oscillator equation
+
+$$
+-3\psi''(q)+\left(\frac{256}{3}q^4+\frac{32}{3}\kappa q^2\right)\psi(q)
+=\mathcal E_{2j+e}\psi(q).
+$$
 
 ## Building the formalization
 
