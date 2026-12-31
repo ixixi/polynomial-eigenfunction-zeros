@@ -35,6 +35,13 @@ $$
 
 ## Building the formalization
 
+The Lean 4 proofs of the zero counts, limiting distributions and quartic
+oscillator limit assume no unproved external theorems. The
+[axiom checks](checks/Verify.lean) show that each proof uses at most the
+three standard axioms `propext`, `Classical.choice` and `Quot.sound`.
+The [correspondence table](#correspondence-with-the-paper) also lists
+four alternative arguments that take cited theorems as hypotheses.
+
 Use Lean 4.35.0 and the dependencies pinned in [lake-manifest.json](lake-manifest.json),
 including mathlib at commit 56a005855ea17e0b0958f73ec801ae140b0a1679.
 With elan installed, run these commands from this directory.
@@ -46,10 +53,8 @@ lake env lean checks/Verify.lean
 ~~~
 
 The last command prints types, proof terms or definitions, and axiom
-dependencies for the named declarations. The project uses only the
-standard axioms of propositional extensionality, classical choice
-and quotient soundness. The Lean source archive contains this guide,
-the project sources, the check file and the exact dependency settings.
+dependencies for the named declarations. The Lean source archive contains
+this guide, the project sources, the check file and the exact dependency settings.
 It requires an installation of the dependencies.
 
 ## Correspondence with the paper
