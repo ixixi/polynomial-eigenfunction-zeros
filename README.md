@@ -6,6 +6,10 @@ YURI ODAGIRI
 
 Why does a third-order differential operator on polynomials lead to a quartic oscillator? The connection starts with an exact count of zeros on either side of $X=4$. At the critical spectral edge, the same count selects the oscillator level and the limiting profile locates the individual zeros closest to $4$.
 
+**Lean 4 formalization.** Every theorem, lemma, proposition and corollary in this paper has a Lean proof under its stated hypotheses. None requires an unproved external theorem. The [transitive axiom dependencies](checks/Verify.lean) are limited to the standard axioms `propext`, `Classical.choice` and `Quot.sound`.
+
+Four [alternative arguments](#alternative-arguments) take cited theorems as hypotheses. Lean also proves each conclusion directly for the parameters in this paper. The numerical diagrams are illustrative.
+
 For an integer $D\ge1$, the operator in equation (1) preserves the polynomials of degree at most $D$. For real $m>-1$ and real $e,t$, the following inequality is necessary and sufficient for a simple positive spectrum with the stated zero pattern.
 
 $$
@@ -34,13 +38,6 @@ $$
 $$
 
 ## Building the formalization
-
-The Lean 4 proofs of the zero counts, limiting distributions and quartic
-oscillator limit assume no unproved external theorems. The
-[axiom checks](checks/Verify.lean) show that each proof uses at most the
-three standard axioms `propext`, `Classical.choice` and `Quot.sound`.
-The [correspondence table](#correspondence-with-the-paper) also lists
-four alternative arguments that take cited theorems as hypotheses.
 
 Use Lean 4.35.0 and the dependencies pinned in [lake-manifest.json](lake-manifest.json),
 including mathlib at commit 56a005855ea17e0b0958f73ec801ae140b0a1679.
@@ -88,13 +85,6 @@ Names below are relative to **PolynomialEigenfunctionZeros**.
 | Section 13, critical scaling and closing rank | [criticalLaw_limit](PolynomialEigenfunctionZeros/DensityCritical.lean), [three_quarter_law, four_thirds_quantile](PolynomialEigenfunctionZeros/DensityThreeQuarters.lean), [critical_rank_explicit](PolynomialEigenfunctionZeros/DensityRank.lean) |
 | Sections 7, 10, 11, 14, auxiliary identities | [interior_off, recovery_steps, linearCoefficient, derivativeCoefficients](PolynomialEigenfunctionZeros/FurtherIdentities.lean) |
 
-The proofs of failure of preservation, root separation, spectral limits
-and trace limits are unconditional under the stated parameter hypotheses.
-The separate reductions called `from_common_sign`,
-`multiplier_mesh_from_citations`, `from_varying_recurrence` and `from_finite_band` take
-the corresponding general literature results as explicit inputs. They
-verify all applications to the specific polynomials and matrices here.
-
 The remaining results are in **PolynomialEigenfunctionZeros.Quartic**.
 
 | Result | Principal declarations |
@@ -103,6 +93,17 @@ The remaining results are in **PolynomialEigenfunctionZeros.Quartic**.
 | Corollary 14.2, interlacing | [complementary_same_rank, complementary_next_rank](PolynomialEigenfunctionZeros/QuarticParity.lean) |
 | Section 15, radial and quartic equations | [State.origin_flux, State.gauge_equation, gap_limit](PolynomialEigenfunctionZeros/QuarticGauge.lean), [radial_equation, sector_equation, sector_limit](PolynomialEigenfunctionZeros/QuarticRadial.lean), [Level.sector_square_integrable](PolynomialEigenfunctionZeros/QuarticL2.lean) |
 | Corollary 15.2, ordered zeros | [critical_tracking, Tracks.limit](PolynomialEigenfunctionZeros/QuarticTracking.lean), [Window.track](PolynomialEigenfunctionZeros/QuarticWindows.lean) |
+
+### Alternative arguments
+
+Each reduction in the middle column proves an implication from the cited general result. The last column gives the independent proofs for this paper's polynomials and matrices. Names are relative to `PolynomialEigenfunctionZeros`.
+
+| Conclusion | Reduction using the literature | Direct proof |
+| --- | --- | --- |
+| Failure to preserve real zeros | `from_common_sign` | [not_preserving](PolynomialEigenfunctionZeros/SignCitation.lean#L51) for $m>-1$ |
+| Root separation | `multiplier_mesh_from_citations` | [multiplier_mesh](PolynomialEigenfunctionZeros/Mesh.lean#L91) |
+| Spectral distribution and its edges | `from_varying_recurrence` | [spectral_weak](PolynomialEigenfunctionZeros/Weak.lean#L108) and [spectral_edges](PolynomialEigenfunctionZeros/Quantiles.lean#L88) |
+| Spectral moments | `from_finite_band` | [moments](PolynomialEigenfunctionZeros/Moments.lean#L45) |
 
 ## Typesetting
 
