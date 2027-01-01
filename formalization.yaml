@@ -1,0 +1,241 @@
+version: v0.4
+project:
+  name: Zero Distributions and a Quartic Oscillator at the Spectral Edge of a Third-Order Differential Operator
+  description: >-
+    When can we number eigenpolynomials in order of increasing eigenvalue
+    by counting their zeros below 4? For a five-parameter family of
+    third-order operators and each degree D ≥ 1, a strict inequality is
+    necessary and sufficient. At rank j there are j simple zeros in (0,4)
+    and D−j in (4,∞). For the operator in equation (1) of the paper, let
+    m > −1, e ∈ {0,1} and t + e(12D+4m+10) + 2(3D+m+1) > 0. As D grows
+    with t = o(D²) and m/D tending to ρ, the lower edge of the spectrum
+    divided by D³ is ρ²(9−ρ)/27 up to ρ = 6 and 4 thereafter. The upper
+    edge is ρ²+4ρ+8. For j/D tending to θ, the limiting spectral quantile
+    selects a cubic equation for the Cauchy transform of the limiting zero
+    measure. The paper also determines its density and support. At fixed
+    rank and m = 6D + κ_D D^(1/3), with κ_D tending to a real limit and
+    t = 0, the centered eigenvalue on the D^(5/3) scale converges to a
+    quartic oscillator energy. The rescaled profile converges locally
+    uniformly, and e selects the parity of the oscillator solution.
+  authors: [YURI ODAGIRI]
+  responsible_maintainers: [YURI ODAGIRI]
+  license: Apache-2.0
+classification:
+  arxiv: [math.SP, math.CA]
+  msc2020: [34L20, 26C10, 15A18]
+sources:
+  - title: Zero Distributions and a Quartic Oscillator at the Spectral Edge of a Third-Order Differential Operator
+    authors: [YURI ODAGIRI]
+    type: paper
+    id: https://doi.org/10.5281/zenodo.25762703
+    location: Theorems 1.1, 1.2, 6.1, 7.2, 9.1, 10.1 and 14.1, and Corollary 15.1
+    relationship: formalizes
+    license: CC-BY-4.0
+    note: >-
+      The paper and Lean proofs were developed together. The preprint at
+      https://hexagonmath.org/abs/2612.11423v1 also records the role of AI.
+  - title: On the distribution and interlacing of the zeros of Stieltjes polynomials
+    authors: [A. Bourget, T. McMillen]
+    type: paper
+    id: https://arxiv.org/abs/0903.0644v1
+    location: Theorems 1 and 4(i)
+    relationship: background
+    note: >-
+      A second-order problem relates the ordered spectrum to interval counts.
+      The present third-order family uses a deformation and a collision test.
+  - title: On higher Heine–Stieltjes polynomials
+    authors: [T. Holst, B. Shapiro]
+    type: paper
+    id: https://arxiv.org/abs/0904.0218v1
+    location: Theorem 3
+    relationship: background
+    note: >-
+      A fixed higher-order operator gives a subsequential zero law.
+      Here the coefficients vary with D and the rank fixes the constant
+      in the limiting equation.
+  - title: The asymptotic zero distribution of orthogonal polynomials with varying recurrence coefficients
+    authors: [A. B. J. Kuijlaars, W. Van Assche]
+    type: paper
+    id: https://doi.org/10.1006/jath.1999.3316
+    location: Theorems 1.4 and 1.10 in the authors' manuscript cited in Remark 8.2
+    relationship: background
+    note: >-
+      The paper compares the spectral limit with varying recurrence theory.
+      The selected proofs use the direct argument in the project.
+  - title: Irreducibility of some spectral determinants
+    authors: [A. Eremenko, A. Gabrielov]
+    type: paper
+    id: https://arxiv.org/abs/0904.1714v1
+    location: Page 22, equation (5) and the following discussion
+    relationship: background
+    note: A previous rescaling from a sextic potential to a quartic potential.
+  - title: Zeros of eigenfunctions of some anharmonic oscillators
+    authors: [A. Eremenko, A. Gabrielov, B. Shapiro]
+    type: paper
+    id: https://doi.org/10.5802/aif.2362
+    location: Theorem 1
+    relationship: background
+    note: >-
+      This concerns locations of complex zeros in quartic oscillator problems.
+      Here real and simple zeros of U follow from the polynomial limit and
+      the differential equation.
+related_formalizations:
+  - id: https://github.com/ixixi/polynomial-eigenfunction-zeros/tree/b3eb4d61f860e95f15644ed57adb81c2643c45ea
+    relationship: builds-on
+    note: The proofs and paper underlying the seven comparison statements.
+  - id: https://github.com/leanprover-community/mathlib4/tree/56a005855ea17e0b0958f73ec801ae140b0a1679
+    relationship: builds-on
+    note: >-
+      Uses polynomial algebra, Hermitian matrices, weak convergence of
+      probability measures, complex analysis and Gaussian integrability.
+status:
+  scope: >-
+    The seven main results below and their dependencies. Counts exclude
+    the seven statement placeholders in PalomarZ.Challenge. The paper
+    discusses prior work in Section 1. Overall priority remains unknown.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  main_results:
+    - declaration: PalomarZ.sharp_family
+      file: PalomarZ/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarZ.sharp_deformation
+      file: PalomarZ/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarZ.spectral_edges
+      file: PalomarZ/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarZ.joint_limit
+      file: PalomarZ/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarZ.unique_level
+      file: PalomarZ/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarZ.fixed_rank
+      file: PalomarZ/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+    - declaration: PalomarZ.quartic_oscillator
+      file: PalomarZ/Solution.lean
+      comparator_config: comparator.json
+      sorry_count: 0
+      axioms: [propext, Quot.sound, Classical.choice]
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      models: [GPT-6]
+      tool_setup: >-
+        Lean 4.35.0, Lake and the pinned mathlib. GPT-6 prepared the
+        comparison files. The paper identifies OpenAI Codex for the
+        original development without specifying its version.
+    - method: other
+      framework: ChatGPT
+      tool_setup: >-
+        Review of a previous draft suggested extensions including the
+        quartic limit. The paper does not identify the model version.
+  notes: >-
+    YURI ODAGIRI directed the project. AI systems generated most of the
+    work. Codex assisted with mathematical arguments, Lean proofs,
+    numerical checks, manuscript preparation and revision.
+review:
+  status: agent-reviewed
+  reviewers: [OpenAI Codex]
+  notes: >-
+    Only AI agents reviewed the Lean code. The human contributor checked
+    and understood some parts of the work. The reviews of the source
+    paper and proofs preceded preparation of the comparison modules.
+fidelity:
+  divergences: >-
+    Root counts are expressed by a monic product with an injective root
+    list split into two groups. Ordered spectra use characteristic
+    polynomials in powers of X−4 for binary e. Degree and parameter
+    sequences can start on any admissible tail. Normalization and root
+    counts identify the input eigenpairs in the fixed-rank limit.
+    The comparison selects the conclusions listed below. Other results
+    in the paper include root sum identities, density and support
+    formulas, interlacing, the Laguerre–Pólya property and root tracking.
+    None of the selected statements assumes a literature theorem as input.
+acknowledgements: >-
+  This development uses Lean and mathlib. The preprint and its LaTeX
+  source retain their CC BY 4.0 licence.
+alignment:
+  namespace: PalomarZ
+  statements:
+    - source: Theorem 6.1, exact criterion
+      lean: PalomarZ.sharp_family
+      module: PalomarZ.Solution
+      status: proved
+      note: >-
+        For D ≥ 1 and positive a,b,c,d, an increasing list of D+1 real
+        eigenvalues with monic degree-D eigenpolynomials having the
+        designated simple zeros exists if and only if T > 0.
+    - source: Theorems 1.1, 1.2 and 6.1, original operator
+      lean: PalomarZ.sharp_deformation
+      module: PalomarZ.Solution
+      status: proved
+      note: >-
+        For D ≥ 1, m > −1 and arbitrary real e,t, the threshold is
+        t > −2(3D+m+1)−e(12D+4m+10). Above it, each eigenvalue is between
+        0 and d_D and has a unique monic degree-D solution with its
+        prescribed zero pattern.
+    - source: Theorems 7.2 and 9.1, extreme ranks
+      lean: PalomarZ.spectral_edges
+      module: PalomarZ.Solution
+      status: proved
+      note: >-
+        With the scaling hypotheses in the description, ordered spectra
+        exist and both extreme eigenvalues divided by D³ tend to the
+        stated edges. The lower formula includes ρ = 6.
+    - source: Theorem 10.1 and the quantile in Theorem 9.1
+      lean: PalomarZ.joint_limit
+      module: PalomarZ.Solution
+      status: proved
+      note: >-
+        Under the same scaling with j/D tending to θ, including θ = 0 and
+        θ = 1, the selected eigenvalues and measures exist. For every such
+        sequence the scaled eigenvalues converge to the unique band
+        quantile. The measures with mass 1/D at each shifted root converge
+        weakly to the unique probability measure on [−4,∞) satisfying the
+        cubic. It has no atoms and masses θ and 1−θ on (−4,0) and (0,∞).
+    - source: Theorem 14.1, existence, uniqueness and ordering
+      lean: PalomarZ.unique_level
+      module: PalomarZ.Solution
+      status: proved
+      note: >-
+        At any α > 0 and real κ the regular, normalized, real-on-real
+        entire solution decaying at positive infinity and its energy are
+        unique for each nonnegative number j of positive zeros. Energy
+        increases strictly with j.
+    - source: Theorem 14.1, energy and profile
+      lean: PalomarZ.fixed_rank
+      module: PalomarZ.Solution
+      status: proved
+      note: >-
+        For fixed j, α > 0, e = α−1/2, t = 4e(e−1), D tending to infinity
+        and m = 6D + κ_D D^(1/3) with κ_D tending to κ, take eigenpairs
+        with the designated root counts at every index. The scaled energy
+        and normalized profile converge to the level and its solution,
+        locally uniformly in the profile coordinate. All zeros of the
+        limit are real and simple. Its negative zeros are unbounded below.
+    - source: Corollary 15.1, parity, integrability and oscillator equation
+      lean: PalomarZ.quartic_oscillator
+      module: PalomarZ.Solution
+      status: proved
+      note: >-
+        For e = 0 or 1 and α = e + 1/2, the function q^e U(q²) has
+        the corresponding parity, is square integrable on the real
+        line and solves the quartic oscillator equation on the whole
+        complex plane.

@@ -117,3 +117,59 @@ containing main.tex.
 export TZ=Asia/Tokyo FORCE_SOURCE_DATE=1 SOURCE_DATE_EPOCH=1798513200
 latexmk -g -pdf -interaction=nonstopmode -halt-on-error main.tex
 ~~~
+
+## Palomar comparison
+
+The [paper and proofs](https://github.com/ixixi/polynomial-eigenfunction-zeros/tree/b3eb4d61f860e95f15644ed57adb81c2643c45ea)
+correspond to [the archived preprint](https://doi.org/10.5281/zenodo.25762703).
+This revision adds [seven statements](PalomarZ/Challenge.lean) and
+[their proofs](PalomarZ/Solution.lean). The comparison uses
+[comparator.json](comparator.json). See [formalization.yaml](formalization.yaml)
+for authorship, AI contributions, review, sources and the precise scope.
+
+All seven names below are in the namespace `PalomarZ`.
+
+| Declaration | Content of the comparison |
+| --- | --- |
+| `sharp_family` | Theorem 6.1. For positive $a,b,c,d$ and $D\ge1$, the ordered family with the prescribed simple zeros exists exactly when $T>0$. |
+| `sharp_deformation` | Theorems 1.1, 1.2 and 6.1. For $m>-1$ and real $e,t$, the same criterion uses $T$ from the introduction. When it holds, the eigenvalues are positive and less than $d_D$. At each rank the monic degree-$D$ solution with the designated zeros is unique. |
+| `spectral_edges` | Theorems 7.2 and 9.1. The smallest and largest eigenvalues divided by $D^3$ converge to $L_\rho$ and $\rho^2+4\rho+8$. |
+| `joint_limit` | Theorem 10.1. The scaled eigenvalue and its zero probability measure converge together. The spectral quantile determines the cubic equation. Its solution among probability measures supported on $[-4,\infty)$ is unique, atomless and has masses $\theta$ and $1-\theta$ on $(-4,0)$ and $(0,\infty)$. |
+| `unique_level` | Theorem 14.1. For each $\alpha>0$, real $\kappa$ and nonnegative integer $j$, the normalized decaying solution and energy are unique. The energy increases strictly with the positive zero count. |
+| `fixed_rank` | Theorem 14.1. At the critical scaling, the energy and the normalized profile converge. The limit function has only real, simple zeros and negative zeros of arbitrarily large magnitude. |
+| `quartic_oscillator` | Corollary 15.1. For $e=0,1$ and $\alpha=e+1/2$, the function $q^e U(q^2)$ has parity $(-1)^e$, is square integrable on the real line and satisfies the quartic equation above. |
+
+For the two distribution results we take $D\to\infty$, $m>-1$,
+$e\in\lbrace 0,1\rbrace$, $T>0$, $t/D^2\to0$ and $m/D\to\rho$.
+The joint limit allows $j/D\to\theta$ including both endpoints.
+The distribution function in `cdf` uses normalized area on the rectangle
+of row positions and angles. In `atRank` the coordinate for the zero
+measure is $X-4$ and each root has weight $1/D$.
+
+For `fixed_rank`, the input is a sequence of eigenpairs selected by the
+finite root counts, with the parameters in **Resolving individual levels**.
+One may start the sequence on any admissible tail. The finite criterion
+ensures existence there. The result holds for every such sequence.
+
+The comparison omits the root sum identities, explicit density and gap
+formulas, interlacing, the Laguerre–Pólya assertion and individual root
+tracking. None of the seven statements requires any of the conditional
+literature inputs described above.
+
+After the project build, check the two modules separately.
+
+~~~sh
+lake build PalomarZ.Challenge
+lake build PalomarZ.Solution
+~~~
+
+The seven deliberate proof holes belong only to the Challenge. The Solution
+uses the original proof modules independently. The permitted axioms are
+`propext`, `Quot.sound` and `Classical.choice`.
+
+## Licensing
+
+The author's code is licensed under the [Apache License 2.0](LICENSE).
+The [paper and its LaTeX source](https://doi.org/10.5281/zenodo.25762703)
+remain under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Third-party dependencies retain their own licences.

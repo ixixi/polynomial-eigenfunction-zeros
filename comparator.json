@@ -1,0 +1,18 @@
+{
+  "challenge_module": "PalomarZ.Challenge",
+  "solution_module": "PalomarZ.Solution",
+  "theorem_names": [
+    "PalomarZ.sharp_family",
+    "PalomarZ.sharp_deformation",
+    "PalomarZ.spectral_edges",
+    "PalomarZ.joint_limit",
+    "PalomarZ.unique_level",
+    "PalomarZ.fixed_rank",
+    "PalomarZ.quartic_oscillator"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
